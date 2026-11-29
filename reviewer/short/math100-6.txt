@@ -1,0 +1,63 @@
+Module 6 Linear Equations
+Short version for the exam
+
+THE BIG IDEA
+★ An equation has one answer, like $x = 5$. An inequality has a whole range of answers, like "everything below 5".
+★ Signs: < less than, ≤ less than or equal, > greater than, ≥ greater than or equal.
+
+SOLVING
+⚙ Solve exactly like an equation: undo + or − first, then undo × or ÷.
+★ The one big rule: multiply or divide both sides by a NEGATIVE number, and you must switch the sign.
+⚙ < becomes >, > becomes <, ≤ becomes ≥, ≥ becomes ≤.
+★ Adding or subtracting a negative never switches the sign.
+EXAMPLE: TWO STEPS
+⚙ 3x + 4 < 13. Subtract 4: 3x < 9. Divide by 3: x < 3.
+EXAMPLE: DIVIDING BY A NEGATIVE
+⚙ -7x < 21. Divide by -7 and switch: x > -3.
+⚙ -3 > x/(-7). Multiply by -7 and switch: 21 < x, which is x > 21.
+EASIER: 8 ≤ x and x ≥ 8 mean the same thing. Rewrite it with x first so you don't flip it by mistake.
+
+WORD PROBLEMS
+★ "At least" is ≥. "At most" is ≤. "More than" is >. "Less than" is <.
+EXAMPLE: SAVINGS
+⚙ P3800 in the account, P750 for rent, keep at least P500. How much can be withdrawn?
+⚙ $3800 - 750 - w ≥ 500$, so 2550 ≥ w.
+★ She can withdraw at most P2550.
+EXAMPLE: PAGES TO TRANSLATE
+⚙ P15 per page plus P100 per month for 3 months. Goal: at least P1500.
+⚙ 15x + 300 ≥ 1500, so 15x ≥ 1200, so x ≥ 80.
+★ At least 80 pages.
+
+GRAPHING IN TWO VARIABLES
+⚙ Step 1: get y alone ($y = mx + b$ form). Watch for dividing by a negative.
+⚙ Step 2: draw the boundary line.
+★ < or > : dotted line (points on the line don't count).
+★ ≤ or ≥ : solid line (points on the line count).
+⚙ Step 3: shade.
+★ y > or y ≥ : shade above. y < or y ≤ : shade below.
+★ Test point: plug in a point not on the line. True means shade its side; false means shade the other side.
+⚙ (0, 0) is the easiest test point, unless the line passes through the origin.
+EASIER: The extra bar under ≤ and ≥ means "the line counts", so draw it solid.
+
+EXAMPLE: FROM STANDARD FORM
+⚙ 3x − 4y > 12. Subtract 3x: −4y > −3x + 12.
+⚙ Divide by −4 and switch: $y < (3/4)x - 3$
+⚙ Dotted line, slope $3/4$, y-intercept −3, shade below.
+⚙ Check (0, 0): 0 > 12 is false, so the origin's side is not shaded. Below matches.
+
+TWO-VARIABLE WORD PROBLEMS
+EXAMPLE: NECKLACES AND EARRINGS
+⚙ Necklaces P8, earrings P5, goal at least P100: 8x + 5y ≥ 100.
+⚙ y-form: $y ≥ -(8/5)x + 20$. Solid line, shade above.
+⚙ (10, 15): 80 + 75 = 155 ≥ 100, so it is a solution. (5, 5): 65, not a solution.
+★ You can't sell 21.25 necklaces, so only whole-number points make sense in real life.
+EXAMPLE: A SYSTEM
+⚙ Profit 3x + 4y ≥ 500 and attendance x + y ≤ 300.
+⚙ Try 30 advance and 120 door tickets: 90 + 480 = 570 ≥ 500 and 150 ≤ 300.
+★ A solution of a system must make every inequality true.
+
+WATCH OUT
+⚙ Forgetting to switch the sign after × or ÷ by a negative.
+⚙ Solid line for < or >. It must be dotted.
+⚙ Using (0, 0) as a test point when the line goes through the origin.
+⚙ Writing = in a word problem that says "at least" or "at most".

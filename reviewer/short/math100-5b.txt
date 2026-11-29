@@ -1,0 +1,75 @@
+5B Data Management
+Short version for the exam
+
+THE BIG IDEA
+★ Regression draws the best straight line through the dots so you can predict y from x.
+★ Correlation gives one number, r, that says how tightly the dots follow a straight line.
+
+VARIABLES
+★ Independent variable (x): the one you control or change. It is the "factor". Plotted on the x-axis.
+★ Dependent variable (y): the outcome that depends on x. Plotted on the y-axis.
+EASIER: Read the question as "Does x affect y?" In "Is age a factor in driving accidents?", age is x and accidents is y.
+★ Positive relationship: x goes up, y goes up (line rises). Negative: x goes up, y goes down (line falls).
+
+THE REGRESSION LINE
+★ $y = a + bx$, where a is the y-intercept (y when $x = 0$) and b is the slope (change in y when x goes up by 1).
+★ Least squares method: picks the line with the smallest errors between actual and predicted y.
+★ $b = \dfrac{N(\sum xy) - (\sum x)(\sum y)}{N(\sum x^{2}) - (\sum x)^{2}}$
+★ $a = \dfrac{(\sum y)(\sum x^{2}) - (\sum x)(\sum xy)}{N(\sum x^{2}) - (\sum x)^{2}}$
+★ Shortcut once you have b: $a = \bar{y} - b\bar{x}$
+EASIER: a and b share the same bottom part. Work it out once. Every piece comes from the column totals of your table.
+⚙ N is the number of pairs, not the number of values.
+
+STEPS BY HAND
+⚙ Step 1: count the pairs, N.
+⚙ Step 2: table with columns x, y, $x^{2}$, xy (add $y^{2}$ if you need r).
+⚙ Step 3: add each column.
+⚙ Step 4: compute b, then a.
+⚙ Step 5: write $y = a + bx$. To predict, put the given x in.
+
+EXAMPLE: FOUR PAIRS
+⚙ x: 1, 3, 4, 6. y: 3, 7, 9, 13.
+⚙ $N = 4$, $\sum x = 14$, $\sum y = 32$, $\sum x^{2} = 62$, $\sum xy = 138$
+⚙ Bottom part: $4(62) - 14^{2} = 248 - 196 = 52$
+⚙ $b = (4(138) - 14(32)) / 52 = (552 - 448) / 52 = 2$
+⚙ $a = (32(62) - 14(138)) / 52 = (1984 - 1932) / 52 = 1$
+★ $y = 1 + 2x$. Predict $x = 16$: $y = 1 + 32 = 33$.
+
+CORRELATION (R)
+★ r is always between −1 and 1.
+⚙ $r = 1$: perfect positive. $r = -1$: perfect negative. $r = 0$: no linear relationship.
+★ $r = 0$ does not prove there is no relationship. It could be curved.
+★ The sign of r is the direction. The size of r (ignoring the sign) is the strength. A negative r can still be strong.
+
+INTERPRETING R (SEVILLA, 1994)
+⚙ 0.00 to 0.19: no correlation
+⚙ 0.20 to 0.39: slight
+⚙ 0.40 to 0.59: substantial
+⚙ 0.60 to 0.79: significant
+⚙ 0.80 to 0.99: very significant
+⚙ 1.00: perfect
+EASIER: Each step is 0.20 wide: No, Slight, Substantial, Significant, Very Significant, then Perfect.
+
+PEARSON R
+★ Pearson product moment correlation coefficient, by Karl Pearson (about 1900).
+★ Needs interval or ratio data from a normally distributed population.
+★ $r = \dfrac{N(\sum xy) - (\sum x)(\sum y)}{\sqrt{[N(\sum x^{2}) - (\sum x)^{2}]\,[N(\sum y^{2}) - (\sum y)^{2}]}}$
+EASIER: The top is the same as the top of b. The bottom: work out the x part and the y part, multiply them, take the square root.
+
+EXAMPLE: ALGEBRA AND CALCULUS GRADES
+⚙ $N = 10$, $\sum x = 841$, $\sum y = 802$, $\sum x^{2} = 71059$, $\sum y^{2} = 64478$, $\sum xy = 67650$
+⚙ Top: $10(67650) - 841(802) = 676500 - 674482 = 2018$
+⚙ x part: $10(71059) - 841^{2} = 3309$. y part: $10(64478) - 802^{2} = 1576$
+⚙ $r = 2018 / \sqrt{3309 \times 1576} = 2018 / 2283.63 = 0.88$
+★ $r = 0.88$: very significant correlation.
+
+CASIO FX-991EX / FX-570EX
+⚙ MENU, 6 (Statistics), 2 ($y = a + bx$).
+⚙ Enter the x column, then the y column.
+⚙ OPTN, 4 (Regression Calc). Read a, b, and r.
+
+WATCH OUT
+⚙ $\sum x^{2}$ is not $(\sum x)^{2}$. $\sum xy$ is not $(\sum x)(\sum y)$.
+⚙ Don't round a, b, or the means too early.
+⚙ Don't forget the square root in the bottom of r.
+⚙ If r comes out bigger than 1 or smaller than −1, there is a calculation error.

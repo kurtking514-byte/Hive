@@ -1,0 +1,93 @@
+5A Summary Statistics
+Short version for the exam
+
+THE BIG IDEA
+★ Central tendency: what is a typical value? (mean, median, mode)
+★ Relative standing: where does a value rank? (quartiles, deciles, percentiles)
+★ Variability: how spread out are the values? (range, IQR, variance, standard deviation, CV)
+
+MEAN, MEDIAN, MODE
+★ Mean: the average. Add all values, divide by how many.
+★ Sample mean: $\bar{x} = \dfrac{\sum x}{n}$. Population mean: $\mu = \dfrac{\sum x}{N}$.
+EASIER: Same recipe both times. Only the letters change.
+★ From a frequency table: $\mu = \dfrac{\sum fx}{N}$, where f is how many times value x appears.
+★ Median: the middle value. 50 percent of scores are on each side.
+⚙ Sort first. Position = (N + 1) / 2. Even count: average the two middle values.
+★ Mode: the value that appears most often. Two modes = bimodal. All values equally often = no mode.
+★ Which data each one fits: mean for interval and ratio, median for ordinal (ranked), mode even for nominal (like gender).
+★ Outliers pull the mean a lot, the median a little, and do not change the mode.
+EASIER: If a billionaire joins a group, the mean income jumps, the median barely moves.
+
+EXAMPLE: MEAN FROM A FREQUENCY TABLE
+⚙ 20 families own 1 car, 40 own 2, 25 own 3, 15 own 4.
+⚙ $\sum fx = 20 + 80 + 75 + 60 = 235$ and $N = 100$
+⚙ $\mu = 235 / 100 = 2.35$ cars per family
+
+EXAMPLE: MISSING SCORE FOR A TARGET MEAN
+⚙ 10 scores add up to 75. What 11th score makes the mean 8?
+⚙ $8 = (75 + s) / 11$, so $88 = 75 + s$, so $s = 13$
+
+EXAMPLE: MEDIAN OF AN EVEN SET
+⚙ Sorted: 4, 5, 10, 15, 18, 25, 27, 32. Position $(8 + 1) / 2 = 4.5$
+⚙ Average the 4th and 5th values: $(15 + 18) / 2 = 16.5$
+
+WEIGHTED MEAN
+★ Weighted mean: $\bar{x}_{w} = \dfrac{\sum wx}{\sum w}$
+EASIER: Multiply each value by its weight and add. Then divide by the total of the weights.
+⚙ Two groups: 10 students averaged 80, 15 averaged 60.
+⚙ $(80 × 10 + 60 × 15) / 25 = 1700 / 25 = 68$
+★ Not 70. Averaging 80 and 60 directly ignores that more students scored 60.
+
+QUARTILES, DECILES, PERCENTILES
+★ Quartiles split data into 4 parts, deciles into 10, percentiles into 100.
+★ $Q_{2} = D_{5} = P_{50}$ = the median.
+★ Position formulas (sort first):
+⚙ Quartile: k(n + 1) / 4
+⚙ Decile: k(n + 1) / 10
+⚙ Percentile: k(n + 1) / 100
+⚙ Whole-number position: take that value.
+⚙ Decimal position: value at the whole part + decimal × (next value − that value).
+EASIER: Position 2.6 means start at the 2nd value and go 60 percent of the way to the 3rd.
+
+EXAMPLE: POSITION WITH A DECIMAL
+⚙ Sorted: 1, 2, 3, 4, 5, 6, 7, 9. Here $n + 1 = 9$.
+⚙ $P_{85}$ position $= 85(9) / 100 = 7.65$
+⚙ 7th value is 7, 8th is 9: $7 + 0.65(9 - 7) = 8.3$
+★ 7.65 is the position, not the answer. The answer is 8.3.
+
+PERCENTILE RANK
+★ Percentile rank of x $= \dfrac{(\text{values below } x) + 0.5}{\text{total values}} × 100\%$
+⚙ Scores sorted: 2, 3, 5, 6, 8, 10, 12, 15, 18, 20. Rank of 12?
+⚙ 6 values are below 12: $(6 + 0.5) / 10 × 100\% = 65\%$
+Difference: percentile rank goes from a score to a percent. Finding a percentile goes from a percent to a score.
+
+RANGE AND IQR
+★ Range = highest − lowest. Quick, but one outlier can ruin it.
+★ IQR = $Q_{3} - Q_{1}$, the spread of the middle 50 percent. Outliers do not affect it.
+
+VARIANCE AND STANDARD DEVIATION
+★ Population variance: $\sigma^{2} = \dfrac{\sum x^{2}}{N} - \mu^{2}$
+EASIER: Square every value and add, divide by N, then subtract the mean squared.
+★ Sample variance: $s^{2} = \dfrac{\sum (x - \bar{x})^{2}}{n - 1}$
+EASIER: Subtract the mean from each value, square it, add them all, divide by one less than the count.
+★ Standard deviation = square root of the variance.
+★ Variance is in squared units. SD is in the data's own units. SD is never negative; it is 0 only when all values are the same.
+★ Population divides by N. Sample divides by n − 1.
+
+COEFFICIENT OF VARIATION
+★ CV $= \dfrac{\text{SD}}{\text{mean}} × 100\%$
+★ CV has no unit, so it can compare spread between groups in different units (cm vs kg).
+
+EXAMPLE: FULL SPREAD OF SIX SCORES
+⚙ Scores: 7, 5, 9, 7, 8, 6. Mean $= 42 / 6 = 7$. Range $= 9 - 5 = 4$.
+⚙ Sorted: 5, 6, 7, 7, 8, 9. $Q_{1} = 6$, $Q_{3} = 8$, IQR $= 2$.
+⚙ $\sum x^{2} = 304$, so $\sigma^{2} = 304 / 6 - 49 = 1.67$ and $\sigma = 1.29$
+⚙ Squared deviations add to 10, so $s^{2} = 10 / 5 = 2$ and $s = 1.41$
+⚙ Sample CV $= (1.41 / 7) × 100\% = 20.14\%$
+
+WATCH OUT
+⚙ Always sort before median, quartiles, or percentiles.
+⚙ Don't report the position as the value. Interpolate.
+⚙ Sample variance divides by n − 1, not n.
+⚙ Take the square root to go from variance to SD.
+⚙ $\sum x^{2}$ (square, then add) is not $(\sum x)^{2}$ (add, then square).

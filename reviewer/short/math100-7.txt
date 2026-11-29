@@ -1,0 +1,55 @@
+Module 7 Simple and Compound Interest
+Short version for the exam
+
+KEY TERMS
+★ Interest: the "rent" you pay to use someone else's money.
+★ Principal (P): the amount first borrowed or deposited.
+★ Rate (r): percent per year, written as a decimal (6% = 0.06).
+★ Time (t): in years. Months ÷ 12 (18 months = 1.5 years).
+★ Future value (A): the total at the end, principal plus interest.
+★ Simple interest: interest only on the original principal.
+★ Compound interest: "interest on interest". Each period's interest joins the principal and earns interest too.
+★ Time value of money: money now is worth more than the same money later, because it can earn interest.
+
+SIMPLE INTEREST
+★ $I = Prt$ and $A = P + I = P(1 + rt)$
+EASIER: Multiply principal × rate × time to get the interest. Add it to the principal for the total.
+EXAMPLE: P3000 AT 6% FOR 2 YEARS
+⚙ $I = 3000 × 0.06 × 2 = 360$
+⚙ $A = 3000 + 360 = 3360$
+EXAMPLE: FINDING THE TIME
+⚙ P200 at 4% earns P10. $10 = 200 × 0.04 × t = 8t$
+⚙ $t = 10 / 8 = 1.25$ years
+EXAMPLE: FINDING THE PRINCIPAL
+⚙ Earn P100 in 4 months at 6.4%: $100 = P × 0.064 × \frac{4}{12}$
+⚙ $P = 100 / 0.021333... = 4687.50$
+
+COMPOUND INTEREST
+★ $A = P\left(1 + \dfrac{r}{n}\right)^{nt}$ and interest earned $= A - P$
+EASIER: r ÷ n is the rate for one period. n × t is how many periods. Grow P by that small rate, that many times.
+★ n: annually 1, semi-annually 2, quarterly 4, monthly 12, daily 360 (as used in the lecture's solutions).
+★ More compounding periods means more money.
+⚙ Order of work: r ÷ n, add 1, raise to the power nt, multiply by P. Round only at the end.
+EXAMPLE: P500 AT 8% QUARTERLY FOR 2 YEARS
+⚙ $\frac{r}{n} = \frac{0.08}{4} = 0.02$ and $nt = 8$
+⚙ $A = 500(1.02)^{8} = 585.83$, so interest $= 85.83$
+EXAMPLE: SAME P1000 AT 7% FOR 10 YEARS
+⚙ Annually: P1967.15. Semi-annually: P1989.79. Quarterly: P2001.60. Daily: P2013.62.
+
+EFFECTIVE RATE
+★ The simple rate that would give the same amount as the compounding did.
+⚙ Put the compound interest into $I = Prt$ and solve for r.
+⚙ P500 example: $85.83 = 500 × r × 2$, so $r = 0.08583 = 8.583\%$
+EASIER: The bank said 8%, but compounding made it act like a simple 8.583%.
+
+SIMPLE VS COMPOUND
+★ After 1 year they are the same. After that, compound pulls ahead.
+⚙ P1000 at 7% after 30 years: simple $1000(1 + 0.07 × 30) = 3100$, compound $1000(1.07)^{30} = 7612.26$.
+★ Simple grows in a straight line. Compound grows faster and faster.
+★ Earning money: compound is better. Paying a loan: simple costs less.
+
+WATCH OUT
+⚙ Write the rate as a decimal: 6% is 0.06, not 6.
+⚙ Change months to years: 4 months is $\frac{4}{12}$.
+⚙ Divide r by n, and use nt as the exponent, not t.
+⚙ If the question asks for interest, give $A - P$, not A.
