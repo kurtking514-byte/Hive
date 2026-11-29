@@ -3,9 +3,9 @@
 "q": "Culture includes which set?",
 "options": [
 "Beliefs, values, norms, behaviors, way of being",
-"Only language and food",
-"Only laws and government",
-"Only shared history"
+"Only the language and food of a group",
+"Only its laws and type of government",
+"Only a group's shared history and heroes"
 ],
 "answer": 0,
 "explanation": "Culture includes beliefs, values, norms, behaviors, and a person's overall way of being. It is much wider than just language, food, laws, or history.",
@@ -110,10 +110,10 @@
 {
 "q": "Which factors affect an individual's communication?",
 "options": [
-"Only nationality",
-"Personality, situation, profession, age, proficiency, relationship",
-"Only country tendency",
-"Only religion"
+"Only the person's nationality and home country",
+"Personality, situation, profession, age, and relationship",
+"Only the general tendency of their country",
+"Only their religion and religious beliefs"
 ],
 "answer": 1,
 "explanation": "Individuals differ by personality, situation, profession, age, language proficiency, and relationship. A country's general tendency does not decide how every person communicates.",
@@ -314,9 +314,9 @@
 {
 "q": "Best revision for “You’re too old to learn new things”?",
 "options": [
-"Let younger staff learn.",
-"Older people cannot adapt.",
-"Only young people learn.",
+"Let the younger staff learn it instead.",
+"Older people simply cannot adapt anymore.",
+"Only young people are able to learn.",
 "People of all ages can learn and adapt."
 ],
 "answer": 3,

@@ -2,10 +2,10 @@
 {
 "q": "What is globalization?",
 "options": [
-"Integrating national economies, societies, and cultures through global exchange",
-"Adapting only local products",
-"One-way mass communication",
-"A decline in international trade"
+"Integrating economies and cultures through global exchange",
+"Adapting global products only for local markets",
+"One-way mass communication from rich countries",
+"A steady decline in international trade and travel"
 ],
 "answer": 0,
 "explanation": "Globalization integrates a country's economy, society, and culture with the world through the exchange of goods, services, information, and ideas. Adapting products for local people is glocalization, not globalization.",
@@ -14,10 +14,10 @@
 {
 "q": "What is glocalization?",
 "options": [
-"Making all cultures identical",
+"Making all cultures around the world identical",
 "Adapting global elements to local or regional needs",
-"Hiring workers only locally",
-"Removing global products"
+"Hiring workers only from the local community",
+"Removing global products from local markets"
 ],
 "answer": 1,
 "explanation": "Glocalization combines globalization and localization: a global product, service, or idea is adapted to local or regional needs. Making all cultures identical is cultural homogenization, the opposite.",
@@ -51,9 +51,9 @@
 "q": "What does business expansion to other markets allow?",
 "options": [
 "Offering products and services to a larger audience",
-"Preventing all competition",
-"Ending local business",
-"Reducing access to information"
+"Preventing all competition from rival companies",
+"Ending every local business in the new country",
+"Reducing customers' access to product information"
 ],
 "answer": 0,
 "explanation": "Expanding to other markets lets a business offer its products and services to a larger audience in new regions or countries. It does not stop competition or end local businesses.",
@@ -62,10 +62,10 @@
 {
 "q": "How can companies make the language gap smaller?",
 "options": [
-"Avoid translating content",
+"Avoid translating any content for customers",
 "Communicate with customers in their native language",
-"Use only technical language",
-"Stop remote operations"
+"Use only technical language in every message",
+"Stop all remote operations in other countries"
 ],
 "answer": 1,
 "explanation": "Companies make the language gap smaller by communicating with customers in their native language, which creates fairer, more personal experiences. Avoiding translation would widen the gap.",
@@ -98,10 +98,10 @@
 {
 "q": "What is cultural homogenization?",
 "options": [
-"Dominant cultures influencing local culture toward greater uniformity",
-"A local item sold abroad",
-"A translated advertisement",
-"A transfer of technology"
+"Dominant cultures making local culture more uniform",
+"A local product being sold in other countries",
+"An advertisement translated for local customers",
+"A transfer of technology between two countries"
 ],
 "answer": 0,
 "explanation": "Cultural homogenization is when dominant foreign cultures influence local culture, making cultures more uniform. A translated ad is glocalization, which adapts to local culture instead.",
@@ -110,10 +110,10 @@
 {
 "q": "Which statement about globalization and poverty is accurate?",
 "options": [
-"Poverty always rises",
-"Poverty may decrease overall at the expense of local businesses and populations",
-"No local group faces costs",
-"Only large companies are affected"
+"Poverty always rises wherever globalization spreads",
+"Poverty may fall overall, but local businesses can pay the cost",
+"No local group or business ever faces any costs",
+"Only large global companies are affected by it"
 ],
 "answer": 1,
 "explanation": "The module says globalization decreases poverty overall, but this can come at the expense of local businesses and populations. So poverty does not always rise, and some local groups do face costs.",
@@ -146,10 +146,10 @@
 {
 "q": "Which set contains all three disadvantages?",
 "options": [
-"Homogenization; financial crises and inequality; environmental toll",
-"Information; markets; talent",
-"Language; technology; innovation",
-"Advertising; fashion; food"
+"Homogenization; crises and inequality; environmental toll",
+"Information access; market expansion; diverse talent",
+"Smaller language gap; technology transfer; innovation",
+"Advertising; fashion; food and beverages; entertainment"
 ],
 "answer": 0,
 "explanation": "The three disadvantages are cultural homogenization, financial crises and inequality, and the environmental toll. Information, markets, and talent are advantages.",
@@ -183,9 +183,9 @@
 "q": "What must the exit-ticket explanation do?",
 "options": [
 "Explain the item and how it works in at least five sentences",
-"Use exactly two sentences",
-"Describe only a company",
-"It is optional"
+"Use exactly two sentences to describe the item",
+"Describe only the company that makes the item",
+"Nothing, because the explanation is optional"
 ],
 "answer": 0,
 "explanation": "The exit ticket must explain the item and how it works in at least five sentences. Two sentences is too few, and the explanation is required, not optional.",
@@ -194,10 +194,10 @@
 {
 "q": "Which statement is NOT true about glocalization?",
 "options": [
-"It responds to regional needs",
-"It can adapt a global service",
-"It is simply spreading a global product without local adaptation",
-"It can adapt cultural elements"
+"It responds to the needs of a region or locality",
+"It can adapt a global service for local customers",
+"It is just spreading a global product with no local change",
+"It can adapt cultural elements for a local audience"
 ],
 "answer": 2,
 "explanation": "Glocalization needs local adaptation, so just spreading a global product unchanged is NOT glocalization. Adapting services or cultural elements for regional needs is.",
@@ -206,10 +206,10 @@
 {
 "q": "Which pair is mismatched?",
 "options": [
-"Homogenization — uniformity",
-"Glocalization — local adaptation",
-"Market expansion — new regions",
-"Cultural homogenization — adapting global products for local taste"
+"Homogenization — making cultures more uniform",
+"Glocalization — adapting global items locally",
+"Market expansion — reaching customers in new regions",
+"Cultural homogenization — adapting products for local taste"
 ],
 "answer": 3,
 "explanation": "Adapting global products for local taste is glocalization, not cultural homogenization. Homogenization makes cultures more uniform.",
@@ -302,10 +302,10 @@
 {
 "q": "In a locally adapted global study app, what is the global element?",
 "options": [
-"The local examples only",
-"The app; its local language and examples are adaptations",
-"The community itself",
-"There is no global element"
+"Only the local examples used inside the app",
+"The app; its language and examples are the local adaptations",
+"The local community that will use the app",
+"There is no global element in this example"
 ],
 "answer": 1,
 "explanation": "The app itself is the global element, and the local language and community examples are the adaptations. To explain glocalization, name what is global, who the local audience is, and what changed.",
@@ -314,10 +314,10 @@
 {
 "q": "Which best illustrates knowledge sharing?",
 "options": [
-"A store removes local goods",
-"A company stops exchanging information",
-"Researchers in different countries share a method and build on findings",
-"A species spreads to a new ecosystem"
+"A store removes local goods to sell imported ones",
+"A company stops exchanging information with partners",
+"Researchers in different countries share and build on a method",
+"A species spreads to a new ecosystem through trade"
 ],
 "answer": 2,
 "explanation": "Researchers in different countries sharing a method and building on each other's findings is knowledge sharing. A species spreading to a new ecosystem is part of the environmental toll.",
@@ -338,10 +338,10 @@
 {
 "q": "What is the environmental toll described?",
 "options": [
-"Only language is affected",
-"Globalization guarantees ecosystem recovery",
-"Global integration can reduce biodiversity and spread invasive species",
-"It always improves wildlife diversity"
+"Only language is affected, not the environment",
+"Globalization guarantees that ecosystems will recover",
+"Reduced biodiversity and the spread of invasive species",
+"It always improves the diversity of wildlife"
 ],
 "answer": 2,
 "explanation": "The module names decreased biodiversity and the spread of invasive species as the environmental toll. It does not say globalization improves wildlife or guarantees recovery.",

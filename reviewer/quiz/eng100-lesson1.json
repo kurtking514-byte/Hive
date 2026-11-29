@@ -26,10 +26,10 @@
 {
 "q": "What is encoding in the communication process?",
 "options": [
-"The receiver’s response to a message",
-"Transforming ideas into symbols such as words, pictures, or signs",
-"The surroundings in which people interact",
-"The audience’s interpretation of a message"
+"The receiver's response after getting the message",
+"Turning ideas into symbols like words, pictures, or signs",
+"The surroundings in which people meet and interact",
+"The audience's interpretation of a received message"
 ],
 "answer": 1,
 "explanation": "Encoding is the sender turning ideas into symbols such as words, pictures, signs, and marks. The receiver's interpretation is decoding, and the receiver's response is feedback.",
@@ -122,10 +122,10 @@
 {
 "q": "According to Theo Haimann, communication is the process of what?",
 "options": [
-"Sending only written information",
-"Changing a dialect into an accent",
-"Broadcasting without a receiver",
-"Passing information and understanding from one person to another"
+"Sending only written information to other people",
+"Changing a speaker's dialect into a new accent",
+"Broadcasting a message without any receiver",
+"Passing information and understanding between people"
 ],
 "answer": 3,
 "explanation": "Theo Haimann defined communication as passing information and understanding from one person to another. A broadcast with no receiver would be the opposite of this.",
@@ -350,10 +350,10 @@
 {
 "q": "Which statement about language is NOT true?",
 "options": [
-"Languages never change, and new words do not enter dictionaries.",
-"Languages change through time.",
+"Languages never change, and dictionaries never add words.",
+"Languages change and develop through time.",
 "All languages have grammatical categories.",
-"Language is arbitrary."
+"Language is arbitrary, based on agreement."
 ],
 "answer": 0,
 "explanation": "Languages DO change over time, and new words enter dictionaries, so this statement is NOT true. Language is also arbitrary and all languages have grammatical categories.",
