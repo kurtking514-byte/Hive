@@ -8,7 +8,7 @@
 "An ability to contact another person and make oneself understood"
 ],
 "answer": 3,
-"explanation": "Adair emphasizes making contact with another person and being understood.",
+"explanation": "John Adair defined communication as the ability of one person to make contact with another and make themselves understood. It is not one-way, and it is not limited to facts.",
 "source": "notes"
 },
 {
@@ -32,7 +32,7 @@
 "The audience’s interpretation of a message"
 ],
 "answer": 1,
-"explanation": "Encoding turns abstract ideas into symbols; interpretation is decoding.",
+"explanation": "Encoding is the sender turning ideas into symbols such as words, pictures, signs, and marks. The receiver's interpretation is decoding, and the receiver's response is feedback.",
 "source": "notes"
 },
 {
@@ -44,7 +44,7 @@
 "Message"
 ],
 "answer": 2,
-"explanation": "Noise interferes with communication.",
+"explanation": "Noise is any barrier that affects a message as it is sent, received, or understood. Feedback is the receiver's response, and the message is the content itself.",
 "source": "notes"
 },
 {
@@ -56,7 +56,7 @@
 "Social context"
 ],
 "answer": 1,
-"explanation": "Cultural context includes learned behaviors and rules.",
+"explanation": "Cultural context is the learned behaviors and rules, like gestures, facial expressions, and practices, that shape an interaction. Physical context is the place, and psychological context is what people bring, like needs and values.",
 "source": "notes"
 },
 {
@@ -80,7 +80,7 @@
 "Charles Summer"
 ],
 "answer": 1,
-"explanation": "Louis Allen used the bridge-of-meaning description.",
+"explanation": "Louis Allen called communication a bridge of meaning. Adair stressed contact and being understood, and Haimann stressed passing information and understanding.",
 "source": "notes"
 },
 {
@@ -92,7 +92,7 @@
 "Physical model"
 ],
 "answer": 1,
-"explanation": "The interactive model is a two-way exchange in which roles alternate.",
+"explanation": "In the interactive model (Schramm, 1955), people take turns as sender and receiver and give feedback. In the transactional model they send and receive at the same time, not in turns.",
 "source": "notes"
 },
 {
@@ -104,7 +104,7 @@
 "Message"
 ],
 "answer": 3,
-"explanation": "The message is the content being communicated.",
+"explanation": "The message is the idea, information, or topic being sent. The channel is how it is sent, such as a phone call or email.",
 "source": "notes"
 },
 {
@@ -116,7 +116,7 @@
 "Schramm’s one-way model"
 ],
 "answer": 2,
-"explanation": "The transactional model involves simultaneous, interdependent communication.",
+"explanation": "In the transactional model (Barnlund, 1970), each person is speaker and listener at the same time. The interactive model only lets them alternate turns.",
 "source": "notes"
 },
 {
@@ -128,7 +128,7 @@
 "Passing information and understanding from one person to another"
 ],
 "answer": 3,
-"explanation": "Haimann emphasizes passing information and understanding between people.",
+"explanation": "Theo Haimann defined communication as passing information and understanding from one person to another. A broadcast with no receiver would be the opposite of this.",
 "source": "notes"
 },
 {
@@ -140,7 +140,7 @@
 "Completeness"
 ],
 "answer": 1,
-"explanation": "Concreteness means using specific details.",
+"explanation": "Concreteness means using specific, definite details instead of vague words. Conciseness means cutting unnecessary words, and completeness means including everything the audience needs.",
 "source": "notes"
 },
 {
@@ -200,7 +200,7 @@
 "Message, receiver, encoding, noise, sender, feedback"
 ],
 "answer": 1,
-"explanation": "The sender encodes; the receiver decodes; feedback follows the receiver’s response.",
+"explanation": "The order is sender, encoding, message through a channel, decoding, receiver, feedback. The sender must encode before anything is sent, and feedback comes last as the receiver's response.",
 "source": "notes"
 },
 {
@@ -212,7 +212,7 @@
 "Noise, then message"
 ],
 "answer": 0,
-"explanation": "The receiver first interprets the message, and the reply is feedback.",
+"explanation": "The receiver first decodes, or interprets, the text, and the reply that follows is feedback. Encoding is done by the sender, not the receiver.",
 "source": "notes"
 },
 {
@@ -236,7 +236,7 @@
 "All three models describe one-way communication"
 ],
 "answer": 2,
-"explanation": "These are the defining differences among the three models.",
+"explanation": "Linear is one-way with no immediate feedback, interactive is two-way with people taking turns, and transactional is simultaneous and interdependent. The wrong choices mix up these three traits.",
 "source": "notes"
 },
 {
@@ -248,7 +248,7 @@
 "Technical noise"
 ],
 "answer": 1,
-"explanation": "Semantic noise arises from confusing or ambiguous words and signs.",
+"explanation": "Semantic noise comes from confusing or ambiguous words, signs, or sentence structure. Physical noise is an outside sound like traffic, and technical noise is equipment failure.",
 "source": "notes"
 },
 {
@@ -260,7 +260,7 @@
 "Technical noise"
 ],
 "answer": 2,
-"explanation": "Psychological noise arises from thoughts or emotions that distract a person.",
+"explanation": "Psychological noise comes from a person's thoughts, emotions, or mental state, like anxiety. Physiological noise comes from a bodily condition instead.",
 "source": "notes"
 },
 {
@@ -284,7 +284,7 @@
 "The interactive model lets participants alternate roles."
 ],
 "answer": 0,
-"explanation": "The interactive model is two-way and includes feedback.",
+"explanation": "The interactive model is two-way and includes feedback, so calling it one-way is NOT true. One-way communication with no immediate feedback is the linear model.",
 "source": "notes"
 },
 {
@@ -320,7 +320,7 @@
 "A communicator may invent facts if that makes a message persuasive."
 ],
 "answer": 3,
-"explanation": "Ethical communicators do not falsify information.",
+"explanation": "Inventing facts is NOT ethical, even to persuade, because ethical communicators value truth and do not falsify information. The other three statements describe ethical communicators correctly.",
 "source": "notes"
 },
 {
@@ -332,7 +332,7 @@
 "Correctness — use accurate information"
 ],
 "answer": 2,
-"explanation": "Specific, definite details describe concreteness; conciseness removes unnecessary words.",
+"explanation": "Using specific, definite details is concreteness, not conciseness. Conciseness means removing unnecessary words.",
 "source": "notes"
 },
 {
@@ -344,7 +344,7 @@
 "Linear model"
 ],
 "answer": 3,
-"explanation": "The linear model describes one-way communication without immediate feedback.",
+"explanation": "A TV ad sends a message to an audience with no immediate reply, which is the one-way linear model. Interactive and transactional models need back-and-forth feedback.",
 "source": "notes"
 },
 {
@@ -356,7 +356,7 @@
 "Language is arbitrary."
 ],
 "answer": 0,
-"explanation": "The module states that languages change and new words enter dictionaries.",
+"explanation": "Languages DO change over time, and new words enter dictionaries, so this statement is NOT true. Language is also arbitrary and all languages have grammatical categories.",
 "source": "notes"
 }
 ]
