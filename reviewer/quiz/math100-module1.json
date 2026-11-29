@@ -248,7 +248,7 @@
 "It gives only the constant that is added or multiplied at each step of the sequence"
 ],
 "answer": 1,
-"explanation": "An explicit formula such as $a_{n} = 2n$ gives the 155th term directly: $a_{155} = 2(155) = 310$, with no need to list the 154 terms before it. The first option describes a rule that needs earlier terms, the third option is only a list of terms, and the fourth option describes d or r alone, not a formula for $a_{n}$.",
+"explanation": "An explicit formula such as $a_{n} = 2n$ gives the 155th term directly: $a_{155} = 2(155) = 310$, with no need to list the 154 terms before it. Defining each term from the one before needs all earlier terms, listing the first several terms is only a list, and giving only the constant added or multiplied describes d or r alone, not a formula for $a_{n}$.",
 "source": "notes"
 },
 {

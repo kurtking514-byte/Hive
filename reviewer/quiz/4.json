@@ -176,7 +176,7 @@
 "Execute the body; check the condition; if True return to the body, if False exit the loop"
 ],
 "answer": 3,
-"explanation": "In a post-test loop the body comes first, then the condition is checked. True sends control back to the body and False exits. The first option describes a pre-test loop.",
+"explanation": "In a post-test loop the body comes first, then the condition is checked. True sends control back to the body and False exits. Checking the condition before the body describes a pre-test loop.",
 "source": "notes"
 },
 {

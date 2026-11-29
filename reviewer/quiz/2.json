@@ -44,7 +44,7 @@
 "`print(\"It's 'fine'\")`"
 ],
 "answer": 0,
-"explanation": "The backslash is the escape character, so `\\'` lets an apostrophe sit inside a single-quoted string. The first wrong option ends its string at the inner double quote, the second ends at the apostrophe, and the last prints single quotes instead of double quotes.",
+"explanation": "The backslash is the escape character, so `\\'` lets an apostrophe sit inside a single-quoted string. `print(\"It's \"fine\"\")` ends its string at the inner double quote, `print('It's \"fine\"')` ends it at the apostrophe, and `print(\"It's 'fine'\")` prints single quotes instead of double quotes.",
 "source": "notes"
 },
 {

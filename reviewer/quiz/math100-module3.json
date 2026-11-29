@@ -224,7 +224,7 @@
 "A declarative sentence that is false cannot be a proposition, because propositions must be true."
 ],
 "answer": 3,
-"explanation": "A proposition must have a definite truth value, which may be either true or false. It need not be true. Commands and questions do not assert declarative propositions with definite truth values, while the false declarative sentence described in the last option can still be a proposition.",
+"explanation": "A proposition must have a definite truth value, which may be either true or false. It need not be true. Commands and questions do not assert declarative propositions with definite truth values, while a false declarative sentence can still be a proposition.",
 "source": "notes"
 },
 {

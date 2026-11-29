@@ -199,7 +199,7 @@
 "q": "Which list orders the layers of a computing system from L1 to L4?",
 "options": ["Hardware and signals, System software, Applications, People and purpose", "System software, Hardware and signals, Applications, People and purpose", "Hardware and signals, Applications, System software, People and purpose", "People and purpose, Applications, System software, Hardware and signals"],
 "answer": 0,
-"explanation": "L1 is hardware and signals, L2 is system software (operating system, drivers, runtimes), L3 is applications, and L4 is people and purpose. The last option lists the layers from L4 down to L1.",
+"explanation": "L1 is hardware and signals, L2 is system software (operating system, drivers, runtimes), L3 is applications, and L4 is people and purpose. Starting with People and purpose lists the layers from L4 down to L1.",
 "source": "notes"
 },
 {

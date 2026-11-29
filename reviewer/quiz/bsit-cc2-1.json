@@ -56,7 +56,7 @@
 "One that prints the number 1 over and over without ever stopping"
 ],
 "answer": 1,
-"explanation": "An algorithm may have zero inputs but must give at least one output and must finish. The last option never terminates and the third produces no output.",
+"explanation": "An algorithm may have zero inputs but must give at least one output and must finish. Printing 1 forever never terminates, and a program with no output breaks the output rule.",
 "source": "notes"
 },
 {

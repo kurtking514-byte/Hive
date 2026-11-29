@@ -104,7 +104,7 @@
 "Find V', then find T', then take the union of the two complements"
 ],
 "answer": 0,
-"explanation": "Work from the inside out: first T', then the intersection of V with T', then the outer complement. The second choice complements the wrong pieces. The third choice computes (V' intersect T)', which is a different set. The fourth choice computes V' union T', which equals (V intersect T)', not (V intersect T')'.",
+"explanation": "Work from the inside out: first T', then the intersection of V with T', then the outer complement. Starting from V intersect T complements the wrong pieces. Starting from V' intersect T computes (V' intersect T)', which is a different set. Taking the union of the two complements computes V' union T', which equals (V intersect T)', not (V intersect T')'.",
 "source": "notes"
 },
 {
@@ -128,7 +128,7 @@
 "The set {x | x is a positive number less than 0} has no elements"
 ],
 "answer": 2,
-"explanation": "The empty set is a subset of every set, including itself, so the third statement is false. The first is true because order does not matter. The second is true because repeated elements do not change a set. The fourth is true because no positive number is less than 0.",
+"explanation": "The empty set is a subset of every set, including itself, so the \"except itself\" statement is false. {1, 2, 3, 4} equals {4, 2, 1, 3} because order does not matter. {1, 2, 2, 3} equals {1, 2, 3} because repeated elements do not change a set. The set of positive numbers less than 0 is empty because no positive number is less than 0.",
 "source": "notes"
 },
 {
@@ -176,7 +176,7 @@
 "{6, 7, 8, 9, 10}"
 ],
 "answer": 0,
-"explanation": "A union B = {1, 2, 3, 4, 5, 6, 7}, and the elements of U not in it are {8, 9, 10}. Check with De Morgan: A' = {6, 7, 8, 9, 10}, B' = {1, 2, 3, 8, 9, 10}, and A' intersect B' = {8, 9, 10}. The second choice is A' union B', which equals (A intersect B)'. The third choice is A intersect B. The fourth choice is only A'.",
+"explanation": "A union B = {1, 2, 3, 4, 5, 6, 7}, and the elements of U not in it are {8, 9, 10}. Check with De Morgan: A' = {6, 7, 8, 9, 10}, B' = {1, 2, 3, 8, 9, 10}, and A' intersect B' = {8, 9, 10}. {1, 2, 3, 6, 7, 8, 9, 10} is A' union B', which equals (A intersect B)'. {4, 5} is A intersect B. {6, 7, 8, 9, 10} is only A'.",
 "source": "notes"
 },
 {
@@ -296,7 +296,7 @@
 "Subtract n(M) from n(H); add n(both); subtract that result from N"
 ],
 "answer": 0,
-"explanation": "First n(M union H) = n(M) + n(H) - n(both), then neither = N - n(M union H). With $N = 100$, $n(M) = 54$, $n(H) = 69$ and 35 in both: $54 + 69 - 35 = 88$ and $100 - 88 = 12$. The second order gives $100 - 35 - 54 - 69 = -58$, the third gives $123 - 100 + 35 = 58$, and the fourth gives $69 - 54 + 35 = 50$ and then $100 - 50 = 50$.",
+"explanation": "First n(M union H) = n(M) + n(H) - n(both), then neither = N - n(M union H). With $N = 100$, $n(M) = 54$, $n(H) = 69$ and 35 in both: $54 + 69 - 35 = 88$ and $100 - 88 = 12$. Subtracting n(both) from N first gives $100 - 35 - 54 - 69 = -58$, subtracting N from the sum gives $123 - 100 + 35 = 58$, and subtracting n(M) from n(H) gives $69 - 54 + 35 = 50$ and then $100 - 50 = 50$.",
 "source": "notes"
 },
 {

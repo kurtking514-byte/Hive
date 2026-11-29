@@ -80,7 +80,7 @@
 "About 0.1 seconds and about 7 seconds"
 ],
 "answer": 1,
-"explanation": "The short-term store lasts 0.5 to 2.0 seconds and short-term memory lasts about 20 seconds. The first option swaps them, and the others invent durations. The 1/10 second figure is long-term memory access time.",
+"explanation": "The short-term store lasts 0.5 to 2.0 seconds and short-term memory lasts about 20 seconds. Putting about 20 seconds first swaps them, and the other durations are made up. The 1/10 second figure is long-term memory access time.",
 "source": "notes"
 },
 {
@@ -104,7 +104,7 @@
 "A structured record of facts and skills derived from remembered events"
 ],
 "answer": 1,
-"explanation": "Short-term memory is a scratch-pad for temporary recall with rapid access and limited capacity. The first option describes long-term memory, the third iconic memory, and the fourth semantic memory.",
+"explanation": "Short-term memory is a scratch-pad for temporary recall with rapid access and limited capacity. The huge store with slow access is long-term memory, the brief visual after-image is iconic memory, and the structured record of facts is semantic memory.",
 "source": "notes"
 },
 {
@@ -176,7 +176,7 @@
 "First prepare the coffee, then drink it"
 ],
 "answer": 2,
-"explanation": "A production rule is a condition-action (if-then) statement. The first is a frame-style fact, the second a semantic association, and the fourth a script scene sequence.",
+"explanation": "A production rule is a condition-action (if-then) statement. A dog having four legs is a frame-style fact, cats with mice and fur is a semantic association, and preparing then drinking coffee is a script scene sequence.",
 "source": "notes"
 },
 {
@@ -236,7 +236,7 @@
 "Restructuring a problem after a sudden insight"
 ],
 "answer": 0,
-"explanation": "Inductive reasoning generalises from observations to unseen cases, such as concluding that all elephants have trunks. The second option is deductive, the third abductive, and the fourth is Gestalt problem solving.",
+"explanation": "Inductive reasoning generalises from observations to unseen cases, such as concluding that all elephants have trunks. A conclusion with mathematical certainty is deductive, forming a hypothesis is abductive, and restructuring after a sudden insight is Gestalt problem solving.",
 "source": "notes"
 },
 {
@@ -260,7 +260,7 @@
 "Recalling facts by recognition, through frames, scripts and production rules"
 ],
 "answer": 1,
-"explanation": "Problem solving is finding a solution to an unfamiliar situation, illustrated by Gestalt, problem space theory and analogy. The first option describes reasoning, the third memory, and the fourth knowledge organisation.",
+"explanation": "Problem solving is finding a solution to an unfamiliar situation, illustrated by Gestalt, problem space theory and analogy. Deriving new facts is reasoning, storing and retrieving knowledge is memory, and frames, scripts and production rules are knowledge organisation.",
 "source": "notes"
 },
 {

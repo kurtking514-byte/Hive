@@ -32,7 +32,7 @@
 "False, because the two values are equal so the not-equal test fails"
 ],
 "answer": 3,
-"explanation": "`!=` is the not-equal operator and is True only when the values differ. Since 10 equals 10, the result is False. The first option confuses `!=` with `==`, and comparisons can be printed like any other expression.",
+"explanation": "`!=` is the not-equal operator and is True only when the values differ. Since 10 equals 10, the result is False. Answering True confuses `!=` with `==`, and comparisons can be printed like any other expression.",
 "source": "notes"
 },
 {
