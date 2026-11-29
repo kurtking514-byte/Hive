@@ -38,10 +38,10 @@
 {
 "q": "A sequence has first differences that are not constant, but its second differences are all equal to the same non-zero constant. Its explicit formula has the form",
 "options": [
-"$a_{n} = a  \\cdot  r^{n-1}$",
-"$a_{n} = a  \\cdot  n^{2} + b  \\cdot  n + c$, with a not equal to 0",
+"$a_{n} = a \\cdot r^{n-1}$",
+"$a_{n} = an^{2} + bn + c,\\ a \\neq 0$",
 "$a_{n} = a_{1} + d(n - 1)$",
-"$a_{n} = a  \\cdot  n + b$"
+"$a_{n} = a \\cdot n + b$"
 ],
 "answer": 1,
 "explanation": "Constant non-zero second differences mean a quadratic sequence with formula $a \\cdot n^{2} + b \\cdot n + c$, where a equals half the second difference. For 3, 9, 19, 33 the first differences are 6, 10, 14 and the second difference is 4, so $a = 2$ and $a_{n} = 2n^{2} + 1$. The geometric and arithmetic forms need a common ratio or a common difference.",

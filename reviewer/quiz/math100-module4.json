@@ -41,7 +41,7 @@
 "memorizing a list of formulas so that every task can be finished immediately",
 "a set of routine drills built around the most recently covered technique",
 "a method that applies only to real-life word problems that have one fixed answer",
-"the application of Problem Based Learning to mathematical education using problems that may be non-routine, open-ended, and sometimes real-life"
+"using problem-based learning with non-routine, open-ended, or real-life problems"
 ],
 "answer": 3,
 "explanation": "Mathematical problem-solving applies Problem Based Learning to mathematics, and students learn by solving problems that may be non-routine, open-ended, and sometimes tied to real life. Memorized formulas and routine drills describe exercises, and the problems are not limited to real-life word problems with one fixed answer.",
@@ -113,7 +113,7 @@
 "Divide 5 by 234, then multiply the result by 2",
 "Multiply 234 by 2, then divide the result by 5",
 "Divide 234 by 5, then divide the result by 120",
-"Change 2 hours to 120 minutes, multiply 5 by 234, then divide the total minutes by 120"
+"Multiply 5 by 234, then divide by 120 minutes"
 ],
 "answer": 3,
 "explanation": "Convert the period length to 120 minutes, find the total minutes missed as $5 \\cdot 234 = 1170$, then divide by 120 to get 9.75 periods. The other orders mix up units or divide by the wrong quantity and do not give 9.75.",
@@ -339,7 +339,7 @@
 "q": "A student looks for two whole numbers with sum 12 and product 35, tries 4 and 8, gets product 32, and concludes that no such numbers exist. Which analysis is correct?",
 "options": [
 "The conclusion is correct, because 32 is not 35 and the guess already satisfied the sum.",
-"The conclusion is wrong, because guess and check uses each result to improve the next guess, and 5 and 7 give sum 12 and product 35.",
+"Wrong: guess and check improves each guess, and 5 and 7 work.",
 "The conclusion is wrong, because 6 and 6 give sum 12 and product 35.",
 "The conclusion is wrong, because 3 and 9 give sum 12 and product 35."
 ],
