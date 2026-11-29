@@ -8,7 +8,7 @@
 "Only official records"
 ],
 "answer": 0,
-"explanation": "History interprets surviving evidence.",
+"explanation": "History is an evidence-based interpretation of the past, built from surviving traces like documents, photos, and artifacts. Dates only put events in order, and no record copies the whole past.",
 "source": "notes"
 },
 {
@@ -20,7 +20,7 @@
 "Authenticity"
 ],
 "answer": 1,
-"explanation": "Provenance traces origin and custody.",
+"explanation": "Provenance is a source's origin and preservation history: who made it, when and where, and how it reached us. Authenticity asks if it is genuine, and credibility asks if it can be trusted.",
 "source": "notes"
 },
 {
@@ -32,7 +32,7 @@
 "Popular"
 ],
 "answer": 2,
-"explanation": "Authenticity concerns genuineness.",
+"explanation": "Authenticity asks whether a source is genuine or accurately reproduced. Being genuine does not make a source reliable or useful for every claim; that is a separate credibility question.",
 "source": "notes"
 },
 {
@@ -44,7 +44,7 @@
 "Bias"
 ],
 "answer": 1,
-"explanation": "Dates place events in sequence.",
+"explanation": "Dates establish sequence, or chronology, so events are not mixed up. Purpose and bias are found by analyzing the source, not by its date.",
 "source": "notes"
 },
 {
@@ -56,7 +56,7 @@
 "Chronology"
 ],
 "answer": 1,
-"explanation": "Credibility depends on the question.",
+"explanation": "Credibility asks whether a source's claims are trustworthy for a specific question. Provenance is about where it came from, and authenticity is about whether it is genuine.",
 "source": "notes"
 },
 {
@@ -68,7 +68,7 @@
 "Actors and voices"
 ],
 "answer": 3,
-"explanation": "WHO identifies participants and voices.",
+"explanation": "WHO identifies the participants, including visible and missing voices. Causes are WHY, time is WHEN, and place is WHERE.",
 "source": "notes"
 },
 {
@@ -80,7 +80,7 @@
 "Process"
 ],
 "answer": 3,
-"explanation": "A process is long-term change.",
+"explanation": "A process is long-term change over time, such as colonization or migration. An event is one specific happening at a set time and place.",
 "source": "notes"
 },
 {
@@ -92,7 +92,7 @@
 "Contextualizing"
 ],
 "answer": 1,
-"explanation": "Corroboration compares sources.",
+"explanation": "Corroborating means comparing a source with what other sources say. Sourcing asks who made it and why, and close reading looks at what the source itself says.",
 "source": "notes"
 },
 {
@@ -104,7 +104,7 @@
 "Materialist"
 ],
 "answer": 2,
-"explanation": "Great Man theory emphasizes individuals.",
+"explanation": "The Great Man, or hero-centered, lens focuses on individuals and their decisions. Annales looks at everyday life, and Materialist looks at economy and class.",
 "source": "notes"
 },
 {
@@ -116,7 +116,7 @@
 "Written source"
 ],
 "answer": 3,
-"explanation": "Laws are written records.",
+"explanation": "A law is a written source, like letters and newspapers, because it gives statements and rules in text. Oral sources are interviews and testimonies.",
 "source": "notes"
 },
 {
@@ -128,7 +128,7 @@
 "Recurring cycles"
 ],
 "answer": 0,
-"explanation": "It studies ordinary people and daily life.",
+"explanation": "Annales, or Social History, studies everyday life and ordinary people: their work, food, beliefs, and communities. It is the opposite of focusing on leaders only.",
 "source": "notes"
 },
 {
@@ -140,7 +140,7 @@
 "Visual sources"
 ],
 "answer": 1,
-"explanation": "They help authenticate digital items.",
+"explanation": "Metadata, upload history, and file origin help check whether a digital source is genuine. Material sources are physical objects, checked through clues like paper and ink.",
 "source": "notes"
 },
 {
@@ -152,7 +152,7 @@
 "Material"
 ],
 "answer": 2,
-"explanation": "It summarizes established information.",
+"explanation": "An encyclopedia is tertiary because it summarizes information that others have already studied. Primary sources come from the period itself, and secondary sources interpret them.",
 "source": "notes"
 },
 {
@@ -164,7 +164,7 @@
 "Class, labor, resources, conflict"
 ],
 "answer": 3,
-"explanation": "These are its central factors.",
+"explanation": "Materialist, or Marxist, theory focuses on economy, class, ownership, labor, and conflict. Heroic choices belong to Great Man theory, and colonial narratives to the postcolonial lens.",
 "source": "notes"
 },
 {
@@ -176,7 +176,7 @@
 "They are close to the event"
 ],
 "answer": 0,
-"explanation": "Primary sources can be biased or altered.",
+"explanation": "Primary sources are NOT automatically accurate; they can be biased, mistaken, or altered. The other statements are true, since primary sources come from or are closely tied to the period.",
 "source": "notes"
 },
 {
@@ -188,7 +188,7 @@
 "Written—law"
 ],
 "answer": 1,
-"explanation": "Metadata is digital, not material.",
+"explanation": "Metadata belongs to digital sources, not material ones. Material sources are physical objects like artifacts, buildings, and clothing.",
 "source": "notes"
 },
 {
@@ -200,7 +200,7 @@
 "Depends on fame"
 ],
 "answer": 2,
-"explanation": "Relation to the question determines type.",
+"explanation": "Whether a source counts as primary, secondary, or tertiary depends on the research question. Age or fame alone does not decide it.",
 "source": "notes"
 },
 {
@@ -212,7 +212,7 @@
 "Purpose clues"
 ],
 "answer": 0,
-"explanation": "These are physical features.",
+"explanation": "Paper, ink, seals, and signatures are physical clues for checking authenticity. Digital clues are things like metadata and upload history.",
 "source": "notes"
 },
 {
@@ -224,7 +224,7 @@
 "Internal—bias"
 ],
 "answer": 2,
-"explanation": "Claim plausibility is internal criticism.",
+"explanation": "Checking whether claims are plausible is internal criticism, which looks at what the source says. External criticism checks origin: authorship, date, place, and form.",
 "source": "notes"
 },
 {
@@ -236,7 +236,7 @@
 "High provenance guarantees high credibility"
 ],
 "answer": 3,
-"explanation": "Criteria are evaluated separately.",
+"explanation": "Provenance, authenticity, and credibility are rated separately, so clear origin does NOT guarantee trustworthy claims. A source can have high provenance but only moderate credibility.",
 "source": "notes"
 },
 {
@@ -248,7 +248,7 @@
 "What does it imply?"
 ],
 "answer": 0,
-"explanation": "Provenance tracks transmission.",
+"explanation": "\"How did it reach us?\" is about preservation and transmission, which is provenance. Questions about wording and viewpoint belong to internal criticism.",
 "source": "notes"
 },
 {
@@ -260,7 +260,7 @@
 "How preserved?"
 ],
 "answer": 2,
-"explanation": "Internal analysis examines perspective.",
+"explanation": "Internal criticism checks what a source says, including its viewpoint, bias, purpose, and audience. Whether it is a copy, where it was made, and how it was preserved are external questions.",
 "source": "notes"
 },
 {
@@ -272,7 +272,7 @@
 "For whom was it made?"
 ],
 "answer": 3,
-"explanation": "Audience is the intended recipient.",
+"explanation": "\"For whom was it made?\" asks about the intended audience, which is part of a source's provenance. The other choices ask about place of origin and preservation.",
 "source": "notes"
 },
 {
@@ -284,7 +284,7 @@
 "Context then close reading"
 ],
 "answer": 0,
-"explanation": "Sourcing identifies creator and purpose.",
+"explanation": "Sourcing asks who made it and why, and contextualizing then asks what was happening at the time. Close reading and corroborating come after that.",
 "source": "notes"
 },
 {
@@ -296,7 +296,7 @@
 "Assume authenticity"
 ],
 "answer": 1,
-"explanation": "Evaluation begins with the research question.",
+"explanation": "Start with the research question, then assess the source, then explain its limits. Accepting a source or choosing a conclusion before checking skips the evidence.",
 "source": "notes"
 },
 {
@@ -308,7 +308,7 @@
 "Photos are unusable."
 ],
 "answer": 0,
-"explanation": "A photo records one angle and moment.",
+"explanation": "A photo shows one angle and one moment, so it supports only a limited claim about what is inside the frame. Other written or oral sources are needed to explain the whole event.",
 "source": "notes"
 },
 {
@@ -320,7 +320,7 @@
 "Tertiary automatically"
 ],
 "answer": 2,
-"explanation": "Unknown origin weakens provenance.",
+"explanation": "If you cannot tell who made it or where it came from, its provenance is unclear, so it must be used with caution. Unclear origin makes credibility less certain, not more.",
 "source": "notes"
 },
 {
@@ -332,7 +332,7 @@
 "Authentic but limited in credibility"
 ],
 "answer": 3,
-"explanation": "Authenticity and credibility differ.",
+"explanation": "A source can be genuine (authentic) but still biased, so its credibility is limited. Authenticity and credibility are separate tests.",
 "source": "notes"
 },
 {
@@ -344,7 +344,7 @@
 "They can help interpret"
 ],
 "answer": 1,
-"explanation": "Lenses do not guarantee a sole reading.",
+"explanation": "Theory lenses do NOT guarantee one interpretation; each one only emphasizes certain parts of an event. They help interpret the past but should not replace evidence.",
 "source": "notes"
 },
 {
@@ -356,7 +356,7 @@
 "Usefulness and credibility"
 ],
 "answer": 0,
-"explanation": "Catalogs are expert; fit of wording is content.",
+"explanation": "Archive records and catalogs are expert clues, and language or names that fit the period are content clues. Physical clues are paper and ink, and digital clues are metadata.",
 "source": "notes"
 }
 ]
