@@ -3,9 +3,9 @@
 "q": "History is best defined as",
 "options": [
 "An evidence-based interpretation of the past",
-"A list of dates",
-"A complete copy of the past",
-"Only official records"
+"A complete list of important dates and names",
+"An exact and complete copy of the past",
+"A collection of official government records only"
 ],
 "answer": 0,
 "explanation": "History is an evidence-based interpretation of the past, built from surviving traces like documents, photos, and artifacts. Dates only put events in order, and no record copies the whole past.",
@@ -158,13 +158,13 @@
 {
 "q": "Materialist theory emphasizes",
 "options": [
-"Colonial narratives",
-"Progress alone",
-"Heroic choices",
+"Colonial power and silenced local voices",
+"Steady forward progress and reform",
+"Heroic choices of great individuals",
 "Class, labor, resources, conflict"
 ],
 "answer": 3,
-"explanation": "Materialist, or Marxist, theory focuses on economy, class, ownership, labor, and conflict. Heroic choices belong to Great Man theory, and colonial narratives to the postcolonial lens.",
+"explanation": "Materialist, or Marxist, theory focuses on economy, class, ownership, labor, and conflict. Heroic individuals belong to Great Man theory, colonial power to the postcolonial lens, and forward progress to the linear lens.",
 "source": "notes"
 },
 {
@@ -254,10 +254,10 @@
 {
 "q": "Internal criticism asks",
 "options": [
-"Is it a copy?",
-"Where made?",
+"Is it an original or a copy?",
+"Where and when was it made?",
 "What viewpoint is present?",
-"How preserved?"
+"How was it preserved over time?"
 ],
 "answer": 2,
 "explanation": "Internal criticism checks what a source says, including its viewpoint, bias, purpose, and audience. Whether it is a copy, where it was made, and how it was preserved are external questions.",
@@ -290,10 +290,10 @@
 {
 "q": "Best evaluation sequence is",
 "options": [
-"Accept then check",
+"Accept the source, then look for problems",
 "Question, assess source, explain limits",
-"Choose conclusion first",
-"Assume authenticity"
+"Choose the conclusion, then find sources",
+"Assume it is authentic, then interpret it"
 ],
 "answer": 1,
 "explanation": "Start with the research question, then assess the source, then explain its limits. Accepting a source or choosing a conclusion before checking skips the evidence.",
@@ -302,10 +302,10 @@
 {
 "q": "A photo alone proves an entire event. Best correction?",
 "options": [
-"It supports a limited frame-based claim; corroborate.",
-"All photos are tertiary.",
-"Age proves caption.",
-"Photos are unusable."
+"It supports a limited claim; corroborate it",
+"All photos count as tertiary sources",
+"Its age proves the caption is accurate",
+"Photos cannot be used as evidence at all"
 ],
 "answer": 0,
 "explanation": "A photo shows one angle and one moment, so it supports only a limited claim about what is inside the frame. Other written or oral sources are needed to explain the whole event.",
