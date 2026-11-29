@@ -251,7 +251,7 @@
 "It prints Items: 3, because Python converts the integer to text during concatenation",
 "It raises a NameError, because n must be defined with a type before it is used",
 "It prints Items: followed by 3 on a new line, because + adds a line break",
-"An error occurs, because + concatenates strings and n is an integer; passing the pieces separated by commas to print() avoids it"
+"An error occurs, because + cannot join a string and an integer"
 ],
 "answer": 3,
 "explanation": "Concatenation with `+` joins two strings. Mixing a string with an integer raises an error. Commas in `print()` are the notes' way to combine text and numbers.",
