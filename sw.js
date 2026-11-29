@@ -16,7 +16,7 @@ const CORE = ['./', './index.html', './styles.css', './app.js', './config.js', '
 async function lessonFiles(c) {
   const r = await c.match('./reviewer/lessons.json'); if (!r) return [];
   const list = await r.clone().json().catch(() => []);
-  return list.flatMap(l => [l.notes && `./reviewer/notes/${l.id}.txt`, l.quiz && `./reviewer/quiz/${l.id}.json`]).filter(Boolean);
+  return list.flatMap(l => [l.notes && `./reviewer/notes/${l.id}.txt`, l.short && `./reviewer/short/${l.id}.txt`, l.quiz && `./reviewer/quiz/${l.id}.json`]).filter(Boolean);
 }
 
 /* A new version downloads the whole reviewer before it takes over, so after an update every

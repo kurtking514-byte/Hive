@@ -225,7 +225,8 @@ async function renderSubject(subj, lessonId, tab) {
   if (!L.length) L = all.filter(l => l.exam === examSel);
   if (!L.length) { location.replace('#/review'); return; }
   const lesson = L.find(l => l.id === lessonId) || L.find(l => l.id === st.last?.[subj]) || L[0];
-  tab = tab === 'quiz' ? 'quiz' : 'notes';
+  /* "For Exam" is a shorter version of the notes, only on lessons that have one (short: true) */
+  tab = tab === 'quiz' ? 'quiz' : tab === 'exam' && lesson.short ? 'exam' : 'notes';
   if (lesson.id !== lessonId || tab !== (location.hash.split('/')[4] || '')) {
     history.replaceState(null, '', `#/s/${encodeURIComponent(subj)}/${encodeURIComponent(lesson.id)}/${tab}`);
   }
@@ -241,11 +242,15 @@ async function renderSubject(subj, lessonId, tab) {
   document.querySelectorAll('#tabs [data-tab]').forEach(a => {
     a.href = `#/s/${encodeURIComponent(subj)}/${encodeURIComponent(lesson.id)}/${a.dataset.tab}`;
     a.setAttribute('aria-selected', String(a.dataset.tab === tab));
+    if (a.dataset.tab === 'exam') a.hidden = !lesson.short;
   });
   const box = $('#lessonBody');
   box.innerHTML = '<p class="meta">Loading…</p>';
   try {
-    if (tab === 'notes') { box.innerHTML = notesHtml(await getText(`./reviewer/notes/${lesson.id}.txt`), lesson); renderMath(box); }
+    if (tab === 'notes' || tab === 'exam') {
+      box.innerHTML = notesHtml(await getText(`./reviewer/${tab === 'exam' ? 'short' : 'notes'}/${lesson.id}.txt`), lesson);
+      renderMath(box);
+    }
     else renderQuiz(await getText(`./reviewer/quiz/${lesson.id}.json`), lesson);
   } catch (e) {
     box.innerHTML = `<p class="meta">${navigator.onLine ? "Couldn't load this lesson." : 'This lesson isn’t saved on your phone yet. Open it once with signal.'}</p>`;
