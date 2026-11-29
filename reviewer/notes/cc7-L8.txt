@@ -123,37 +123,19 @@ SYSTEM USABILITY SCALE (SUS)
 ⚙ Q8: I found the system very awkward to use.
 ⚙ Q9: I felt very confident using the system.
 ⚙ Q10: I needed to learn a lot of things before I could get going with this system.
-Interpreting scores:
-⚙ The numbers are added together.
-⚙ The sum is multiplied by 2.5 to convert the original score of 0 to 40 into 0 to 100.
-⚙ A new number is created and interpreted.
-★ SUS above 68: above average. SUS below 68: below average.
-⚙ The best way to interpret results is to "normalize" the scores into a percentile ranking.
-Added example: to get the 0 to 40 total, each odd item (positive statements) scores its response minus 1, and each even item (negative statements) scores 5 minus its response, so every item gives 0 to 4.
-
-EXAMPLE: COMPUTING A SUS SCORE
-Added example: a user answers Q1 to Q10 with 4, 2, 4, 1, 4, 2, 5, 1, 4, 2.
-⚙ Odd items (Q1, Q3, Q5, Q7, Q9) answered 4, 4, 4, 5, 4 give 3, 3, 3, 4, 3, which total 16.
-⚙ Even items (Q2, Q4, Q6, Q8, Q10) answered 2, 1, 2, 1, 2 give 3, 4, 3, 4, 3, which total 17.
-⚙ Total = 16 + 17 = 33 out of 40.
-⚙ SUS = 33 x 2.5 = 82.5
-★ 82.5 is above 68, so the system's usability is above average.
-
 COMMON MISTAKES
 ⚙ Thinking usability is measured only at the end. It is measured throughout development.
 ⚙ Mixing up time on task (time) with efficiency (effort).
 ⚙ Putting moderator rapport under environment bias. It is moderator bias; room size is environment bias.
 ⚙ Confusing selection bias (who is picked) with social desirability bias (being overly positive in person).
 ⚙ Letting the test monitor also collect the data, which risks the observer-expectancy effect.
-⚙ Forgetting to multiply the SUS total by 2.5.
-⚙ Reading a SUS of 68 or below as above average. Above 68 is above average.
 
 EXAM TIPS
 ⚙ Know the seven objectives as the lecture's outline: definition, usability, performance, issue-based, self-reported, behavioral and psychological metrics, usability testing.
 ⚙ Memorize the five performance metrics: task success, time on task, errors, efficiency, learnability.
 ⚙ Memorize the six bias sources: participant, task, method, artifact, environment, moderator.
 ⚙ Memorize the usability testing steps in order: planning, set user tasks, recruit testers, facilitate.
-⚙ SUS: 10 questions, 5 responses, 0 to 40 times 2.5 gives 0 to 100, and 68 is the average.
+⚙ SUS: 10 questions with 5 responses each.
 
 SELF-TEST
 Q: What is usability?
@@ -166,7 +148,3 @@ Q: What effect is avoided by having someone other than the test monitor collect 
 ★ The observer-expectancy effect.
 Q: What are the steps of usability testing?
 ★ Planning, set user tasks, recruit testers, facilitate or moderate testing.
-Q: How is a SUS total of 0 to 40 converted to 0 to 100?
-★ Multiply it by 2.5.
-Q: A system scores 60 on the SUS. How is it interpreted?
-★ Below average, because it is below 68.

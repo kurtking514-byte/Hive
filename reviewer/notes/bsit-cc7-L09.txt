@@ -196,7 +196,7 @@ SYSTEM USABILITY SCALE (SUS)
 ★ The SUS was created by John Brooke in 1986.
 ★ The SUS is a reliable, low-cost, multi-purpose survey tool used to measure the perceived usability of software, hardware, websites, and applications.
 ★ SUS structure: 10 standardized items scored on a 5-point Likert scale ranging from 1 (Strongly Disagree) to 5 (Strongly Agree).
-EASIER: The SUS is a short 10-question form where users rate each statement from 1 to 5, and you turn their answers into one usability score.
+EASIER: The SUS is a short 10-question form where users rate each statement from 1 to 5.
 
 THE 10 STANDARD SUS QUESTIONS
 ★ Odd-numbered items (1, 3, 5, 7, 9) are positively worded; even-numbered items (2, 4, 6, 8, 10) are negatively worded.
@@ -212,34 +212,8 @@ Item 9 (Positive): I felt very confident using the system.
 Item 10 (Negative): I needed to learn a lot of things before I could get going with this system.
 EASIER: The items take turns, good statement then bad statement, so users have to read each one instead of ticking the same column every time.
 
-HOW TO CALCULATE THE SUS SCORE
-⚙ Step 1: for odd-numbered questions (1, 3, 5, 7, 9), subtract 1 from the raw score: $x - 1$.
-⚙ Step 2: for even-numbered questions (2, 4, 6, 8, 10), subtract the raw score from 5: $5 - x$.
-⚙ Step 3: add all 10 converted scores together (range $0$ to $40$) and multiply the sum by $2.5$.
-⚙ Step 4: the final result is a composite score on a scale from $0$ to $100$.
-★ SUS formula: $\text{SUS} = (\text{sum of 10 converted scores}) \times 2.5$
-EASIER: Each item becomes a number from 0 to 4 where higher is always better, you add the ten numbers, and multiplying by 2.5 stretches the 0 to 40 total into 0 to 100.
-The SUS score is not a percentage, even though it runs from 0 to 100.
-
-EXAMPLE: CALCULATING A SUS SCORE
-Added example: one participant gives these raw answers: Item 1 = 4, Item 2 = 2, Item 3 = 5, Item 4 = 1, Item 5 = 4, Item 6 = 2, Item 7 = 4, Item 8 = 1, Item 9 = 5, Item 10 = 2.
-Odd items: $(4-1) + (5-1) + (4-1) + (4-1) + (5-1) = 3 + 4 + 3 + 3 + 4 = 17$
-Even items: $(5-2) + (5-1) + (5-2) + (5-1) + (5-2) = 3 + 4 + 3 + 4 + 3 = 17$
-Sum and convert: $(17 + 17) \times 2.5 = 34 \times 2.5 = 85$
-The SUS score is 85, which is above the industry average of 68.
-
-INTERPRETING SUS SCORES
-★ Industry average benchmark: 68.
-★ SUS > 68: Above Average usability (the system is generally acceptable).
-★ SUS < 68: Below Average usability (the system has significant usability issues).
-★ Percentile Ranking: scores should be normalized against published industry datasets to determine relative percentile ranks, for example a score of 80.3 corresponds to the 90th percentile, Grade A.
-EASIER: 68 is the middle line; above it is good, below it means the design has real problems, and 80.3 or higher puts you in the top 10 percent.
-
 COMMON MISTAKES
 Confusing slips with mistakes: a slip has the right goal but a wrong action; a mistake comes from a wrong mental model or misleading UI cue.
-Subtracting 1 from even items: even (negative) items use $5 - x$, not $x - 1$.
-Forgetting to multiply by 2.5: the converted sum only runs from 0 to 40; the final SUS score runs from 0 to 100.
-Reading a SUS score as a percentage: a score of 68 means average, not 68 percent.
 Confusing successful task time with failed task time: successful task time averages only those who succeeded; failed task time is time spent before abandoning or running out of time.
 Treating self-reported metrics as objective: self-reported data is subjective; behavioral and psychological data is objective.
 Mixing up selection bias and social desirability bias: selection bias is about who is chosen; social desirability bias is about participants being overly positive to avoid offending the researcher.
@@ -249,7 +223,7 @@ Memorize the 5 pillars with their pairs: Effectiveness/Useful, Efficiency/Usable
 Memorize the six issue-based bias groups: Participant, Task, Method, Artifact, Environment, Moderator.
 Memorize the three semantic differential subscales: Creativity, Function, Comfort.
 Memorize the order of the 4 usability testing steps: Planning, Set User Tasks, Recruit Testers, Facilitate / Moderate Testing.
-Remember SUS facts: John Brooke, 1986, 10 items, 5-point Likert scale, benchmark 68, 80.3 is the 90th percentile (Grade A).
+Remember SUS facts: John Brooke, 1986, 10 items, 5-point Likert scale.
 GSR measures stress and arousal through the skin; EEG measures cognitive load through brain signals.
 
 SELF-TEST
@@ -257,8 +231,6 @@ Q: Who created the System Usability Scale, and in what year?
 ★ John Brooke, in 1986.
 Q: A user knows they want to type "save" but types "svae". Is this a slip or a mistake?
 ★ A slip, because the goal was correct and the action was unintentional.
-Q: What do you do to the raw score of an even-numbered SUS item?
-★ Subtract the raw score from 5.
 Q: Which bias is prevented by separating the survey collector from the test facilitator?
 ★ The Observer-Expectancy Effect.
 Q: What testing format uses ad-hoc participants in public settings?
