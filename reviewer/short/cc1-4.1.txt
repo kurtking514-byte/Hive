@@ -1,0 +1,70 @@
+4.1 Character Encoding Standards
+Short version for the exam
+
+THE BIG IDEA
+★ Character code: a bit pattern linked to each character. A character code standard is the full list.
+★ The six codes: ASCII, ISO, JIS, EBCDIC, Unicode, EUC. Plus zoned decimal (not a character code, but grouped with them).
+★ Character corruption (garbled characters): the sender and receiver use different codes, so the text turns into nonsense.
+EASIER: A character code is a shared dictionary of number-to-character pairs. Different dictionaries means garbage.
+
+WHO MADE WHAT
+⚙ ASCII: ANSI (American standards body), 1963. 7-bit.
+⚙ ISO code (ISO 646): ISO, 1967, based on ASCII. 7-bit.
+⚙ JIS: JISC (Japan), based on ISO. Adds Japanese characters.
+⚙ EBCDIC: IBM. 8-bit. De facto standard for mainframes.
+⚙ Unicode: Apple, IBM, Microsoft. Standardized as ISO/IEC 10646.
+⚙ EUC: AT&T, for UNIX.
+
+ASCII
+★ 7 code bits: $2^{7} = 128$ characters (0 to 127). In a byte, the 8th bit is a parity bit for error checking.
+★ Codes 0 to 31 and 127 are control codes. 32 is space. 33 to 126 are printable.
+★ Anchors: digit 0 = 48, A = 65, a = 97. Lowercase = capital + 32.
+⚙ Find a code: anchor + position. H is 7 after A, so H = 72 (Hex 48, Binary 1001000).
+⚙ Decode 1001101: 64 + 8 + 4 + 1 = 77, and 77 − 65 = 12, so M.
+★ Even parity: the parity bit makes the total count of 1s even. C = 1000011 has three 1s, so parity is 1: 11000011.
+★ ASCII has no characters for Japanese, Chinese, Korean or Arabic.
+
+ISO AND JIS
+★ ISO took ASCII and made it international, so each country could adjust it.
+★ ISO 8859 family are 8-bit. ISO-8859-8-I is the IANA name for the Hebrew one.
+★ JIS is Japan's version of ISO code, set by JISC.
+
+EBCDIC
+★ Extended Binary Coded Decimal Interchange Code. 8-bit, by IBM.
+★ De facto standard: standard by wide use, not official approval. 1960s computers were mostly IBM.
+⚙ Read the table column first, then row: A is C1, not 1C.
+★ Capitals: A–I = C1–C9, J–R = D1–D9, S–Z = E2–E9.
+★ Lowercase: a–i = 81–89, j–r = 91–99, s–z = A2–A9.
+★ Digits 0–9 = F0–F9. Space = 40.
+⚙ CAT = C3 C1 E3 in EBCDIC, but 43 41 54 in ASCII. Same word, different bytes.
+
+UNICODE
+★ One code for all the world's languages. First proposed as 2 bytes.
+★ UCS-2 = 2 bytes per character. UCS-4 = 4 bytes.
+★ Code point: the character's ID, written U+ and hex. U+0041 is A.
+★ UTF-8: 1 to 4 bytes. Codes 0 to 127 are 1 byte and match ASCII.
+★ UTF-16: 2 bytes for common characters (4 for rare ones).
+⚙ Euro sign U+20AC in UTF-8 uses the 3-byte pattern 1110xxxx 10xxxxxx 10xxxxxx: E2 82 AC.
+EASIER: The code point is the ID number. UTF-8 and UTF-16 are ways to pack that number into bytes.
+
+EUC (EXTENDED UNIX CODE)
+★ Alphanumeric = 1 byte. Kanji or kana = 2 bytes.
+★ EUC kanji = JIS kanji code + hex 80 on EACH byte.
+⚙ JIS 30 21 becomes B0 A1.
+EASIER: Adding 80 turns on the first bit as a flag that says "this byte is kanji".
+
+ZONED DECIMAL
+★ 1 digit per byte. Lower 4 bits: the digit in BCD. Upper 4 bits: zone bits.
+★ EBCDIC zone = F (1111). ASCII and JIS zone = 3 (0011).
+★ Sign goes on the LAST (rightmost) digit: C (1100) = plus, D (1101) = minus.
+⚙ +672 = F6 F7 C2
+⚙ −1905 = F1 F9 F0 D5
+⚙ Decode F2 F0 C4: +204
+EASIER: Each byte is half label, half digit. Label F for normal digits, C or D on the last digit.
+
+WATCH OUT
+⚙ ASCII has 128 codes, not 256.
+⚙ The sign goes on the rightmost digit, not the first.
+⚙ C is plus, D is minus.
+⚙ EUC adds 80 to each byte, not once.
+⚙ UCS-2 is 2 bytes, UCS-4 is 4 bytes.

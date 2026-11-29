@@ -1,0 +1,64 @@
+5.0-5.1 Introduction and Understanding a Project
+Short version for the exam
+
+KEY TERMS
+★ Project: a temporary endeavor with a unique purpose.
+★ Operations (business as usual, BAU): ongoing, repetitive work that keeps the organization stable.
+★ Constraints: limits like resources (time, money, materials), scope and quality.
+★ Scope: what is and isn't included.
+★ Deliverable: the final product, service or result handed over.
+★ Stakeholders: people affected by or interested in the project.
+★ Progressive elaboration: refining goals and plans as new information comes in.
+EASIER: A project is like a wedding: start, end, one unique result. Operations are like cooking dinner every night.
+
+PROJECT VS OPERATIONS
+★ 3 key characteristics: temporary, unique output, goal-oriented.
+★ Operations are ongoing and keep things stable. Projects are finite and bring change.
+⚙ Test: has an end? unique result? goal that brings change? Yes to all = project.
+⚙ Daily emails, monthly payroll, weekly meetings: operations.
+⚙ New banking app by December, moving offices: projects.
+
+5 FEATURES OF A PROJECT
+⚙ Temporary: defined start and end.
+⚙ Unique output: no two projects are identical.
+⚙ Progressive elaboration: plans get more detailed as you go.
+⚙ Constraints: time, money, materials, scope, quality.
+⚙ Resource and quality requirements: use resources well to meet quality.
+
+VIDEO'S CHARACTERISTICS
+⚙ Temporary: if the work never stops, it's BAU.
+⚙ Brings change: outputs change how BAU works.
+⚙ Unique: similar projects still give different results.
+⚙ Cross-functional: involves several departments, often global.
+⚙ Risky: more uncertain than BAU because you do things for the first time.
+
+KOREA PROJECT EXAMPLES
+⚙ E-government: public informatization. 756 projects incl. KOSIS (as of March 2018).
+⚙ Smart factory: automation with IoT, MES, PLM, SCM. 5,003 by end of 2017, goal 20,000 by 2022.
+⚙ Next Generation Finance: integrated business and IT for banks, since 2000 (Shinhan, Hana, Daegu...).
+
+ORGANIZATIONAL STRUCTURES
+★ Functional: departments by function. PM has limited authority. Efficient, but slow and less cross-department teamwork.
+★ Matrix: report to both a functional manager and a PM. Shares resources, but two bosses cause conflict.
+⚙ Weak matrix: low PM authority. Balanced: shared. Strong: high.
+★ Projectized: built around projects. PM has full authority. Fast decisions, but less job stability after the project.
+★ PM authority, lowest to highest: functional, weak, balanced, strong, projectized.
+⚙ Two bosses with equal say = balanced matrix. Teams that disband after a client project = projectized.
+
+PROJECT MANAGER
+★ Makes sure goals are met within constraints.
+★ 5 responsibilities: scope (what), schedule (time), cost (money), risk, quality.
+★ 4 skills: problem-solving, communication, negotiation, leadership.
+
+PMO (PROJECT MANAGEMENT OFFICE)
+★ Unit that centralizes and standardizes project management. Provides governance and best practices.
+⚙ Supportive: templates, training (a coach).
+⚙ Controlling: enforces standards (a referee).
+⚙ Directive: directly manages projects (the boss).
+★ 4 roles: governance, resource allocation, risk management, performance tracking.
+★ A PM runs ONE project. A PMO oversees MANY.
+
+WATCH OUT
+⚙ Routine work with no end date is operations, not a project.
+⚙ Weak matrix = LOW PM authority. Strong = HIGH.
+⚙ Full PM authority is projectized, not functional.

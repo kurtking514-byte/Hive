@@ -1,0 +1,63 @@
+6.2 Style Sheet Languages
+Short version for the exam
+
+THE BIG IDEA
+★ Style sheet language: describes how structured documents are presented (screens, printers, speech).
+★ CSS (Cascading Style Sheets): the main one on the web. Colors, fonts, spacing, layout.
+★ Without CSS, pages are plain unstyled text and images.
+EASIER: HTML says "this is a heading". CSS says "make it blue, large, and centered".
+
+HISTORY
+★ Early web: styling inside HTML with font, color, bgcolor attributes. Too messy for big sites.
+★ CSS proposed by Håkon Wium Lie and Bert Bos (1996 in the lesson). Separates content from presentation.
+⚙ CSS1 (1996): fonts, colors, text.
+⚙ CSS2 (1998): positioning, z-index, media types.
+⚙ CSS2.1 (2011): fixed CSS2's errors.
+⚙ CSS3 (2011 to now): modularization. Features like transitions, animations, flexbox are separate modules.
+EASIER: CSS1 basics, CSS2 placing things, CSS2.1 fixes, CSS3 split into modules.
+
+SELECTORS
+★ Selector: which elements get the style.
+⚙ Type selector: tag name. h1 { color: blue; }
+⚙ Class selector: starts with a dot. .highlight { background-color: yellow; }
+⚙ ID selector: starts with #. #main-header { font-size: 24px; }
+⚙ Attribute selector: by attribute. a[target="_blank"] { color: green; }
+★ A class can be shared by many elements. An ID is unique to one.
+
+RULES
+★ Declaration: property: value; (colon in the middle, semicolon at the end).
+★ Ruleset: selector plus its declarations.
+⚙ p { font-family: Arial, sans-serif; line-height: 1.5; }
+⚙ Comments go between /* and */.
+EASIER: Selector says WHO, property says WHAT, value says HOW.
+⚙ All h2 green and 20px: h2 { color: green; font-size: 20px; }
+
+SPECIFICITY (WHICH RULE WINS)
+★ Weakest to strongest: type, class, ID, inline style. Same strength: the later rule wins.
+⚙ p is black, .special is blue, #unique is red. A p with both class and id is red.
+
+LINKING CSS TO HTML
+★ External: separate .css file, linked in <head>. Best for big sites.
+⚙ <link rel="stylesheet" href="styles.css">
+★ Internal: a <style> tag in <head>. Good for one page.
+⚙ <style> body { background-color: #f0f0f0; } </style>
+★ Inline: style attribute on one tag. Discouraged, hard to maintain.
+⚙ <p style="color: red;">This is a red paragraph.</p>
+EASIER: External is one wardrobe for the whole house. Internal is a closet for one room. Inline is sewing color onto one shirt.
+⚙ 20 pages, one look: one styles.css linked from every page. Change one file, all pages change.
+
+USES
+⚙ Looks, responsive design (desktop, tablet, phone), accessibility (high contrast, bigger fonts), print styles with media queries.
+
+BEST PRACTICES
+⚙ Organize and comment. Use external stylesheets.
+⚙ Naming conventions like BEM (Block, Element, Modifier).
+⚙ Keep files small. Test across browsers.
+⚙ Preprocessors like Sass or LESS add variables, nesting, functions.
+
+WATCH OUT
+⚙ Missing semicolons between declarations break the rule.
+⚙ CSS uses a colon, not =.
+⚙ Dot is class, # is ID.
+⚙ <link> goes in <head>, not <body>.
+⚙ CSS is a style sheet language, not a programming language.

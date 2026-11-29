@@ -1,0 +1,61 @@
+4.3 Nyquist Theorem
+Short version for the exam
+
+KEY TERMS
+★ Nyquist Theorem: the minimum rate to sample an analog signal without losing information. By Harry Nyquist.
+★ Sampling: measuring the signal's amplitude (height) at regular intervals.
+★ Frequency: how many times a wave repeats per second, in Hz. 1 kHz = 1,000 Hz.
+★ Nyquist Rate: the minimum sampling rate = 2 × highest frequency.
+★ Sampling rate: the rate you actually use. It must be ≥ the Nyquist Rate.
+★ Nyquist limit: the highest frequency a sampling rate can capture = sampling rate ÷ 2.
+★ Undersampling: sampling below the Nyquist Rate. It causes aliasing.
+★ Aliasing: high frequencies wrongly show up as LOWER frequencies.
+★ Anti-aliasing filter: a low-pass filter on the analog signal BEFORE sampling. It removes frequencies above the Nyquist limit.
+★ Low-pass filter: lets low frequencies through, blocks high ones.
+EASIER: Film a spinning fan too slowly and it looks like it spins slowly or backwards. That fake motion is aliasing.
+
+THE RULE
+★ Sample at least twice the highest frequency.
+EASIER: Each wave cycle needs at least one sample going up and one going down.
+★ Nyquist Rate uses the highest frequency × 2. Nyquist limit uses the sampling rate ÷ 2.
+
+CHECKING A SAMPLING RATE
+⚙ Step 1: find the highest frequency. Step 2: double it. Step 3: is the sampling rate ≥ that?
+⚙ 5,000 Hz signal: Nyquist Rate 10,000 samples per second.
+⚙ CD audio: hearing up to 20 kHz, needs 40 kHz. CDs use 44.1 kHz. Enough.
+⚙ Telephone: voice 300 to 3,400 Hz, needs 6,800 Hz. Sampled at 8 kHz. Enough.
+⚙ 15 kHz tone at 25 kHz: needs 30 kHz. 25 is too low, so aliasing.
+⚙ Nyquist limit of CD: 44.1 ÷ 2 = 22.05 kHz (about 22 kHz). Telephone: 8,000 ÷ 2 = 4,000 Hz.
+⚙ Minimum samples: 5 kHz for 2 s = 10,000 × 2 = 20,000 samples.
+
+FINDING THE ALIAS FREQUENCY
+⚙ Step 1: confirm the sampling rate is below 2 × the signal frequency.
+⚙ Step 2: find the multiple of the sampling rate closest to the signal frequency.
+⚙ Step 3: subtract. That is the fake frequency you see.
+⚙ 900 Hz tone at 1,200 Hz: 1,200 − 900 = 300 Hz. It lands below the limit of 600 Hz.
+★ Lecture figure: f0 sampled at 2 f0 rebuilds correctly. Sampled at 4/3 f0 gives a slower fake wave (f0 / 3).
+
+THE VIDEO'S POINTS
+★ Many waves fit the same samples: (multiples of the sampling rate) ± the original frequency.
+⚙ 1 Hz sampled at 7 Hz: 6, 8, 13, 15 Hz also fit. 1 Hz is still the lowest, so it's recoverable.
+⚙ 1 Hz sampled at 1.5 Hz: 0.5 Hz fits and is lower than 1 Hz. The original is lost.
+★ Frequency domain view: sampling makes copies of the signal around every multiple of the sampling rate.
+★ A low-pass filter after sampling rebuilds the signal. If sampling is too slow, the copies overlap. That overlap is aliasing.
+★ Fourier transform: finds which frequencies make up a signal.
+
+SAFE DIGITIZING
+⚙ Step 1: anti-aliasing (low-pass) filter on the analog signal.
+⚙ Step 2: sample at or above the Nyquist Rate.
+⚙ Step 3: store and process the samples.
+⚙ Music: filter out frequencies above 22 kHz before sampling at 44.1 kHz.
+
+APPLICATIONS
+⚙ Audio: CDs at 44.1 kHz cover hearing (20 Hz to 20 kHz).
+⚙ Images and video: sample spatial frequencies (how fast detail changes) to avoid aliasing in fine textures.
+⚙ Telecommunications: voice at 8 kHz.
+
+WATCH OUT
+⚙ Use the HIGHEST frequency, not the average.
+⚙ Double for the Nyquist Rate. Half is the Nyquist limit, a different thing.
+⚙ The anti-aliasing filter goes BEFORE sampling.
+⚙ Aliasing makes frequencies look LOWER, not higher.

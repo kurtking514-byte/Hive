@@ -1,0 +1,81 @@
+4.4 Converting Analog to Digital Data
+Short version for the exam
+
+A/D CONVERSION (ADC)
+★ Turning a continuous analog signal into digital. Always in this order: sampling, quantization, encoding.
+⚙ Sampling: measure the signal at regular time points. Rate ≥ 2 × highest frequency (Nyquist).
+⚙ Quantization: round each sample to the nearest fixed level. This causes quantization error.
+⚙ Encoding: write each level as a binary code.
+★ Quantization bit rate (bit depth): bits used per sample.
+★ PCM (Pulse Code Modulation): the A/D technique that samples, quantizes and encodes.
+★ D/A conversion: digital back to analog (like sound), doing the encoding in reverse.
+EASIER: Sampling draws vertical lines (time). Quantizing snaps each point to the nearest horizontal line (value). Encoding writes each line's number in binary.
+⚙ Lecture example: 4.5, 7.8, 7.0, 4.2, 5.6, 2.3 round to 5, 8, 7, 4, 6, 2. In 4 bits: 0101 1000 0111 0100 0110 0010.
+
+BITS PER SECOND OF PCM SOUND
+★ Sampling frequency = highest frequency × 2.
+★ Bits per second = sampling frequency × bit rate (× channels if stereo).
+⚙ 2,000 Hz with 8 bits: 4,000 × 8 = 32,000 bits per second.
+⚙ Telephone: 8,000 × 8 = 64 kbps. CD: 44,100 × 16 × 2 = 1,411,200 bits per second.
+★ Better sound: raise the sampling frequency (shorter interval) or the bit rate (finer levels). Both make files bigger.
+
+PCM DETAILS (VIDEO)
+★ The result of sampling is PAM (Pulse Amplitude Modulation).
+⚙ Sample rates: telephone 8 kHz, VoIP 16 kHz, CD and MP3 44.1 kHz.
+⚙ Bit depth levels: 8-bit $2^{8} = 256$, 16-bit 65,536, 24-bit about 16.8 million.
+
+SOUND FORMATS
+⚙ MIDI: stores playing (rendition) info for instruments, not the sound itself.
+⚙ MP3: compressed audio using MPEG technology (ISO).
+⚙ WAV: Windows sound container (can hold ADPCM, WMA).
+⚙ ADPCM: compression method that applies PCM.
+⚙ WMA: Microsoft's streaming and compression format.
+EASIER: MIDI is sheet music for the computer. WAV and MP3 are recordings.
+
+STILL IMAGES
+★ RGB (red, green, blue, light): for displays. ARGB adds Alpha (transparency).
+★ CMY (cyan, magenta, yellow): for printers. CMYK adds black (Key).
+★ Resolution: pixel density in dpi. Gradation: number of color stages per pixel.
+★ First digital image: Russell Kirsch, 1957, a photo of his infant son.
+★ Each pixel is an RGB triplet, 0 to 255 per channel = 8 bits each, 24 bits per pixel.
+⚙ Turquoise (64, 224, 208) = hex 40 E0 D0.
+⚙ Darker by 50: (64, 224, 208) becomes (14, 174, 158). Values stop at 0.
+⚙ 640 × 480 image at 3 bytes per pixel = 921,600 bytes.
+
+IMAGE FORMATS
+⚙ BMP: dots, usually the most data.
+⚙ TIFF: uses tags (identifiers).
+⚙ JPEG: full color, adjustable compression, usually lossy. Most used.
+⚙ GIF: lossless, only 256 colors, used on the web.
+⚙ PNG: lossless, full color, expansion of GIF.
+⚙ Exif: saves camera metadata (like when the photo was taken).
+
+MOVING IMAGES
+★ Frame: one still image. Frame rate: frames per second (fps).
+⚙ SD 640 × 480, HD 1280 × 720, Full HD 1920 × 1080, 4K 3840 × 2160.
+★ 4K is 4 times the pixels of 1080 (twice as wide and twice as tall).
+★ Color depth: 8-bit = about 16.7 million colors. 10 or 12-bit = over a billion. Too little causes banding (stripes in gradients).
+⚙ 24 fps movies, 25 fps international TV, 30 fps North America TV, 60 fps game streams, 120 fps for slow motion.
+★ Raw data per second = resolution × color depth × frame rate. Bitrate: bits per second of a video.
+⚙ Don't mix 24 fps with 30 or 60 fps footage. Motion turns choppy.
+
+VIDEO FORMATS
+⚙ MPEG-1: video-level quality. MPEG-2: TV and HDTV. MPEG-4: cellular. MPEG-7: metadata for search.
+⚙ QuickTime: Apple, uses motion JPEG, also works on Windows.
+⚙ VRML: 3D graphics. AVI: Windows video using RIFF.
+
+COMPRESSION
+★ Compression: reduce data size. Decompression: restore it.
+★ Lossless: can fully return to the original. Lossy: cannot, but compresses more.
+★ Lossy is fine for images because people barely notice. It is irreversible.
+⚙ Lossy: best for website photos (faster pages). Lossless: text-heavy images, transparent backgrounds.
+⚙ 347 KB to 163 KB: saved 184 KB, about 53%.
+⚙ ZIP: compresses and archives, de facto standard. GZIP: UNIX, no archive, not ZIP-compatible.
+⚙ LZH: Japan (LHA). MR and MMR: fax.
+
+WATCH OUT
+⚙ Order is sampling, quantization, encoding.
+⚙ Double the highest frequency before multiplying by the bit rate.
+⚙ Only quantization causes error, not encoding.
+⚙ RGB is screens, CMYK is printers.
+⚙ GIF is 256 colors. PNG is full color.

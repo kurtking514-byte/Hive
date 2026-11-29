@@ -1,0 +1,76 @@
+6.3 Programming Languages
+Short version for the exam
+
+THE BIG IDEA
+★ Programming language: a formal language of instructions that produce output. It bridges human logic and machine execution.
+★ Syntax: the form, how code must be written.
+★ Semantics: the meaning, what the code actually does.
+EASIER: Syntax is grammar. Semantics is meaning. "The cat ate the fish" and "The fish ate the cat" both have good grammar but mean different things.
+
+HISTORY
+★ Machine language: binary 0s and 1s. Tedious and error-prone.
+★ Assembly: mnemonics like MOV AX, 5. An assembler turns it into machine code.
+★ High-level: closer to human language.
+⚙ FORTRAN 1957: scientific and engineering.
+⚙ LISP 1958: early functional language, AI research.
+⚙ COBOL 1959: business data processing.
+★ Structured:
+⚙ ALGOL 1960: code blocks.
+⚙ Pascal 1970: structured, used in education.
+★ Object-oriented:
+⚙ Smalltalk 1972: pioneered OOP.
+⚙ C++ 1985: C plus OOP.
+⚙ Java 1995: cross-platform, simpler than C++, automatic memory management.
+★ Modern:
+⚙ Python 1991: readability. Ruby 1995: simplicity. JavaScript 1995: dynamic web content.
+★ The timeline chart shows Python 1990 and C++ 1980. Use the reading's 1991 and 1985 unless the question points to the chart.
+
+TYPES
+★ Low-level: close to hardware (machine, assembly).
+★ High-level: easy to read.
+⚙ Compiled: translated before running (C, C++).
+⚙ Interpreted: run line by line (Python, Ruby).
+⚙ Hybrid: Java compiles to bytecode, then the JVM interprets or JIT-compiles it.
+★ DSL (domain-specific language): for one job, like SQL (databases) and MATLAB (numbers).
+
+SYNTAX AND SEMANTICS
+★ Syntax parts: variables and data types, operators (+ − * /), control structures (loops, conditionals).
+★ Static semantics: checked without running, like type checking.
+★ Dynamic semantics: how the program behaves while running.
+⚙ print("Hello" is a syntax error. It won't run.
+⚙ average = (a + b) / 3 for two numbers is a semantic error. It runs but gives the wrong answer.
+
+TRACING
+⚙ x = 4
+⚙ y = x * 3
+⚙ if y > 10:
+⚙     print("big")
+⚙ else:
+⚙     print("small")
+★ y = 12, 12 > 10 is true, so it prints big.
+⚙ total = 0
+⚙ for n in [2, 4, 6]:
+⚙     total = total + n
+⚙ print(total)
+★ 0 + 2 + 4 + 6 = 12, so it prints 12.
+
+COMPILED VS INTERPRETED
+★ Compiled: faster, optimized. But less flexible and platform-dependent. C, C++, Go.
+★ Interpreted: platform-independent, easy to test and debug. But slower. Python, Ruby, JavaScript.
+★ JIT (just-in-time): compiles on the fly while running. Java, .NET.
+EASIER: A compiler translates the whole book first, so reading is fast. An interpreter is a live translator, slower but you can change things right away.
+
+POPULAR LANGUAGES
+⚙ Python: interpreted, dynamic typing. Web (Django, Flask), data science (pandas, NumPy), ML (TensorFlow, PyTorch).
+⚙ Java: OOP, runs on the JVM. Enterprise, Android, servers.
+⚙ JavaScript: interpreted, event-driven. Web pages, Node.js servers, React Native apps.
+⚙ C++: compiled, fast. Systems, games, simulations.
+⚙ C#: Microsoft, .NET. Windows apps, Unity games, enterprise.
+★ Java and JavaScript are different languages.
+
+WATCH OUT
+⚙ Machine language is binary. Assembly uses mnemonics.
+⚙ Correct syntax doesn't mean correct meaning.
+⚙ Platform independence is an interpreted advantage, not compiled.
+⚙ FORTRAN is science. COBOL is business.
+⚙ Java is hybrid, not purely compiled or interpreted.

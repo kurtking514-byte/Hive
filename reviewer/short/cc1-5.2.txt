@@ -1,0 +1,64 @@
+5.2 Project Life Cycle
+Short version for the exam
+
+THE BIG IDEA
+★ Project life cycle: the phases from start to finish, within time, cost and quality.
+★ 5 phases (process groups): Initiating, Planning, Executing, Monitoring and Controlling, Closing.
+EASIER: "I Plan Every Monday Carefully."
+★ Phases are often in order but can overlap. Executing and Monitoring and Controlling run at the same time.
+EASIER: A field trip. Initiating: principal's approval. Planning: itinerary and budget. Executing: the trip. Monitoring: counting heads. Closing: going home and reflecting.
+
+KEY TERMS
+★ Project Charter: formally authorizes the project (purpose, objectives, requirements, budget, timeline, stakeholders).
+★ Stakeholder Register: lists stakeholders with their roles, interests and influence.
+★ Sponsor: usually a senior executive who starts and supports the project.
+★ WBS (Work Breakdown Structure): the scope broken into smaller, manageable pieces.
+★ Baseline: the approved original plan for scope, schedule and cost. Progress is measured against it.
+★ Change request: a formal request to change the project. Change control approves or rejects it.
+★ KPIs: measurable targets to check performance.
+★ Kickoff meeting: first meeting with the whole team, so work can begin.
+★ Lessons learned: what went well and badly, recorded for future projects.
+
+1. INITIATING
+★ Official start. Asks "What is it for?" and "Who is involved?"
+⚙ Develop the Project Charter. Identify stakeholders.
+⚙ Outputs: Project Charter, Stakeholder Register.
+EASIER: Getting the green light. No charter means not officially approved.
+
+2. PLANNING
+★ The MOST EXTENSIVE phase. Decides how the project is carried out, managed and controlled.
+⚙ Plans: scope, time, cost, quality, risk, resources, communication.
+⚙ Outputs: Project Management Plan, WBS, Baselines (scope, schedule, cost).
+★ The video ends planning with a kickoff meeting.
+
+3. EXECUTING
+★ The actual work is done.
+⚙ Activities: resource allocation, team development, communication, quality assurance.
+⚙ Outputs: Deliverables, Performance Reports, Change Requests.
+
+4. MONITORING AND CONTROLLING
+★ Runs alongside Executing. Keeps time, scope and budget on track.
+⚙ Activities: performance tracking, risk monitoring, change control, quality control.
+⚙ Outputs: Status Reports (vs the baseline), Updated Project Plans, Risk and Issue Logs.
+★ Quality Assurance (Executing) checks processes. Quality Control (Monitoring) inspects deliverables.
+★ Change requests are made in Executing. Change control decides them in Monitoring.
+
+5. CLOSING
+⚙ Activities: final deliverable handover, closure documentation, stakeholder feedback.
+⚙ Outputs: Final Project Report, Lessons Learned Document, Project Closure Documents.
+★ The video adds an after-action review and a celebration.
+
+EXAMPLE: ONLINE ENROLLMENT SYSTEM
+⚙ Dean signs approval and budget: Initiating (Charter).
+⚙ Split into modules then tasks: Planning (WBS).
+⚙ Build the payment module: Executing.
+⚙ Registrar asks for a new feature: Executing (change request).
+⚙ Compare spending to plan: Monitoring (status report).
+⚙ Testers check the system: Monitoring (quality control).
+⚙ Hand over and write what went well: Closing.
+
+WATCH OUT
+⚙ The Charter comes from Initiating, not Planning.
+⚙ The WBS is Planning, not Initiating.
+⚙ Planning is the most extensive phase, not Executing.
+⚙ "Against the baseline" or "against KPIs" means Monitoring and Controlling.

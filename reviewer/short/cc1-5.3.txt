@@ -1,0 +1,70 @@
+5.3 Project Management Methodology
+Short version for the exam
+
+THE BIG IDEA
+★ Methodology: a structured approach to planning, executing and completing projects. It standardizes work and raises the chance of success.
+★ Three main ones: PMBOK, ISO 21500, PRINCE2. Agile is the alternative.
+EASIER: PMBOK is a big cookbook. ISO 21500 is the official international standard. PRINCE2 is a strict recipe with checkpoints. Agile is tasting and adjusting as you cook.
+
+PMBOK
+★ Project Management Body of Knowledge, issued by PMI (Project Management Institute).
+★ 5 process groups: Initiating, Planning, Executing, Monitoring and Controlling, Closing.
+★ 10 knowledge areas (below).
+⚙ Benefits: works for any size or industry (consistency). Its certification, PMP, boosts credibility.
+
+ISO 21500
+★ International standard by ISO. Close to PMBOK.
+★ Main emphasis: aligning projects with organizational strategy.
+⚙ Principles: alignment with organizational goals, standardization and adaptability, project life cycle.
+⚙ Benefit: globally accepted, so projects are easier to compare.
+
+PRINCE2
+★ PRojects IN Controlled Environments. First developed by the UK government.
+★ Emphasizes business justification and a controlled, flexible structure.
+★ 7 principles, 7 themes, 7 processes.
+⚙ Principles: continued business justification, learn from experience, defined roles, manage by stages, manage by exception, focus on products, tailor to the project.
+⚙ Themes: business case, organization, quality, plans, risk, change, progress.
+⚙ Processes: starting up, directing, initiating, controlling a stage, managing product delivery, managing a stage boundary, closing.
+⚙ Advantages: business case focus, process-driven, scalable. Valued in government.
+
+AGILE
+★ Iterative: work is split into short iterations (sprints). Each ends with something working, then adjusts from feedback.
+★ Best when requirements change, like software and games.
+★ Traditional plans everything up front. Agile plans a little, builds, gets feedback, repeats.
+⚙ Agile burger: first burger rated 5/10, add bacon (6/10), then cheese, mushrooms, pickles, until it's the best burger.
+
+AGILE MANIFESTO (2001, BY SOFTWARE DEVELOPERS)
+★ 4 values and 12 principles.
+⚙ Individuals and interactions over processes and tools.
+⚙ Working software over comprehensive documentation.
+⚙ Customer collaboration over contract negotiation.
+⚙ Responding to change over following a plan.
+
+AGILE FRAMEWORKS
+★ Scrum: sprints of 2 to 4 weeks, each giving a shippable increment.
+⚙ Scrum Master: runs the process, removes obstacles.
+⚙ Product Owner: defines requirements and priorities.
+⚙ Development Team: does the work.
+★ Kanban: visualize workflow, limit work in progress. Board with To Do, In Progress, Done. Continuous flow, no sprints.
+★ XP (Extreme Programming): test-driven development, pair programming, continuous integration.
+EASIER: Scrum is a race with a finish line every few weeks. Kanban is a conveyor belt. XP is good coding habits.
+
+10 KNOWLEDGE AREAS
+⚙ Integration: coordinates everything. Sits in the center.
+⚙ Scope: defines the work, prevents scope creep (uncontrolled scope changes).
+⚙ Schedule (Time): tasks, order, durations, timeline.
+⚙ Cost: budget and spending.
+⚙ Resource: people and materials.
+⚙ Communication: who gets what information.
+⚙ Quality: deliverables meet standards.
+⚙ Procurement: buying from outside vendors, contracts.
+⚙ Risk: identify, assess, reduce risks.
+⚙ Stakeholder: engage the people affected.
+⚙ House renovation: "remove the old kitchen first" is Time. "Buy cabinets and hire tradespeople" is Procurement. "Check the appliances are stainless steel" is Quality.
+
+WATCH OUT
+⚙ PMBOK is from PMI, not ISO.
+⚙ "Organizational strategy" means ISO 21500. "Business justification" means PRINCE2.
+⚙ Kanban has no sprints. Scrum does.
+⚙ The Manifesto has 4 values, 12 principles.
+⚙ Procurement is buying from outside. Resource is using what you have.

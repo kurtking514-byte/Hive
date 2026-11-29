@@ -1,0 +1,54 @@
+4.2 Analog Data and Digital Data
+Short version for the exam
+
+THE BIG IDEA
+★ Analog data: continuous, can take any value in a range (infinite range).
+★ Digital data: discrete, made of separate values like 0 and 1 (finite set).
+★ Noise: unwanted interference that degrades a signal.
+EASIER: Analog is a ramp, you can stand at any height. Digital is a staircase, you can only stand on a step.
+
+ANALOG
+★ Continuity: changes smoothly over time.
+★ Infinite range: any value in its range, ideal for natural signals.
+★ Susceptible to noise: picks up interference easily, worse over long distances.
+⚙ Examples: sound waves (voice), light intensity, temperature.
+⚙ Seen in: analog clocks, old vinyl records.
+★ House AC voltage is analog, changing at 50 to 60 Hz.
+★ An accelerometer gives an analog output. An Arduino needs it converted to digital first.
+
+DIGITAL
+★ Discrete values, finite set (0 and 1 in binary).
+★ Less prone to noise, and can be regenerated (a blurry 1 is still a 1, so it's redrawn clean).
+★ Preferred for computers: matches binary, easy to store and send with fewer errors.
+⚙ Examples: binary code, digital images (pixels), digital audio (PCM on CDs).
+⚙ Seen in: digital clocks, MP3 files.
+★ PCM (pulse-code modulation): sample the sound wave at regular intervals and save each as a number.
+
+DIGITAL VOLTAGES
+★ Low voltage = 0. High voltage = 1. Each is a band, not one exact value.
+⚙ Arduino Uno example: 0 to 0.5 V is 0. 3.5 to 5 V is 1.
+★ Undefined region: between the bands (0.5 to 3.5 V). It could be read as 0 or 1, unpredictably.
+⚙ 0.3 V = 0. 4.2 V = 1. 2.0 V = undefined.
+★ Digital signals are really analog voltages given special meanings.
+
+ANALOG VS DIGITAL TABLE
+⚙ Nature: analog continuous, digital discrete.
+⚙ Range: analog infinite, digital finite.
+⚙ Noise sensitivity: analog high, digital low.
+⚙ Storage: analog hard to store digitally, digital easy in binary.
+⚙ Error correction: analog difficult, digital easier (errors can be detected).
+
+DIGITIZING
+★ Sampling: measure the signal at regular time intervals. Sample rate is in Hz.
+★ Quantization: round each sample to the nearest allowed level. n bits gives $2^{n}$ levels.
+⚙ Steps: sample, quantize, encode in binary.
+⚙ 3 bits = 8 levels (0 to 7). Samples 0.4, 1.7, 2.6 V round to 0, 2, 3 and encode as 000 010 011.
+EASIER: Sampling chops in time. Quantization chops in value. More, smaller steps look closer to the smooth wave.
+⚙ Samples = rate × time: 8,000 Hz for 3 s = 24,000 samples.
+⚙ CD audio: 44,100 × 16 bits × 2 channels = 1,411,200 bits per second.
+
+WATCH OUT
+⚙ Digital is less prone to noise, not immune.
+⚙ Analog is not only AC. Sensors like accelerometers are analog too.
+⚙ Analog has HIGH noise sensitivity and DIFFICULT error correction.
+⚙ Multiply rate × time to count samples, don't divide.

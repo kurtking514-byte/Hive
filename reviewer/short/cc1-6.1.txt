@@ -1,0 +1,69 @@
+6.0-6.1 Introduction and Markup Languages
+Short version for the exam
+
+SOURCE CODE TO PROGRAM
+⚙ Source code (high-level) → compiler or interpreter → object code (intermediary) → linker → binary code (executable program).
+★ The linker joins object code into the final binary code.
+
+THREE LANGUAGE CATEGORIES
+★ Markup: structures content (HTML, XML).
+★ Style sheet: controls how content looks (CSS).
+★ Programming: adds logic and functionality.
+EASIER: Markup is the skeleton, style sheets are the clothes, programming is the muscles.
+
+MARKUP LANGUAGES
+★ Markup language: annotates a document in a way that is distinguishable from the text.
+★ Tags: the annotations. They tell software how to display or interpret text.
+★ Markup organizes and presents data. It doesn't compute.
+★ Markup is declarative (says WHAT). Programming is imperative (says HOW, step by step).
+
+HISTORY
+⚙ GML 1960–1970, SGML 1986, HTML 1993, XML 1998, XHTML 2000–2001.
+★ SGML: 1980s, powerful but too complex for everyday use.
+★ HTML: by Tim Berners-Lee in 1990 (the table lists 1993). Made it easy to create and link web documents.
+★ HTML5: latest, better multimedia and semantic elements.
+★ XML: late 1990s, simplified subset of SGML. Lets you make your own custom tags. Used for data interchange and config files.
+★ Markdown: 2004, lightweight formatting that converts to HTML.
+★ HTML has fixed tags for display. XML lets you invent tags for data.
+
+SYNTAX
+★ Element: opening tag, content, closing tag.
+⚙ <p>This is a paragraph.</p>
+★ Attribute: extra detail, inside the opening tag.
+⚙ <img src="image.jpg" alt="Description of the image">
+⚙ src is the file. alt is the alternative text.
+★ Nesting: elements inside elements.
+⚙ <ul>
+⚙   <li>First item</li>
+⚙ </ul>
+★ Self-closing tag: needs no closing tag, like <br>.
+★ Comment: <!-- not shown in the browser -->
+
+BASIC HTML PAGE
+⚙ <!DOCTYPE html>
+⚙ <html>
+⚙   <head>
+⚙     <title>Page Title</title>
+⚙   </head>
+⚙   <body>
+⚙     <h1>This is a Heading</h1>
+⚙     <p>This is a paragraph.</p>
+⚙   </body>
+⚙ </html>
+★ <head> holds page info like the tab title. <body> holds what you see.
+
+USES
+⚙ Web development: HTML builds pages. XML moves data in web services.
+⚙ Data interchange: XML for config files and transmission.
+⚙ Documentation: Markdown for readmes and blogs.
+
+BEST PRACTICES
+⚙ Semantic elements like <article>, <section>, <nav> (better accessibility and SEO).
+⚙ Proper nesting: close the inner tag first. <b><i>text</i></b>, not <b><i>text</b></i>.
+⚙ Consistent formatting, validation, comments.
+
+WATCH OUT
+⚙ HTML is a markup language, not a programming language.
+⚙ XML has custom tags. HTML has predefined tags.
+⚙ Attributes go in the opening tag.
+⚙ <br> has no closing tag.
