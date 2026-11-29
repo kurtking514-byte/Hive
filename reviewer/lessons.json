@@ -320,16 +320,6 @@
   "exam": "Midterm"
  },
  {
-  "id": "cc1-4.0",
-  "subject": "CC1",
-  "tab": "Lesson 4.0",
-  "title": "Representing Numbers and Letters with Binary",
-  "notes": true,
-  "quiz": 30,
-  "course": "BSCS",
-  "exam": "Finals"
- },
- {
   "id": "cc1-4.1",
   "subject": "CC1",
   "tab": "Lesson 4.1",
@@ -524,16 +514,6 @@
   "subject": "CC7",
   "tab": "Lecture 9",
   "title": "Quality Testing",
-  "notes": true,
-  "quiz": 30,
-  "course": "BSCS",
-  "exam": "Finals"
- },
- {
-  "id": "hist100-m4",
-  "subject": "HIST100",
-  "tab": "Module 3",
-  "title": "One Past but Many Histories",
   "notes": true,
   "quiz": 30,
   "course": "BSCS",
