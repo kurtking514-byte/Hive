@@ -1,4 +1,4 @@
-5B Linear Regression and Correlation
+5B Data Management
 The least squares regression line, predicting values, and the Pearson correlation coefficient r
 
 KEY TERMS
