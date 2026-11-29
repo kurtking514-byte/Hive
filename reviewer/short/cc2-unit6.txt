@@ -1,0 +1,112 @@
+Unit 6 Python Classes
+Short version for the exam
+
+THE BIG IDEA
+★ OOP (Object-Oriented Programming): organizes a program around objects instead of separate functions.
+★ Object: has attributes (what it HAS) and methods (what it DOES).
+⚙ Student: attributes name, ID, course. Methods study, attend class, submit assignment.
+★ Class: a blueprint for objects. Object (instance): the actual thing in memory.
+EASIER: The class is the cookie cutter. Each cookie is an object.
+
+CLASS AND OBJECT SYNTAX
+★ Use the keyword class. Names use PascalCase (Student, BankAccount).
+⚙ class Student:
+⚙     name = "Juan"
+⚙     age = 20
+⚙ student1 = Student()      # Create an object
+⚙ print(student1.name)      # Outputs Juan
+★ Dot notation: object_name.attribute_name.
+★ Student is the class. Student() makes an object. student1 is the variable for it.
+⚙ Use straight quotes ("), not curly ones copied from slides.
+
+CLASS ATTRIBUTES
+★ Defined inside the class, outside methods. Shared by all objects.
+⚙ class Student:
+⚙     school = "University of Baguio"
+⚙ student1 = Student()
+⚙ Student.school = "Saint Louis University"
+⚙ print(student1.school)     # Outputs Saint Louis University
+★ Change it through the class name and everyone sees it.
+★ student1.school = "UC" makes an instance attribute on student1 ONLY. It hides the class one for that object.
+★ Python looks in the object first, then the class.
+EASIER: A class attribute is the school sign everyone shares. Repaint it once, everyone sees it.
+
+INSTANCE ATTRIBUTES AND __INIT__
+★ Instance attribute: belongs to one object, can differ per object. Usually set in __init__ with self.
+★ __init__ (constructor): runs automatically when an object is created. Two underscores on each side.
+★ self: the current object.
+⚙ class Student:
+⚙     def __init__(self, name, age):
+⚙         self.name = name
+⚙         self.age = age
+⚙ student1 = Student("Juan", 20)
+⚙ print(student1.name, student1.age)     # Outputs Juan 20
+⚙ Steps: Python makes an empty object, calls __init__ with it as self, stores the values, then assigns it to student1.
+EASIER: In self.name = name, the right side is the value you passed. The left side is the box on this object.
+⚙ Student("Juan") when __init__ needs name and age: TypeError (missing argument).
+
+CLASS VS INSTANCE ATTRIBUTES
+⚙ class Employee:
+⚙     company = "ABC Corporation"        # Class attribute
+⚙     def __init__(self, name):
+⚙         self.name = name               # Instance attribute
+★ company is the same for every employee. name is different for each.
+
+SELF
+★ self is not a reserved keyword, just a convention. Don't rename it.
+★ student1.introduce() passes student1 as self automatically. You don't type it.
+⚙ class Student:
+⚙     def __init__(self, name):
+⚙         self.name = name
+⚙     def introduce(self):
+⚙         print("Hello! My name is", self.name)
+⚙ Student("Maria").introduce()     # Outputs Hello! My name is Maria
+EASIER: self means "me, the object this was called on".
+
+INSTANCE METHODS
+★ A function inside a class. First parameter is self. Most common kind.
+★ Called with object_name.method_name().
+⚙ Extra parameters come after self: def update_grade(self, new_grade):
+⚙ student1.update_grade(95) sets student1's grade to 95.
+⚙ Methods can return values:
+⚙ class Rectangle:
+⚙     def __init__(self, length, width):
+⚙         self.length = length
+⚙         self.width = width
+⚙     def calculate_area(self):
+⚙         return self.length * self.width
+⚙ print(Rectangle(10, 5).calculate_area())     # Outputs 50
+★ Call another method of the same object with self.add(), not add() (NameError).
+⚙ Calculator(20, 10).display_results() prints Addition: 30 and Subtraction: 10.
+⚙ Forgetting self in def study(): gives a TypeError when called.
+
+CLASS METHODS
+★ Work on the class, not one object. Use @classmethod and cls.
+⚙ class Student:
+⚙     school = "University of the Cordilleras"
+⚙     @classmethod
+⚙     def change_school(cls, new_school):
+⚙         cls.school = new_school
+⚙ Student.change_school("University of Baguio")
+⚙ print(Student.school)     # Outputs University of Baguio
+EASIER: self changes one object. cls changes the class for everyone.
+
+STATIC METHODS
+★ Use @staticmethod. Gets no self and no cls. A helper that belongs with the class.
+⚙ class Calculator:
+⚙     @staticmethod
+⚙     def add(num1, num2):
+⚙         return num1 + num2
+⚙ print(Calculator.add(10, 5))     # Outputs 15
+
+METHOD TYPES SIDE BY SIDE
+⚙ Instance: self, no decorator, works on object data.
+⚙ Class: cls, @classmethod, works on class data.
+⚙ Static: nothing automatic, @staticmethod, needs neither.
+
+WATCH OUT
+⚙ Forgetting self in an instance method: TypeError.
+⚙ name = name instead of self.name = name: the value isn't saved (AttributeError later).
+⚙ add() instead of self.add(): NameError.
+⚙ object.attribute = value only changes that one object.
+⚙ init or _init_ won't run. It must be __init__.
