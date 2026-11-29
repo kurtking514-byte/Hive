@@ -154,7 +154,7 @@ Ten students' grades. Algebra (x): 85, 79, 83, 88, 76, 81, 87, 77, 90, 95. Calcu
 ⚙ Numerator: $10(67650) - (841)(802) = 676500 - 674482 = 2018$
 ⚙ x part: $10(71059) - 841^{2} = 710590 - 707281 = 3309$
 ⚙ y part: $10(64478) - 802^{2} = 644780 - 643204 = 1576$
-⚙ Denominator: $\sqrt{3309 	imes 1576} = \sqrt{5214984} = 2283.63$
+⚙ Denominator: $\sqrt{3309 \times 1576} = \sqrt{5214984} = 2283.63$
 ⚙ $r = 2018 / 2283.63 = 0.8837$
 ★ $r = 0.8837$, a very significant correlation between grades in Algebra and Calculus.
 
@@ -166,7 +166,7 @@ Heights in inches of 12 fathers (x) and their eldest sons (y).
 ⚙ Numerator: $12(54107) - (800)(811) = 649284 - 648800 = 484$
 ⚙ x part: $12(53418) - 800^{2} = 641016 - 640000 = 1016$
 ⚙ y part: $12(54849) - 811^{2} = 658188 - 657721 = 467$
-⚙ Denominator: $\sqrt{1016 	imes 467} = \sqrt{474472} = 688.82$
+⚙ Denominator: $\sqrt{1016 \times 467} = \sqrt{474472} = 688.82$
 ⚙ $r = 484 / 688.82 = 0.7027$, about 0.7
 ★ $r = 0.70$, a significant correlation between the height of the father and the height of the eldest son.
 Generally, the taller the father, the taller the son.
@@ -180,7 +180,7 @@ Twelve freshmen. Find r, the regression line, and interpret.
 ⚙ Numerator: $12(61685) - (725)(1011) = 740220 - 732975 = 7245$
 ⚙ x part: $12(44475) - 725^{2} = 533700 - 525625 = 8075$
 ⚙ y part: $12(85905) - 1011^{2} = 1030860 - 1022121 = 8739$
-⚙ $r = 7245 / \sqrt{8075 	imes 8739} = 7245 / \sqrt{70567425} = 7245 / 8400.44 = 0.86$
+⚙ $r = 7245 / \sqrt{8075 \times 8739} = 7245 / \sqrt{70567425} = 7245 / 8400.44 = 0.86$
 ★ $r = 0.86$, a very significant relationship between intelligence test scores and math performance.
 ⚙ $b = 7245 / 8075 = 0.8972$, about 0.90
 ⚙ $a = ((1011)(44475) - (725)(61685)) / 8075 = (44964225 - 44721625) / 8075 = 242600 / 8075 = 30.04$
