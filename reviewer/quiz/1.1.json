@@ -26,10 +26,10 @@
 {
 "q": "A microwave oven's computer receives a 30-second button press and then switches on the heating element. Which item is the output?",
 "options": [
-"The person pressing the buttons",
-"The stored cooking time",
-"The electrical signal that turns on the heating element",
-"The keypad hardware"
+"The person who is pressing the buttons",
+"The cooking time stored in memory",
+"The signal that turns on the heating element",
+"The keypad hardware on the front panel"
 ],
 "answer": 2,
 "explanation": "Output can be a signal that affects the outside world, such as the one that controls the heating element.",
@@ -40,8 +40,8 @@
 "options": [
 "A computer that runs every operating system ever made",
 "A computer that can solve problems needing human judgment",
-"A computer sold in every country",
-"A computer that can perform any mechanical computation on discrete inputs, limited only by practical constraints like memory and time"
+"A computer that is sold in every country in the world",
+"A computer that can do any mechanical computation, given memory and time"
 ],
 "answer": 3,
 "explanation": "A universal computer can do any mechanical computation on discrete inputs, limited only by space and time.",
@@ -111,9 +111,9 @@
 "q": "Why can a mainframe keep running with near-zero downtime when a component fails?",
 "options": [
 "It automatically turns off the failed part and slows down",
-"It restarts all of its virtual servers every hour",
-"It is cooled so well that parts never fail",
-"It has built-in backup components, so parts can be swapped without shutting the system down"
+"It restarts all of its virtual servers every single hour",
+"It is cooled so well that its parts never fail at all",
+"It has backup parts that can be swapped while it runs"
 ],
 "answer": 3,
 "explanation": "Built-in redundancy lets parts be replaced while the system keeps running.",
@@ -278,9 +278,9 @@
 {
 "q": "A smartphone is used to manage email, contacts, and a calendar. Which role does it play?",
 "options": [
-"Supercomputer",
-"Mainframe",
-"System unit",
+"Supercomputer for heavy research tasks",
+"Mainframe for a large organization",
+"System unit that holds the processor",
 "Personal Information Manager (PIM)"
 ],
 "answer": 3,
@@ -351,9 +351,9 @@
 "q": "A task cannot finish on a universal computer because the machine runs out of memory. What does this show?",
 "options": [
 "The task is not mechanical, so no computer could ever do it",
-"The limit comes from practical constraints such as memory space and time, not from the kind of computation",
-"A universal computer can only handle small tasks",
-"The inputs must have been discrete"
+"The limit is practical (memory and time), not the kind of task",
+"A universal computer can only handle small, simple tasks",
+"The inputs must have been discrete values, not continuous"
 ],
 "answer": 1,
 "explanation": "A universal computer can perform any mechanical computation on discrete inputs, limited only by practical constraints like space and time.",

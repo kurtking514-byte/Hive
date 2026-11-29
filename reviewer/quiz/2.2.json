@@ -278,7 +278,7 @@
 {
 "q": "What happens if you take the 2's complement of the 4-bit number 0110 and then take the 2's complement of the result?",
 "options": [
-"You get the original number 0110 back",
+"You get 0110 back",
 "You get 1001",
 "You get 1010",
 "You get 0000"
@@ -326,10 +326,10 @@
 {
 "q": "Which flaw of 1's complement is directly fixed by adding 1 in 2's complement?",
 "options": [
-"Negative numbers cannot be stored",
-"The MSB cannot be used as a sign",
-"Addition needs special sign rules",
-"There are two zeros, because -0 wraps back to 0000"
+"Negative numbers cannot be stored at all",
+"The MSB cannot be used as a sign bit",
+"Addition needs special rules for the sign",
+"There are two zeros, 0000 and 1111"
 ],
 "answer": 3,
 "explanation": "In 2's complement, 1111 plus 1 gives 10000 and the carry is discarded, leaving 0000. There is only one zero.",

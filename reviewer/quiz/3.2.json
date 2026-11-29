@@ -147,7 +147,7 @@
 "q": "What is the correct procedure for dividing fractional octal numbers?",
 "options": [
 "Convert both numbers to decimal, divide, then convert back",
-"Remove the decimal points, do octal long division, then restore the point based on the original positions",
+"Remove the points, divide in base 8, then put the point back",
 "Divide as decimal numbers and subtract 8 from each remainder",
 "Ignore the decimal points because they do not affect the quotient"
 ],

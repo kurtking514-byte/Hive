@@ -50,10 +50,10 @@
 {
 "q": "Why is hexadecimal commonly used to write long binary values?",
 "options": [
-"Hex uses fewer symbols than binary",
+"Hex uses fewer symbols than binary does",
 "Hex arithmetic is faster for the processor",
 "Hex digits are all letters, which are easier to read",
-"Each hex digit stands for exactly 4 bits, so long binary strings become much shorter"
+"Each hex digit stands for exactly 4 bits"
 ],
 "answer": 3,
 "explanation": "Because $16 = 2^{4}$, one hex digit replaces exactly 4 bits, which makes long binary values compact and easy to convert.",
@@ -243,9 +243,9 @@
 "q": "A student converts $643_{8}$ to binary and writes 110 100 11, joined as 11010011. What is the mistake?",
 "options": [
 "6 should be written as 011",
-"Each octal digit must be exactly 3 bits, so 3 should be 011",
+"3 must be 3 bits, so it should be 011",
 "4 should be written as 010",
-"There is no mistake"
+"There is no mistake in it"
 ],
 "answer": 1,
 "explanation": "Every octal digit must be written as exactly 3 bits, so 3 becomes 011 and the correct answer is 110100011.",

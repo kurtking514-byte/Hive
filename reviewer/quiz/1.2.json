@@ -2,10 +2,10 @@
 {
 "q": "Why is baking a cake NOT considered a pure information process?",
 "options": [
-"It has too few steps to count as a process",
+"It has too few steps to count as a real process",
 "It cannot be described as a sequence of steps",
-"It involves physical things such as sugar and flour rather than only abstract information",
-"It does not have a goal"
+"It works with physical things like flour, not only information",
+"It does not have any clear goal or end result"
 ],
 "answer": 2,
 "explanation": "Baking involves physical materials, so it is a process but not a pure information process. Computer science studies processes on abstract information.",
@@ -15,9 +15,9 @@
 "q": "Which of these is the best example of a pure information process as computer science uses the term?",
 "options": [
 "Sorting a list of student names into alphabetical order",
-"Mailing a letter to a friend",
-"Planting a tree in a garden",
-"Baking a cake for a party"
+"Mailing a printed letter to a friend overseas",
+"Planting a young tree in the school garden",
+"Baking a chocolate cake for a birthday party"
 ],
 "answer": 0,
 "explanation": "Sorting names works only on abstract information (text and data). The other three involve physical objects.",
@@ -110,10 +110,10 @@
 {
 "q": "Which instruction is the best example of ambiguity in natural language?",
 "options": [
-"Press the ON button",
+"Press the red ON button on the coffee maker",
 "Put the cup on the table by the window with the flowers",
-"Open the lid",
-"Place the filter in the basket"
+"Open the lid of the water tank on the machine",
+"Place the paper filter inside the filter basket"
 ],
 "answer": 1,
 "explanation": "It can be read more than one way (the table with the flowers, or the window with the flowers). Natural language is ambiguous in this way.",
@@ -146,8 +146,8 @@
 {
 "q": "Why can a machine not follow the step 'fill the decanter with water' as written?",
 "options": [
-"A machine has no common sense, so details such as where the water comes from and how to turn on the faucet must be explained",
-"The step is too long for a machine to read",
+"Machines lack common sense, so every detail must be spelled out",
+"The step is too long for a machine to read at once",
 "Machines cannot handle liquids in any procedure",
 "The step is mechanical, and machines only follow non-mechanical steps"
 ],
@@ -159,7 +159,7 @@
 "q": "Which set of qualities explains why programmers use programming languages instead of English?",
 "options": [
 "They are flexible, informal, and rely on context",
-"They are clear, brief, and fully detailed so a machine can follow them exactly",
+"They are clear, brief, and detailed enough for a machine",
 "They are long, detailed, and open to interpretation",
 "They are short, ambiguous, and easy to read aloud"
 ],
@@ -183,7 +183,7 @@
 "q": "A business video says a procedure is the lowest level of work, such as clicking buttons, and a process is a group of about 5 to 15 tasks. On a computer science exam asking for the definitions, what is the best approach?",
 "options": [
 "Use the business meanings, because they are more detailed",
-"Use the CS meanings: a procedure is a description of steps and a process is the act of carrying it out",
+"Use the CS meanings: a procedure describes steps; a process carries them out",
 "Say that a procedure is an action and a process is a group of tasks",
 "Treat procedure and process as having the same meaning"
 ],
@@ -194,7 +194,7 @@
 {
 "q": "Consider this procedure: set n to 5, then repeat 'subtract 2 from n' until n equals 0. What does this show?",
 "options": [
-"n takes the values 3, 1, -1 and so on, never equals 0, and the procedure never finishes, so it is not an algorithm",
+"n goes 3, 1, -1, ..., never equals 0, so it is not an algorithm",
 "n becomes 3, then 1, then 0, so the procedure finishes",
 "n reaches 0 after 3 subtractions, so it is an algorithm",
 "n reaches 0 after 2 subtractions, so it is an algorithm"
@@ -230,10 +230,10 @@
 {
 "q": "Which description best fits a process as defined in the notes?",
 "options": [
-"A sequence of steps in which each step changes the state of the world a little, and together they reach a goal",
-"A single action that changes nothing",
-"A list of rules that is never carried out",
-"A physical machine that performs calculations"
+"Steps that each change the world a little, together reaching a goal",
+"A single action that changes nothing in the world",
+"A list of rules that is written but never carried out",
+"A physical machine that performs calculations for us"
 ],
 "answer": 0,
 "explanation": "A process is a sequence of steps that each change the state of the world a little and together reach a goal.",
@@ -242,10 +242,10 @@
 {
 "q": "A procedure always stops after at most 100 steps, but one step says 'decide whether the result looks good enough'. Why is it NOT an algorithm?",
 "options": [
-"Because it stops too quickly",
-"Because it has too many steps",
-"Because it is written as a list",
-"Because that step needs judgment, so the procedure is not mechanical"
+"Because it stops too quickly to finish its task",
+"Because it has too many steps to be an algorithm",
+"Because it is written as a numbered list of steps",
+"That step needs judgment, so it is not mechanical"
 ],
 "answer": 3,
 "explanation": "An algorithm must be mechanical and guaranteed to finish. Guaranteed stopping is not enough if a step needs judgment.",
@@ -290,10 +290,10 @@
 {
 "q": "A student says: My procedure is an algorithm because it finished on every input I tried. What is the flaw in this reasoning?",
 "options": [
-"Algorithms must never use inputs",
-"An algorithm must be non-mechanical",
-"Testing some inputs does not guarantee that it will always eventually finish",
-"The procedure must be a process first"
+"Algorithms must never use any inputs at all",
+"An algorithm must be non-mechanical, not mechanical",
+"Testing some inputs does not prove it always finishes",
+"The procedure must first be carried out as a process"
 ],
 "answer": 2,
 "explanation": "An algorithm must be guaranteed to eventually finish. Finishing on the inputs tried is not a guarantee for all inputs.",
@@ -338,10 +338,10 @@
 {
 "q": "Which statement is NOT true?",
 "options": [
-"Baking a cake is a process",
+"Baking a cake for a party is a process",
 "Planting a tree is a pure information process",
-"Planting a tree is a process",
-"Mailing a letter is a process"
+"Planting a tree in a garden is a process",
+"Mailing a letter to a friend is a process"
 ],
 "answer": 1,
 "explanation": "Planting a tree is a process, but it involves physical things like dirt, so it is not a pure information process.",

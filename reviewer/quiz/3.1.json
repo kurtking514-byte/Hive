@@ -14,9 +14,9 @@
 {
 "q": "Why do embedded systems often use bitwise operators to pack boolean flags?",
 "options": [
-"Eight flags fit in one byte instead of using a full byte each, which saves limited memory",
+"Eight flags fit in one byte, which saves limited memory",
 "Bitwise operators make each flag larger and easier to read",
-"Computers cannot store single boolean values",
+"Computers cannot store single boolean values at all",
 "Bitwise operators avoid the need for any masks"
 ],
 "answer": 0,
@@ -38,7 +38,7 @@
 {
 "q": "Why does `47 << 6` give 192 in 8-bit arithmetic but 3008 in 16-bit arithmetic?",
 "options": [
-"In 8-bit the bits shifted past the leftmost position are dropped, while 16-bit has room to keep them",
+"In 8-bit, bits shifted past the left edge are dropped",
 "In 16-bit the shift amount is automatically doubled",
 "In 8-bit the number is shifted right instead of left",
 "In 8-bit the overflow bits are XORed back into the result"

@@ -50,7 +50,7 @@
 {
 "q": "Which statement best explains why computers use binary instead of a ten-level system?",
 "options": [
-"Two states (on/off) are easy to tell apart, so electrical noise is less likely to cause a misread",
+"Two states (on/off) are easy to tell apart, even with noise",
 "Binary numbers are always shorter than decimal numbers",
 "Binary automatically detects and corrects all errors",
 "Transistors cannot physically hold more than one digit at a time"
@@ -146,10 +146,10 @@
 {
 "q": "Which statement about binary is NOT true?",
 "options": [
-"It uses only the digits 0 and 1",
-"Its place values are powers of 2",
+"It uses only the two digits 0 and 1",
+"Its place values are all powers of 2",
 "It works well with parity bits and checksums",
-"Using binary automatically gives built-in error detection with no extra methods needed"
+"It detects errors by itself, with no extra methods"
 ],
 "answer": 3,
 "explanation": "Error detection must be added on top of binary using methods like parity bits or checksums; binary itself only makes states easy to distinguish.",
@@ -329,7 +329,7 @@
 "Converting back gives 45, so the answer is correct",
 "Converting back gives 47, so the answer is too large",
 "Converting back gives 53, so the answer is too large",
-"Converting back gives 43, so the answer is wrong; the correct result is 101101"
+"Converting back gives 43; the right answer is 101101"
 ],
 "answer": 3,
 "explanation": "101011 = 32 + 8 + 2 + 1 = 43. The correct conversion is 45 = 32 + 8 + 4 + 1 = 101101.",

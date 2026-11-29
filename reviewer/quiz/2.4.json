@@ -50,8 +50,8 @@
 {
 "q": "Why do bases larger than 10, such as base 11 to base 13, use letters like A, B and C as digits?",
 "options": [
-"Digit values above 9 need single symbols, and the decimal digits run out at 9",
-"Letters show that the number is negative",
+"Values above 9 need single symbols, and digits stop at 9",
+"Letters show that the number is a negative one",
 "Letters mark the position of the radix point",
 "Computers cannot store digits in bases above 10"
 ],
