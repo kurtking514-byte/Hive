@@ -390,14 +390,16 @@ function renderQuiz(qs, lesson, fresh) {
     return;
   }
   const item = qs[q.order[q.at]], answered = q.picked != null;
+  /* options come in a fresh random order for each question, so the right letter can't be memorized */
+  if (!q.perm || q.perm.length !== item.options.length) { q.perm = shuffle(item.options.map((_, i) => i)); save(); }
   box.innerHTML = `<div class="quiz">
     <div class="q-top"><span class="meta">Question ${q.at + 1} of ${qs.length}</span><span class="meta">Score ${q.score}</span></div>
     <div class="bar"><i style="width:${q.at / qs.length * 100}%"></i></div>
     <p class="q-text">${rich(item.q)}</p>
     ${item.code ? codeBlock(item.code) : ''}
-    <div class="opts">${item.options.map((o, i) => {
-      const cls = !answered ? '' : i === item.answer ? ' right' : i === q.picked ? ' wrong' : ' dim';
-      return `<button type="button" class="opt${cls}" data-opt="${i}" ${answered ? 'disabled' : ''}><span class="opt-l">${'ABCDEF'[i]}</span><span>${rich(o)}</span></button>`;
+    <div class="opts">${q.perm.map((i, pos) => {
+      const o = item.options[i], cls = !answered ? '' : i === item.answer ? ' right' : i === q.picked ? ' wrong' : ' dim';
+      return `<button type="button" class="opt${cls}" data-opt="${i}" ${answered ? 'disabled' : ''}><span class="opt-l">${'ABCDEF'[pos]}</span><span>${rich(o)}</span></button>`;
     }).join('')}</div>
     ${answered ? `<div class="explain ${q.picked === item.answer ? 'ok' : 'no'}" role="status"><b>${q.picked === item.answer ? 'Correct!' : 'Not quite.'}</b> ${rich(item.explanation || '')}</div>
       <button type="button" class="primary hand doodle" data-q="next">${q.at + 1 < qs.length ? 'Next question' : 'See my score'}</button>` : ''}
@@ -414,7 +416,7 @@ $('#lessonBody').addEventListener('click', async e => {
     q.picked = +opt.dataset.opt;
     if (q.picked === qs[q.order[q.at]].answer) q.score++;
   } else if (act === 'next') {
-    q.at++; q.picked = null;
+    q.at++; q.picked = null; q.perm = null;
     if (q.at >= qs.length) {
       const pct = Math.round(q.score / qs.length * 100);
       st.best[L.id] = Math.max(st.best[L.id] ?? 0, pct);
