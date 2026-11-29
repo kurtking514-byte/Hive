@@ -91,7 +91,3 @@ Paradigms are examples of effective strategies for building interactive systems,
 The Context component focuses on how the HCI will be formed.
 Context ranges from the introduction of timesharing computers, through the WIMP and web, to ubiquitous and context-aware computing.
 EASIER: Paradigms move from timesharing, to WIMP and web, to ubiquitous and context-aware computing.
-
-PRACTICE ACTIVITY
-The Practice Activity is found in the Canvas Module.
-The activity is done in groups of 4 members each, and the groupings were already randomly selected.
