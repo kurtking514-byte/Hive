@@ -115,12 +115,6 @@ LOANS IN DAILY LIFE
 ⚙ Installment buying is paying for something in parts over time, which usually means paying interest.
 ★ A loan's total cost is higher than the principal because the borrower also pays interest for using the lender's money.
 
-EXIT TICKET ANSWERS
-Q: Which formula should be used for P15,000 at 4% compounded quarterly for 2 years? Why?
-★ The compound interest formula, because the interest is compounded quarterly. $A = 15000(1.01)^{8} = 16242.85$.
-Q: In one sentence, why can a loan's total cost be higher than the principal?
-★ Because the borrower pays interest on top of the principal for using the lender's money.
-
 COMMON MISTAKES
 ⚙ Using 6 instead of 0.06 for 6%. Always write the rate as a decimal.
 ⚙ Using months as years. 4 months is $\frac{4}{12}$ of a year, not 4.
