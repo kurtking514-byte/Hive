@@ -1,5 +1,5 @@
 Speech Writing and Delivery
-The seven steps, the three-part structure, the four speech types, sample speeches, and how speeches are graded
+The seven steps, the three-part structure, the four speech types, and sample speeches
 
 THE FOUR TYPES OF SPEECH
 ⚙ Type 1: Informative speech.
@@ -29,7 +29,6 @@ Most speeches, whatever their purpose, have three major parts.
 ⚙ An attention-getter can be a question, a quotation, a story, or an interesting statement.
 ★ Part 2, Body: main point 1, main point 2, main point 3, plus supporting details, explanations, examples, and evidence.
 ★ Part 3, Conclusion: summarize the important ideas, reinforce the central message, and end with a memorable statement.
-★ Suggested manuscript length: about 250 to 350 words for a 2 to 3 minute speech, depending on the speaker's pace and pauses.
 ★ Attention-getter: the opening line that makes the audience want to listen.
 ★ Central idea: the one main message of the whole speech.
 
@@ -48,7 +47,6 @@ Suggested structure:
 ⚙ Body 2: discuss important characteristics or facts, with an in-text citation.
 ⚙ Body 3: give examples, applications, or effects, with an in-text citation.
 ⚙ Conclusion: summarize the information.
-⚙ References: 2 to 3 references in APA 7th edition format.
 
 PERSUASIVE SPEECH
 ★ Purpose: to convince or influence.
@@ -65,11 +63,10 @@ Suggested structure:
 ⚙ Body 2: present reasons and supporting evidence, with an in-text citation.
 ⚙ Body 3: explain why the issue matters to the audience, with an in-text citation.
 ⚙ Conclusion: reinforce your position and give a call to action.
-⚙ References: 2 to 3 references in APA 7th edition format.
 ★ Call to action: the closing request that tells the audience what to do, such as "choose a book and read a few pages today".
 
 ARISTOTLE'S RHETORICAL APPEALS
-Persuasive speeches often use Aristotle's three rhetorical appeals. The manuscript should label the appeals it uses.
+Persuasive speeches often use Aristotle's three rhetorical appeals.
 ★ Ethos: establishing credibility and trustworthiness.
 ★ Pathos: appealing to the audience's emotions.
 ★ Logos: using facts, evidence, and logical reasoning.
@@ -94,7 +91,6 @@ Suggested structure:
 ⚙ Body 2: present additional supporting arguments, with an in-text citation.
 ⚙ Body 3: present an opposing viewpoint and refute it, with an in-text citation.
 ⚙ Conclusion: restate your position and summarize your arguments.
-⚙ References: 2 to 3 references in APA 7th edition format.
 Difference: a persuasive speech may emphasize emotional influence and action. An argumentative speech puts more weight on examining opposing viewpoints and proving why its position is more reasonable.
 EASIER: Persuasive wants you to act. Argumentative wants to win the debate with evidence, so it must face the other side.
 
@@ -123,7 +119,6 @@ COMPARING THE FOUR TYPES
 ⚙ Persuasive: purpose is to convince or influence; it ends with a call to action.
 ⚙ Argumentative: purpose is to defend a position with evidence; it acknowledges and refutes the opposing view, then restates the position.
 ⚙ Humorous: purpose is to entertain and amuse; it ends with a punchline or witty statement.
-⚙ Informative, persuasive, and argumentative speeches each list 2 to 3 references. The humorous structure has no references row, but its sample still cites sources.
 
 EXAMPLE: INFORMATIVE SPEECH
 Topic: The Importance of Digital Literacy. Title: "Beyond Clicking: Understanding Digital Literacy".
@@ -160,20 +155,7 @@ Topic: The Struggles of Being a College Student. Title: "Surviving College: A Da
 ⚙ Message: college teaches patience, responsibility, teamwork, and how to survive academic challenges.
 ★ Why it is humorous: relatable student experiences, exaggeration and irony, unexpected situations, a humorous closing, and it entertains rather than proving or explaining a position.
 
-HOW THE SPEECH IS GRADED
-★ Final score: speech delivery 50 points plus speech manuscript 30 points, for a total of 80 points.
-Speech delivery (50 points), 10 points each:
-⚙ Voice projection and audibility: clear, audible, and well-modulated throughout.
-⚙ Pronunciation and fluency: clear pronunciation and natural delivery with minimal hesitation.
-⚙ Confidence and stage presence: confidence, composure, and effective audience engagement.
-⚙ Expression and appropriate delivery: tone, facial expressions, gestures, and emphasis suited to the speech type.
-⚙ Audience engagement and time management: keeps the audience's interest and meets the 2 to 3 minute requirement.
-Speech manuscript (30 points):
-⚙ Content and relevance to speech type (8): clearly shows the purpose and features of the assigned type.
-⚙ Organization and structure (7): clear introduction, well-developed body, meaningful conclusion, and logical transitions.
-⚙ Development of ideas and language use (10): ideas supported by relevant facts, examples, arguments, or humor, in clear and grammatical language.
-⚙ Research integration and APA 7th edition referencing (5): 2 to 3 credible in-text citations with matching references in APA 7th edition.
-⚙ Rating levels for each criterion: Excellent, Very Satisfactory, Satisfactory, and Needs Improvement.
+KEY TERMS
 ★ Well-modulated voice: a voice that changes pitch and volume naturally instead of sounding flat.
 ★ In-text citation: a short source note inside the speech, such as "According to UNESCO (2021)".
 
@@ -181,15 +163,12 @@ COMMON MISTAKES
 ⚙ Mixing up persuasive and argumentative. Only argumentative must acknowledge and refute an opposing argument.
 ⚙ Ending an informative speech with a call to action. It ends by summarizing.
 ⚙ Writing a humorous speech that is only jokes with no central topic or message.
-⚙ Writing far more than 350 words for a 2 to 3 minute speech.
-⚙ Forgetting in-text citations and the 2 to 3 APA 7th edition references.
 ⚙ Mixing up the appeals: ethos is credibility, pathos is emotion, logos is logic and evidence.
 
 EXAM TIPS
 ⚙ Know the seven steps in order: purpose, topic, audience, gather information, organize, write, revise and practice.
 ⚙ Know each type's purpose and how it ends.
 ⚙ Know ethos, pathos, and logos.
-⚙ Know the numbers: 250 to 350 words, 2 to 3 minutes, 2 to 3 references, 50 + 30 = 80 points.
 
 SELF-TEST
 Q: What is step 3 in writing a speech manuscript?
@@ -200,7 +179,3 @@ Q: Which speech type acknowledges an opposing argument and refutes it?
 ★ The argumentative speech.
 Q: Which rhetorical appeal uses facts, evidence, and logical reasoning?
 ★ Logos.
-Q: How long should the manuscript be for a 2 to 3 minute speech?
-★ About 250 to 350 words.
-Q: How many points is the whole speech worth?
-★ 80 points: 50 for delivery and 30 for the manuscript.
