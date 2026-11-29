@@ -156,39 +156,39 @@
 "source": "notes"
 },
 {
-"q": "What are the group preparation and presentation times?",
+"q": "A global app changes its language, payment options, and features for users in one country. Which glocalization area is this?",
 "options": [
-"10 minutes; 2–3 minutes",
-"5 minutes; 10 minutes",
-"10 minutes; 10 minutes",
-"2–3 minutes; 10 minutes"
+"Fashion",
+"Entertainment",
+"Technology",
+"Food and beverages"
 ],
-"answer": 0,
-"explanation": "The pair activity gives 10 minutes to prepare and 2–3 minutes to present. The other choices swap or change these times.",
+"answer": 2,
+"explanation": "Adapting an app's language, payment options, or features for local users is the lesson's technology example. Fashion adapts clothing, entertainment adapts shows, and food and beverages adapt flavors.",
 "source": "notes"
 },
 {
-"q": "What is the exit-ticket point total?",
+"q": "An international clothing brand changes its designs, sizes, and materials to suit a local climate. Which glocalization area is this?",
 "options": [
-"35",
-"25",
-"28",
-"30"
+"Fashion",
+"Language and advertising",
+"Technology",
+"Fast food chains"
 ],
-"answer": 3,
-"explanation": "The rubric adds up to 30 points: 2 for kind, 5 for title, 8 for drawing or design, 10 for the explanation, and 5 for uniqueness.",
+"answer": 0,
+"explanation": "Adjusting clothing designs, sizes, or materials for local preferences or climate is the lesson's fashion example. Advertising adapts wording, technology adapts apps, and fast food adapts menus.",
 "source": "notes"
 },
 {
-"q": "What must the exit-ticket explanation do?",
+"q": "A global coffee chain sells a drink made with local flavors under its own brand. What does this show?",
 "options": [
-"Explain the item and how it works in at least five sentences",
-"Use exactly two sentences to describe the item",
-"Describe only the company that makes the item",
-"Nothing, because the explanation is optional"
+"Cultural homogenization",
+"Glocalization",
+"A decline in global trade",
+"A language gap between markets"
 ],
-"answer": 0,
-"explanation": "The exit ticket must explain the item and how it works in at least five sentences. Two sentences is too few, and the explanation is required, not optional.",
+"answer": 1,
+"explanation": "Offering a drink that reflects local tastes under the global brand is the lesson's Starbucks example of glocalization. Homogenization would make tastes more uniform instead of adapting to them.",
 "source": "notes"
 },
 {
