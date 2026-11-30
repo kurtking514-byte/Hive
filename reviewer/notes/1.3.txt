@@ -37,8 +37,8 @@ Here the "value" is the number of questions needed for an outcome, and the proba
 It has nothing to do with "trials" or "success".
 EASIER: Expected value is a weighted average. Multiply each outcome's question count by its chance, then add everything up.
 ⚙ Each die outcome has probability 1/6.
-⚙ Good strategy: $\mathrm{E} = 2×(1/6) + 3×(1/6) + 3×(1/6) + 2×(1/6) + 3×(1/6) + 3×(1/6) = 16/6 = 2\tfrac{2}{3}$.
-⚙ Bad strategy: $\mathrm{E} = 1×(1/6) + 2×(1/6) + 3×(1/6) + 4×(1/6) + 5×(1/6) + 5×(1/6) = 20/6 = 3\tfrac{1}{3}$.
+⚙ Good strategy: $\mathrm{E} = (2 + 3 + 3 + 2 + 3 + 3) × \frac{1}{6} = \frac{16}{6} = 2\tfrac{2}{3}$.
+⚙ Bad strategy: $\mathrm{E} = (1 + 2 + 3 + 4 + 5 + 5) × \frac{1}{6} = \frac{20}{6} = 3\tfrac{1}{3}$.
 
 POWERS OF TWO AND LOGARITHMS
 ★ With n bits you can distinguish $2^{n}$ possibilities.
