@@ -277,7 +277,7 @@ function notesHtml(text, lesson) {
     if (k === 'skip') return;
     if (k === 'sp') { if (!lastSp) h += '<div class="sp"></div>'; lastSp = true; return; }
     lastSp = false;
-    if (k === 'h') h += `<h3 class="n-h">${txt(t)}</h3>`;
+    if (k === 'h') h += `<h3 class="n-h">${txt(t, false)}</h3>`;
     else if (k === 'def') h += `<p class="n-def">${txt(t.replace(/^★\s*/, ''))}</p>`;
     else if (k === 'prac') {
       /* spaces after "⚙ " are code indentation (Python blocks, nested tags), so keep them visible */
@@ -319,22 +319,54 @@ const codeBlock = src => {
   return `<pre class="code"><code>${src.replace(/\r\n?/g, '\n').replace(/\n+$/, '').split('\n')
     .map(l => `<span class="ln">${hl(l) || ' '}</span>`).join('')}</code></pre>`;
 };
-const rich = s => withMath(s, x => esc(x).replace(/`([^`]+)`/g, '<code class="ic">$1</code>'));
+const rich = (s, stack = true) => withMath(s, x => esc(x).replace(/`([^`]+)`/g, '<code class="ic">$1</code>'), stack);
 
 /* Math: $...$ in notes, questions, options and explanations is drawn by KaTeX (exponents,
    subscripts, fractions). A $ followed by a space or closed before a digit is left alone,
    so prices like $15 stay plain text. KaTeX only loads when a lesson has math. */
 const MATH = /\$([^\s$](?:[^$\n]*?[^\s$])?)\$(?!\d)/g;
-function withMath(s, fmt) {
+/* A worked chain like "b = (552 - 448) / 52 = 104 / 52 = 2" becomes one step per line,
+   lined up on the = signs. Only = ≡ ≈ outside braces and \left...\right count, and short
+   chains (like 11 = 10 + 1 = 11) stay on one line. */
+const REL = /^(?:=|≡|≈|\\equiv(?![a-zA-Z])|\\approx(?![a-zA-Z]))/;
+function mathSteps(src) {
+  if (/\\begin|\\\\/.test(src)) return null;
+  const parts = []; let depth = 0, last = 0;
+  for (let i = 0; i < src.length; i++) {
+    const rest = src.slice(i), rel = depth === 0 && rest.match(REL);
+    if (rel) { parts.push(src.slice(last, i).trim()); last = i; i += rel[0].length - 1; }
+    else if (src[i] === '\\') {
+      const cmd = rest.match(/^\\(?:[a-zA-Z]+|.)/)[0];
+      if (cmd === '\\left') depth++; else if (cmd === '\\right') depth--;
+      i += cmd.length - 1;
+    }
+    else if (src[i] === '{') depth++;
+    else if (src[i] === '}') depth--;
+  }
+  parts.push(src.slice(last).trim());
+  if (parts.length < 3 || !parts[0]) return null;
+  const shown = src.replace(/\\[a-zA-Z]+/g, '').replace(/[{}^_\s]/g, '').length;
+  if (shown < 22) return null;
+  /* fractions get a little air between the steps so they don't touch */
+  const gap = /\\d?frac/.test(src) ? ' \\\\[6pt] &' : ' \\\\[2pt] &';
+  return `\\begin{aligned}${parts[0]} &${parts.slice(1).join(gap)}\\end{aligned}`;
+}
+function withMath(s, fmt, stack = true) {
   s = String(s ?? ''); let out = '', i = 0;
   for (const m of s.matchAll(MATH)) {
-    /* a stacked fraction that ends the line gets a line of its own */
-    const big = /\\dfrac/.test(m[1]) && !/\w/.test(s.slice(m.index + m[0].length));
-    out += fmt(s.slice(i, m.index)) + `<span class="tex${big ? ' big' : ''}">${esc(m[1])}</span>`; i = m.index + m[0].length;
+    const endsLine = !/\w/.test(s.slice(m.index + m[0].length));
+    let src = m[1], big = false;
+    const steps = stack && mathSteps(src);
+    if (steps) { src = steps; big = true; }
+    /* a fraction that ends the line gets a line of its own, drawn full size */
+    else if (endsLine && (stack ? /\\d?frac/ : /\\dfrac/).test(src)) { src = '\\displaystyle ' + src; big = true; }
+    out += fmt(s.slice(i, m.index)) + `<span class="tex${big ? ' big' : ''}">${esc(src)}</span>`; i = m.index + m[0].length;
+    /* a comma or period right after a formula on its own line would sit alone at the start of the next line */
+    if (big) i += (s.slice(i).match(/^[,.;:]\s*/) || [''])[0].length;
   }
   return out + fmt(s.slice(i));
 }
-const txt = s => withMath(s, esc);
+const txt = (s, stack) => withMath(s, esc, stack);
 const KATEX = 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/';
 let katexP = null;
 function loadKatex() {
@@ -357,8 +389,9 @@ async function renderMath(box) {
     /* a formula too wide for a phone gets its own line that scrolls sideways (measured once the math fonts are in) */
     const fit = () => {
       els.forEach(el => {
-        const room = el.parentElement.clientWidth;
-        if ([...el.querySelectorAll('.base')].some(b => b.getBoundingClientRect().width > room)) el.classList.add('wide');
+        /* inline math never splits across two lines, so one too long for the line gets its own */
+        const room = el.parentElement.clientWidth, k = el.querySelector('.katex');
+        if (k && k.getBoundingClientRect().width > room) el.classList.add('wide');
         /* shrink it a little to fit when that's enough; past that it scrolls */
         el.style.fontSize = '';
         for (let s = 1, i = 0; i < 4 && s > 0.72 && el.scrollWidth > el.clientWidth + 4; i++) {
@@ -404,7 +437,7 @@ function renderQuiz(qs, lesson, fresh) {
     ${item.code ? codeBlock(item.code) : ''}
     <div class="opts">${q.perm.map((i, pos) => {
       const o = item.options[i], cls = !answered ? '' : i === item.answer ? ' right' : i === q.picked ? ' wrong' : ' dim';
-      return `<button type="button" class="opt${cls}" data-opt="${i}" ${answered ? 'disabled' : ''}><span class="opt-l">${'ABCDEF'[pos]}</span><span>${rich(o)}</span></button>`;
+      return `<button type="button" class="opt${cls}" data-opt="${i}" ${answered ? 'disabled' : ''}><span class="opt-l">${'ABCDEF'[pos]}</span><span>${rich(o, false)}</span></button>`;
     }).join('')}</div>
     ${answered ? `<div class="explain ${q.picked === item.answer ? 'ok' : 'no'}" role="status"><b>${q.picked === item.answer ? 'Correct!' : 'Not quite.'}</b> ${rich(item.explanation || '')}</div>
       <button type="button" class="primary hand doodle" data-q="next">${q.at + 1 < qs.length ? 'Next question' : 'See my score'}</button>` : ''}
