@@ -164,7 +164,7 @@
    "$8$"
   ],
   "answer": 0,
-  "explanation": "A KiB uses the binary convention, so $1\\text{ KiB} = 2^{10} = 1024$ bytes. The decimal KB is $1000$ bytes, $2^{20}$ bytes is one MiB, and $8$ is the number of bits in one byte.",
+  "explanation": "A KiB uses the binary convention:\n$1\\text{ KiB} = 2^{10} = 1024$ bytes.\nThe decimal KB is $1000$ bytes, $2^{20}$ bytes is one MiB, and $8$ is the number of bits in one byte.",
   "source": "notes"
  },
  {
