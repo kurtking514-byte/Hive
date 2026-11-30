@@ -26,13 +26,13 @@
 {
 "q": "Why does exactly one octal digit correspond to exactly 3 binary digits?",
 "options": [
-"Because $8 = 2^{3}$",
+"Because 8 is $2^{3}$",
 "Because octal numbers always have 3 digits",
-"Because $8 = 3^{2}$",
+"Because 8 is $3^{2}$",
 "Because octal uses only 3 different symbols"
 ],
 "answer": 0,
-"explanation": "Octal is base 8 and $8 = 2^{3}$, so each octal digit holds exactly 3 bits.",
+"explanation": "Octal is base 8, and 8 is $2^{3}$, so each octal digit holds exactly 3 bits.",
 "source": "notes"
 },
 {
@@ -56,7 +56,7 @@
 "Each hex digit stands for exactly 4 bits"
 ],
 "answer": 3,
-"explanation": "Because $16 = 2^{4}$, one hex digit replaces exactly 4 bits, which makes long binary values compact and easy to convert.",
+"explanation": "Because 16 is $2^{4}$, one hex digit replaces exactly 4 bits, which makes long binary values compact and easy to convert.",
 "source": "extra"
 },
 {
@@ -80,7 +80,7 @@
 "8, 4, 2, 1"
 ],
 "answer": 3,
-"explanation": "A 4-bit group uses the weights 8, 4, 2, 1 from left to right, because $16 = 2^{4}$.",
+"explanation": "A 4-bit group uses the weights 8, 4, 2, 1 from left to right, because 16 is $2^{4}$.",
 "source": "notes"
 },
 {
@@ -92,7 +92,7 @@
 "256"
 ],
 "answer": 3,
-"explanation": "Positions count from the right starting at 0, so the leftmost digit of 3 digits has weight $16^{2} = 256$. The value 4096 is $16^{3}$, which belongs to a 4-digit number.",
+"explanation": "Positions count from the right starting at 0, so the leftmost of 3 digits has this weight:\n$16^{2} = 256$\nThe value 4096 is $16^{3}$, which belongs to a 4-digit number.",
 "source": "notes"
 },
 {
@@ -116,7 +116,7 @@
 "255"
 ],
 "answer": 3,
-"explanation": "The largest two-digit hex number is $\\mathrm{FF} = 15×16 + 15 = 255$. The value 256 needs a third digit (100 in hex).",
+"explanation": "The largest two-digit hex number is FF:\n$\\mathrm{FF} = 15×16 + 15 = 255$\nThe value 256 needs a third digit (100 in hex).",
 "source": "extra"
 },
 {
@@ -236,7 +236,7 @@
 "155"
 ],
 "answer": 3,
-"explanation": "Group from the right: 1 | 101 | 101, padding the leftmost group to 001, which gives 1 | 5 | $5 = 155_{8}$. Grouping from the left gives the wrong answer 664.",
+"explanation": "Group from the right: 1 | 101 | 101. Pad the leftmost group to 001, which gives the digits 1, 5, 5:\n$1101101_{2} = 155_{8}$\nGrouping from the left gives the wrong answer 664.",
 "source": "notes"
 },
 {
@@ -260,7 +260,7 @@
 "$111_{8}$"
 ],
 "answer": 2,
-"explanation": "$\\mathrm{3F} = 0011 1111 = 111111$, which regroups in threes as 111 | $111 = 77_{8}$. Both equal decimal 63.",
+"explanation": "3F is 0011 1111, which is 111111 without the leading zeros. Regrouped in threes, 111 | 111 is 77 in octal:\n$\\mathrm{3F}_{16} = 111111_{2} = 77_{8}$\nAll three equal decimal 63.",
 "source": "notes"
 },
 {
@@ -272,7 +272,7 @@
 "1B"
 ],
 "answer": 1,
-"explanation": "5 = 101 and 3 = 011, giving 101011, which regroups in fours as 0010 | $1011 = \\mathrm{2B}$. Check: 5×8 + 3 = 43 and 2×16 + 11 = 43.",
+"explanation": "5 is 101 and 3 is 011, giving 101011. Regrouped in fours, 0010 | 1011 is 2B:\n$53_{8} = 101011_{2} = \\mathrm{2B}_{16}$\nCheck: $5×8 + 3 = 43$, $2×16 + 11 = 43$",
 "source": "notes"
 },
 {
@@ -332,7 +332,7 @@
 "FF and 377"
 ],
 "answer": 0,
-"explanation": "For octal, group in threes as 011 | 111 | 111 = 377. For hex, group in fours as 1111 | $1111 = \\mathrm{FF}$. Both equal decimal 255.",
+"explanation": "For octal, group in threes: 011 | 111 | 111 gives 377. For hex, group in fours: 1111 | 1111 gives FF.\n$11111111_{2} = 377_{8} = \\mathrm{FF}_{16}$\nAll three equal decimal 255.",
 "source": "notes"
 },
 {

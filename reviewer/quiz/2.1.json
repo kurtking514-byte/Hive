@@ -32,7 +32,7 @@
 "Place value 1, contributes 5"
 ],
 "answer": 2,
-"explanation": "Counting from the right at position 0, the 5 is at position 2, so its place value is $10^{2} = 100$ and it contributes 5×100 = 500.",
+"explanation": "Counting from the right at position 0, the 5 is at position 2. So its place value is 100, and it contributes 500:\n$10^{2} = 100$, $5 × 100 = 500$",
 "source": "notes"
 },
 {
@@ -206,13 +206,13 @@
 {
 "q": "You converted 75 to the binary number 1001011. Which calculation correctly checks the result by converting back to decimal?",
 "options": [
-"64 + 8 + 2 + 1 = 75",
-"64 + 16 + 4 + 1 = 85",
-"64 + 32 + 8 + 1 = 105",
-"64 + 8 + 4 + 2 = 78"
+"$64 + 8 + 2 + 1 = 75$",
+"$64 + 16 + 4 + 1 = 85$",
+"$64 + 32 + 8 + 1 = 105$",
+"$64 + 8 + 4 + 2 = 78$"
 ],
 "answer": 0,
-"explanation": "1001011 has 1s at the 64, 8, 2 and 1 positions, and 64+8+2+1 = 75, matching the original number.",
+"explanation": "1001011 has 1s at the 64, 8, 2 and 1 positions, and these add back to the original number:\n$64 + 8 + 2 + 1 = 75$",
 "source": "notes"
 },
 {
@@ -248,7 +248,7 @@
 "8"
 ],
 "answer": 2,
-"explanation": "The MSB is at position 7 (counting from 0 on the right), so its place value is $2^{7} = 128$.",
+"explanation": "The MSB is at position 7, counting from 0 on the right. So its place value is:\n$2^{7} = 128$",
 "source": "notes"
 },
 {
@@ -281,10 +281,10 @@
 "Positions are counted from the right, starting at 0",
 "Any number raised to the power 0 equals 1",
 "In binary, position 5 has place value 32",
-"In binary, position 3 has place value 6 because 2×3 = 6"
+"In binary, position 3 has place value 6, because 2 × 3 is 6"
 ],
 "answer": 3,
-"explanation": "The place value is the base raised to the position, so position 3 in binary is $2^{3} = 8$, not 2×3.",
+"explanation": "The place value is the base raised to the position, not the base times the position. So position 3 in binary is:\n$2^{3} = 8$",
 "source": "notes"
 },
 {
@@ -344,7 +344,7 @@
 "1000"
 ],
 "answer": 0,
-"explanation": "The 1 is at position 10, so the value is $2^{10} = 1024$, not 1000.",
+"explanation": "The 1 is at position 10, so the value is 1024, not 1000:\n$2^{10} = 1024$",
 "source": "notes"
 },
 {

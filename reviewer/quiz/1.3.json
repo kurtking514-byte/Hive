@@ -116,7 +116,7 @@
 "128"
 ],
 "answer": 2,
-"explanation": "With n bits you can distinguish $2^{n}$ possibilities, and $2^{6} = 64$.",
+"explanation": "With n bits you can distinguish $2^{n}$ possibilities. For 6 bits:\n$2^{6} = 64$",
 "source": "notes"
 },
 {
@@ -128,7 +128,7 @@
 "5"
 ],
 "answer": 3,
-"explanation": "$\\log_2 20$ is about 4.32, and since $2^{4} = 16$ is less than 20, you must round up to 5.",
+"explanation": "$\\log_2 20$ is about 4.32, so round up to 5. Four bits are not enough, since 16 is less than 20:\n$2^{4} = 16$",
 "source": "notes"
 },
 {
@@ -176,7 +176,7 @@
 "16"
 ],
 "answer": 0,
-"explanation": "A tree of depth d can distinguish up to $2^{d}$ values, and $2^{5} = 32$.",
+"explanation": "A tree of depth d can distinguish up to $2^{d}$ values. For depth 5:\n$2^{5} = 32$",
 "source": "notes"
 },
 {
@@ -200,7 +200,7 @@
 "1024"
 ],
 "answer": 0,
-"explanation": "One byte is 8 bits, so it can distinguish $2^{8} = 256$ values.",
+"explanation": "One byte is 8 bits, so it can distinguish this many values:\n$2^{8} = 256$",
 "source": "notes"
 },
 {
@@ -212,7 +212,7 @@
 "65536"
 ],
 "answer": 3,
-"explanation": "2 bytes are 16 bits, and $2^{16} = 65536$.",
+"explanation": "2 bytes are 16 bits, so they can distinguish this many values:\n$2^{16} = 65536$",
 "source": "notes"
 },
 {
@@ -248,14 +248,14 @@
 "10"
 ],
 "answer": 3,
-"explanation": "$2^{10} = 1024$, so $\\log_2 1024$ = 10 bits.",
+"explanation": "$\\log_2 1024$ is 10 bits, because:\n$2^{10} = 1024$",
 "source": "notes"
 },
 {
 "q": "Two students disagree: one says 5 yes/no questions always suffice to identify one of 40 equally likely values, the other says 6 are needed. Who is right?",
 "options": [
-"The first, since 40 is close to $2^{5} = 32$",
-"The second, since $2^{5} = 32 < 40 \\le 2^{6}$",
+"The first, since 40 is close to 32:\n$2^{5} = 32$",
+"The second, since 40 is above 32 but not above 64:\n$2^{5} = 32 < 40 \\le 2^{6}$",
 "Neither, since 40 values need 20 questions",
 "The first, since $\\log_2 40$ is below 5"
 ],
@@ -288,12 +288,12 @@
 "source": "notes"
 },
 {
-"q": "A student claims a binary tree of depth 3 can distinguish 9 values because 3 × 3 = 9. What is wrong with this claim?",
+"q": "A student claims a binary tree of depth 3 can distinguish 9 values, because 3 × 3 is 9. What is wrong with this claim?",
 "options": [
 "Nothing, the claim is correct",
-"A tree of depth 3 distinguishes up to $2^{3} = 8$ values, not 3 × 3",
+"A tree of depth 3 distinguishes up to 8 values, not 3 × 3:\n$2^{3} = 8$",
 "A tree of depth 3 distinguishes only 3 values",
-"A tree of depth 3 distinguishes $2 × 3 = 6$ values"
+"A tree of depth 3 distinguishes 6 values:\n$2 × 3 = 6$"
 ],
 "answer": 1,
 "explanation": "Each added level doubles the capacity, so capacity is a power of 2, not a product of the depth with itself.",

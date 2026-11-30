@@ -72,7 +72,7 @@
 "source": "notes"
 },
 {
-"q": "When adding $567_{8} + 243_{8}$, what happens in the rightmost column?",
+"q": "Add these octal numbers:\n$567_{8} + 243_{8}$\nWhat happens in the rightmost column?",
 "options": [
 "Write 0, carry 1",
 "Write 10, carry 0",
@@ -96,7 +96,7 @@
 "source": "notes"
 },
 {
-"q": "What is $\\mathrm{ABC}_{16} × 3_{16}$, the first partial product when multiplying $\\mathrm{ABC}_{16}$ by $23_{16}$?",
+"q": "Multiply these hex numbers:\n$\\mathrm{ABC}_{16} × 23_{16}$\nWhat is the first partial product, from the digit 3?",
 "options": [
 "$2134_{16}$",
 "$2034_{16}$",
@@ -108,7 +108,7 @@
 "source": "notes"
 },
 {
-"q": "What are the quotient and remainder of $101_{2}$ divided by $11_{2}$?",
+"q": "What are the quotient and remainder?\n$101_{2} \\div 11_{2}$",
 "options": [
 "Quotient 1, remainder $10_{2}$",
 "Quotient 10, remainder $1_{2}$",
@@ -156,7 +156,7 @@
 "source": "notes"
 },
 {
-"q": "In $\\mathrm{B41F}_{16}$ divided by $\\mathrm{A}_{16}$, what quotient and remainder come from the first step of dividing B by A?",
+"q": "Divide these hex numbers:\n$\\mathrm{B41F}_{16} \\div \\mathrm{A}_{16}$\nWhat quotient and remainder come from the first step, dividing B by A?",
 "options": [
 "Quotient 1, remainder 1",
 "Quotient 1, remainder 0",
@@ -168,7 +168,7 @@
 "source": "notes"
 },
 {
-"q": "In $\\mathrm{B41F}_{16}$ divided by $\\mathrm{A}_{16}$, the remainder 1 is followed by the digit 4, giving $14_{16}$. What is that value in decimal and how many times does A go into it?",
+"q": "Divide these hex numbers:\n$\\mathrm{B41F}_{16} \\div \\mathrm{A}_{16}$\nAfter the first step, the remainder 1 is followed by the digit 4, giving $14_{16}$. What is that value in decimal, and how many times does A go into it?",
 "options": [
 "14 in decimal, and A goes in once",
 "20 in decimal, and A goes in exactly twice",
@@ -176,7 +176,7 @@
 "16 in decimal, and A goes in once"
 ],
 "answer": 1,
-"explanation": "$14_{16} = 1 × 16 + 4 = 20$ in decimal, and A (10) goes into 20 exactly twice.",
+"explanation": "In decimal, 14 hex is 20:\n$14_{16} = 1 × 16 + 4 = 20$\nA (10) goes into 20 exactly twice.",
 "source": "notes"
 },
 {
@@ -200,23 +200,23 @@
 "$9 + 1 = \\mathrm{A}_{16}$"
 ],
 "answer": 2,
-"explanation": "$\\mathrm{A} + 6 = 10 + 6 = 16$ in decimal, which is written $10_{16}$, not $16_{16}$.",
+"explanation": "A is 10 in decimal:\n$\\mathrm{A} + 6 = 10 + 6 = 16$\nIn hex, 16 is written $10_{16}$, not $16_{16}$.",
 "source": "notes"
 },
 {
 "q": "Which statement about binary addition is NOT true?",
 "options": [
-"1 + 0 = 1 with a carry of 1",
-"1 + 1 = 0 with a carry of 1",
-"1 + 1 + 1 = 1 with a carry of 1",
+"$1 + 0 = 1$, carry 1.",
+"$1 + 1 = 0$, carry 1.",
+"$1 + 1 + 1 = 1$, carry 1.",
 "Any column sum greater than 1 requires a carry"
 ],
 "answer": 0,
-"explanation": "1 + 0 = 1 with a carry of 0, because the sum 1 fits in a single binary digit.",
+"explanation": "The sum 1 fits in a single binary digit, so there is no carry:\n$1 + 0 = 1$",
 "source": "notes"
 },
 {
-"q": "What is $1011_{2} + 110_{2}$?",
+"q": "What is the sum?\n$1011_{2} + 110_{2}$",
 "options": [
 "$10011_{2}$",
 "$10001_{2}$",
@@ -228,7 +228,7 @@
 "source": "notes"
 },
 {
-"q": "What is $1776_{8} + 345_{8}$?",
+"q": "What is the sum?\n$1776_{8} + 345_{8}$",
 "options": [
 "$2343_{8}$",
 "$2243_{8}$",
@@ -240,7 +240,7 @@
 "source": "notes"
 },
 {
-"q": "What is $\\mathrm{A7}_{16} + \\mathrm{5C}_{16}$?",
+"q": "What is the sum?\n$\\mathrm{A7}_{16} + \\mathrm{5C}_{16}$",
 "options": [
 "$113_{16}$",
 "$103_{16}$",
@@ -248,11 +248,11 @@
 "$\\mathrm{F3}_{16}$"
 ],
 "answer": 1,
-"explanation": "$7 + \\mathrm{C} = 7 + 12 = 19 = 16 + 3$, so write 3 carry 1; $\\mathrm{A} + 5 + 1 = 16$, so write 0 carry 1; the final carry gives $103_{16}$.",
+"explanation": "Right column: $7 + \\mathrm{C} = 7 + 12 = 19 = 16 + 3$\nWrite 3, carry 1.\nLeft column: $\\mathrm{A} + 5 + 1 = 16$\nWrite 0, carry 1. The final carry gives $103_{16}$.",
 "source": "notes"
 },
 {
-"q": "What is $10110_{2} - 1011_{2}$?",
+"q": "What is the difference?\n$10110_{2} - 1011_{2}$",
 "options": [
 "$01101_{2}$",
 "$01011_{2}$",
@@ -264,7 +264,7 @@
 "source": "notes"
 },
 {
-"q": "What is $720_{8} - 53_{8}$?",
+"q": "What is the difference?\n$720_{8} - 53_{8}$",
 "options": [
 "$675_{8}$",
 "$745_{8}$",
@@ -276,7 +276,7 @@
 "source": "notes"
 },
 {
-"q": "What is $\\mathrm{3A2}_{16} - \\mathrm{1B7}_{16}$?",
+"q": "What is the difference?\n$\\mathrm{3A2}_{16} - \\mathrm{1B7}_{16}$",
 "options": [
 "$\\mathrm{1EB}_{16}$",
 "$\\mathrm{1DB}_{16}$",
@@ -288,7 +288,7 @@
 "source": "notes"
 },
 {
-"q": "What is $1011_{2} × 101_{2}$?",
+"q": "What is the product?\n$1011_{2} × 101_{2}$",
 "options": [
 "$101111_{2}$",
 "$111011_{2}$",
@@ -300,7 +300,7 @@
 "source": "notes"
 },
 {
-"q": "What is $35_{8} × 6_{8}$?",
+"q": "What is the product?\n$35_{8} × 6_{8}$",
 "options": [
 "$256_{8}$",
 "$246_{8}$",
@@ -312,7 +312,7 @@
 "source": "notes"
 },
 {
-"q": "What is $\\mathrm{2B}_{16} × 4_{16}$?",
+"q": "What is the product?\n$\\mathrm{2B}_{16} × 4_{16}$",
 "options": [
 "$\\mathrm{A8}_{16}$",
 "$\\mathrm{AC}_{16}$",
@@ -324,7 +324,7 @@
 "source": "notes"
 },
 {
-"q": "What is $110100_{2}$ divided by $100_{2}$?",
+"q": "What is the quotient?\n$110100_{2} \\div 100_{2}$",
 "options": [
 "$1011_{2}$",
 "$1110_{2}$",
@@ -336,7 +336,7 @@
 "source": "notes"
 },
 {
-"q": "What is $\\mathrm{7F}_{16}$ divided by $5_{16}$?",
+"q": "What are the quotient and remainder?\n$\\mathrm{7F}_{16} \\div 5_{16}$",
 "options": [
 "Quotient 19, remainder $2_{16}$",
 "Quotient 19, remainder $1_{16}$",
@@ -348,7 +348,7 @@
 "source": "notes"
 },
 {
-"q": "What is $6.4_{8}$ divided by $0.2_{8}$?",
+"q": "What is the quotient?\n$6.4_{8} \\div 0.2_{8}$",
 "options": [
 "$23_{8}$",
 "$3.2_{8}$",
@@ -356,7 +356,7 @@
 "$26_{8}$"
 ],
 "answer": 2,
-"explanation": "Shift both points one place to get $64_{8}$ / $2_{8} = 52$ / 2 = 26 in decimal, which is $32_{8}$. Shifting both points the same amount leaves the quotient unchanged.",
+"explanation": "Shift both points one place to get $64_{8} \\div 2_{8}$. Shifting both points the same amount leaves the quotient unchanged. In decimal:\n$52 \\div 2 = 26$\nAnd 26 is $32_{8}$.",
 "source": "notes"
 }
 ]

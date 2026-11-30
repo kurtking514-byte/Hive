@@ -266,10 +266,10 @@
 {
 "q": "Which check best confirms that 1101 is -3 in 4-bit 2's complement?",
 "options": [
-"0011 + 1101 = 1111, which is all ones, so it is correct",
-"0011 + 1101 = 0000 with no carry out",
-"1101 + 1101 = 1010",
-"0011 + 1101 = 10000, and after discarding the carry the result is 0000"
+"$0011 + 1101 = 1111$\nAll ones, so it is correct",
+"$0011 + 1101 = 0000$\nNo carry out",
+"$1101 + 1101 = 1010$",
+"$0011 + 1101 = 10000$\nAfter discarding the carry, the result is 0000"
 ],
 "answer": 3,
 "explanation": "A number plus its negative should equal 0. The 4-bit sum is 10000, and discarding the carry leaves 0000.",
