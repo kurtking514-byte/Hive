@@ -351,20 +351,61 @@ function mathSteps(src) {
   const gap = /\\d?frac/.test(src) ? ' \\\\[6pt] &' : ' \\\\[2pt] &';
   return `\\begin{aligned}${parts[0]} &${parts.slice(1).join(gap)}\\end{aligned}`;
 }
+/* An equation (it has = ≡ < ≤ and so on) is a statement of its own, so it gets its own space
+   below the words instead of sitting inside the sentence. In quizzes ('own') every equation does;
+   in notes, one that ends the line does. Plain values like $1011_{2}$ or $x^{2}$ stay in the
+   sentence like words. A quiz line holding only math ("What is the sum?\n$1011_{2} + 110_{2}$")
+   gets its own space too. Equations next to each other share one box, one per row. */
+const RELATION = /[=≡≈≠<>≤≥]|\\(?:neq?|leq?|geq?|lt|gt|equiv|approx)(?![a-zA-Z])/;
 function withMath(s, fmt, stack = true) {
-  s = String(s ?? ''); let out = '', i = 0;
+  s = String(s ?? '').replace(/\r\n?/g, '\n');
+  const own = stack === 'own', parts = [];   // text, then math, then text ...
+  let i = 0;
   for (const m of s.matchAll(MATH)) {
-    const endsLine = !/\w/.test(s.slice(m.index + m[0].length));
+    const end = m.index + m[0].length, lineEnd = s.indexOf('\n', end) < 0 ? s.length : s.indexOf('\n', end);
+    const endsLine = !/\w/.test(s.slice(end, lineEnd).replace(MATH, ''));
+    const alone = endsLine && !/\w/.test(s.slice(s.lastIndexOf('\n', m.index - 1) + 1, m.index).replace(MATH, ''));
     let src = m[1], big = false;
     const steps = stack && mathSteps(src);
     if (steps) { src = steps; big = true; }
+    else if (stack && (RELATION.test(src) ? own || endsLine : own && alone)) { src = '\\displaystyle ' + src; big = true; }
     /* a fraction that ends the line gets a line of its own, drawn full size */
     else if (endsLine && (stack ? /\\d?frac/ : /\\dfrac/).test(src)) { src = '\\displaystyle ' + src; big = true; }
-    out += fmt(s.slice(i, m.index)) + `<span class="tex${big ? ' big' : ''}">${esc(src)}</span>`; i = m.index + m[0].length;
-    /* a comma or period right after a formula on its own line would sit alone at the start of the next line */
-    if (big) i += (s.slice(i).match(/^[,.;:]\s*/) || [''])[0].length;
+    parts.push(s.slice(i, m.index), { src, big }); i = end;
   }
-  return out + fmt(s.slice(i));
+  parts.push(s.slice(i));
+  /* A boxed equation takes the few words around it into its row, so they don't sit alone on a
+     line between two boxes: a lead that starts its sentence ("so", "Check:", "Current sum =") and
+     a tail that ends it ("years.", "which is W."). A line break before or after it stops this. */
+  for (let k = 1; k < parts.length; k += 2) {
+    const p = parts[k]; if (!p.big) continue;
+    const before = parts[k - 1].replace(/[^\S\n]+$/, ''), sentence = k === 1 || parts[k - 2].big;
+    const lm = before.match(/(?:^|[.!?]\s+|\n)([^.!?\n]*)$/), lead = lm && lm[1].replace(/^[\s,;:]+/, '');
+    if (lead && (lm.index > 0 || sentence) && lead.length <= 24 && lead.split(' ').length <= 4) {
+      parts[k - 1] = before.slice(0, before.length - lm[1].length);
+      if (!/^and$/i.test(lead)) p.lead = lead;
+    }
+    const tm = parts[k + 1].match(/^[^\S\n]*,?[^\S\n]*([^.!?\n,;:]{1,24}?[.!?])(?=\s|$)/);
+    if (tm && tm[1].split(' ').length <= 3) { p.tail = tm[1].replace(/\.$/, ''); parts[k + 1] = parts[k + 1].slice(tm[0].length); }
+  }
+  let out = '', box = false;
+  parts.forEach((p, k) => {
+    if (typeof p === 'object') {
+      const tex = `<span class="tex${p.big ? ' big' : ''}">${esc(p.src)}</span>`;
+      if (!p.big) { if (box) { out += '</span>'; box = false; } out += tex; return; }
+      if (!box) { out += '<span class="mbox">'; box = true; }
+      out += `<span class="mrow">${p.lead ? `<span class="mlead">${fmt(p.lead)}</span>` : ''}${tex}${
+        p.tail ? `<span class="mtail">${fmt(p.tail)}</span>` : ''}</span>`;
+      return;
+    }
+    /* a comma or period right after a boxed equation would sit alone at the start of the next line */
+    if (parts[k - 1]?.big) p = p.replace(/^\s*[,.;:?!]*\s*/, '');
+    if (parts[k + 1]?.big) p = p.replace(/\s+$/, '');
+    if (box && parts[k + 1]?.big && /^(?:and)?$/i.test(p.trim())) return;   // "x = 1, y = 2 and z = 3" stays in one box
+    if (box && p) { out += '</span>'; box = false; }
+    out += fmt(p).replace(/\n/g, '<br>');
+  });
+  return out + (box ? '</span>' : '');
 }
 const txt = (s, stack) => withMath(s, esc, stack);
 const KATEX = 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/';
@@ -387,22 +428,35 @@ async function renderMath(box) {
     const k = await loadKatex();
     els.forEach(el => { try { k.render(el.textContent, el, { throwOnError: false, strict: false }); } catch (e) {} el.classList.add('done'); });
     /* a formula too wide for a phone gets its own line that scrolls sideways (measured once the math fonts are in) */
+    const inner = e => { const s = getComputedStyle(e); return e.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight); };
     const fit = () => {
       els.forEach(el => {
-        /* inline math never splits across two lines, so one too long for the line gets its own */
-        const room = el.parentElement.clientWidth, k = el.querySelector('.katex');
-        if (k && k.getBoundingClientRect().width > room) el.classList.add('wide');
-        /* shrink it a little to fit when that's enough; past that it scrolls */
         el.style.fontSize = '';
+        const k = el.querySelector('.katex'), mbox = el.closest('.mbox');
+        if (k && mbox) {
+          /* a boxed equation can use the box's whole column, less the words beside it in its row
+             (the box hugs its content, so the equation's own width says nothing about the room) */
+          const b = getComputedStyle(mbox), row = el.parentElement;
+          const room = inner(mbox.parentElement) - parseFloat(b.paddingLeft) - parseFloat(b.paddingRight) - parseFloat(b.borderLeftWidth) * 2
+            - [...row.children].reduce((w, c) => c === el ? w : w + c.getBoundingClientRect().width + 10, 0);
+          const w = k.getBoundingClientRect().width;
+          /* shrink it a little to fit when that's enough; past that it scrolls */
+          if (w > room) el.style.fontSize = Math.max(0.72, room / w * 0.98).toFixed(3) + 'em';
+          return;
+        }
+        /* inline math never splits across two lines, so one too long for the line gets its own */
+        if (k && k.getBoundingClientRect().width > el.parentElement.clientWidth) el.classList.add('wide');
         for (let s = 1, i = 0; i < 4 && s > 0.72 && el.scrollWidth > el.clientWidth + 4; i++) {
           s = Math.max(0.72, s * el.clientWidth / el.scrollWidth * 0.98);
           el.style.fontSize = s.toFixed(3) + 'em';
         }
       });
-      /* quiz options share one size, so a shrunk formula can't point at the answer */
-      const opts = [...box.querySelectorAll('.opt .tex')];
-      const min = Math.min(...opts.map(el => parseFloat(el.style.fontSize) || 1));
-      if (min < 1) opts.forEach(el => { el.style.fontSize = min + 'em'; });
+      /* quiz options share one size, so a shrunk formula can't point at the answer;
+         the rows of one equation box share one size too, so they read as one set */
+      [[...box.querySelectorAll('.opt .tex')], ...[...box.querySelectorAll('.mbox')].map(b => [...b.querySelectorAll('.tex')])].forEach(set => {
+        const min = Math.min(...set.map(el => parseFloat(el.style.fontSize) || 1));
+        if (min < 1) set.forEach(el => { el.style.fontSize = min + 'em'; });
+      });
     };
     fit(); document.fonts?.ready.then(fit);
   } catch (e) { els.forEach(el => el.classList.add('done', 'raw')); }   // offline with no copy saved: show the plain text
@@ -433,13 +487,13 @@ function renderQuiz(qs, lesson, fresh) {
   box.innerHTML = `<div class="quiz">
     <div class="q-top"><span class="meta">Question ${q.at + 1} of ${qs.length}</span><span class="meta">Score ${q.score}</span></div>
     <div class="bar"><i style="width:${q.at / qs.length * 100}%"></i></div>
-    <p class="q-text">${rich(item.q)}</p>
+    <p class="q-text">${rich(item.q, 'own')}</p>
     ${item.code ? codeBlock(item.code) : ''}
     <div class="opts">${q.perm.map((i, pos) => {
       const o = item.options[i], cls = !answered ? '' : i === item.answer ? ' right' : i === q.picked ? ' wrong' : ' dim';
-      return `<button type="button" class="opt${cls}" data-opt="${i}" ${answered ? 'disabled' : ''}><span class="opt-l">${'ABCDEF'[pos]}</span><span>${rich(o, false)}</span></button>`;
+      return `<button type="button" class="opt${cls}" data-opt="${i}" ${answered ? 'disabled' : ''}><span class="opt-l">${'ABCDEF'[pos]}</span><span>${rich(o, 'own')}</span></button>`;
     }).join('')}</div>
-    ${answered ? `<div class="explain ${q.picked === item.answer ? 'ok' : 'no'}" role="status"><b>${q.picked === item.answer ? 'Correct!' : 'Not quite.'}</b> ${rich(item.explanation || '')}</div>
+    ${answered ? `<div class="explain ${q.picked === item.answer ? 'ok' : 'no'}" role="status"><b>${q.picked === item.answer ? 'Correct!' : 'Not quite.'}</b> ${rich(item.explanation || '', 'own')}</div>
       <button type="button" class="primary hand doodle" data-q="next">${q.at + 1 < qs.length ? 'Next question' : 'See my score'}</button>` : ''}
   </div>`;
   renderMath(box);
