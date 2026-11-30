@@ -1,0 +1,60 @@
+Lecture 6 Interactions
+Short version for the exam
+
+KEY TERMS
+★ Interaction: accomplishing a goal within an application domain (doing what you intend with what is available).
+★ Domain: an area of expertise. Goal: the desired output. Tasks: the operations you do to reach the goal.
+★ Task analysis: identifying the user's problem space (domain, goals, intentions, tasks) from the user's point of view.
+★ System: the software or hardware you design. Core language: the system's language (the programming language).
+★ User: the person using the system. Task language: the user's language.
+EASIER: Core language belongs to the machine. Task language belongs to the person.
+★ The interface is the point of contact between user and system. It translates between them, and translation can fail.
+
+ABOWD AND BEALE FRAMEWORK
+★ Four parts: System (core), User (task), Input, Output. They talk through input and output.
+⚙ Articulation: user → input. The user expresses the task in the input language.
+⚙ Performance: input → system. Input is translated into the core language (interpreter or compiler).
+⚙ Presentation: system → output. The system shows its result in the output language.
+⚙ Observation: output → user. The user translates the output into their own understanding.
+EASIER: User, input, system, output, back to user: articulate, perform, present, observe.
+★ Advantages: not limited to electronic computers, identifies all major parts, allows comparing systems, gives an abstraction of interaction.
+
+NORMAN'S EXECUTION-EVALUATION CYCLE
+★ Execution: doing the tasks. Evaluation: checking if they worked and what to improve.
+⚙ 1. Establish the goal.
+⚙ 2. Form the intention.
+⚙ 3. Decide the action on the interface.
+⚙ 4. Execute the action.
+⚙ 5. Perceive the system state.
+⚙ 6. Interpret the system response.
+⚙ 7. Evaluate against the goal.
+EASIER: Steps 1 to 4 are doing. Steps 5 to 7 are checking.
+⚙ Lamp example: goal more light, intention switch on the lamp, action reach and press the switch, then look, check if it's on, and ask "did I get my light?"
+★ The intention should include the technology (chat with Marco using Facebook Messenger).
+★ Advantages: clear and intuitive, fits detailed work in one framework, considers the user's view.
+
+GULFS
+★ Gulf of execution: the gap between the action the user wants and the actions the system allows.
+EASIER: Can I make the system do what I mean?
+★ Gulf of evaluation: the gap between what the system shows and what the user expects.
+EASIER: Can I tell what the system just did?
+★ Frameworks judge usability, but only by attempting a task can we tell if a tool is adequate.
+
+CONTROLLER-DISPLAY MAPPINGS
+★ Display: shows the system's status. Control device: lets the user change the system's state.
+★ Controller-display relationship (mapping): what the user does and how the system responds. It should be natural, seamless, efficient, intuitive.
+★ 4 types: spatial, gain and transfer functions, latency, property sensing.
+⚙ Spatial: uses spatial memory. Move the mouse right, the pointer goes right.
+⚙ Gain and transfer: ratio of controller movement to display movement (sensitivity). Can be nonlinear.
+⚙ Latency: delay between input and output, in milliseconds. Wired audio 5–10 ms. Bluetooth 30–60 ms ideal, up to 100–300 ms for true wireless earbuds.
+⚙ Property sensing: the device senses what you physically do (touch, tap, grasp, push, flick, squeeze). Properties: position, displacement, force.
+EASIER: Gain tunes how the device reads you. Property sensing is the device sensing your physical action.
+★ Latency causes: network hardware, server location, routers. Satellite internet is high latency.
+
+MOBILE INTERACTION
+★ New interactions from mobile: touchscreens and multitouch, accelerometers, fingerprint scanners, face scanners, gyroscopes.
+
+WATCH OUT
+⚙ Articulation is user → input. Observation is output → user.
+⚙ Execution is steps 1–4, evaluation is steps 5–7.
+⚙ Gain adjusts the device's sensitivity. Property sensing is about the user's physical input.

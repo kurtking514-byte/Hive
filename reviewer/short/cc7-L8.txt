@@ -1,0 +1,67 @@
+Lecture 8 Measuring UX
+Short version for the exam
+
+KEY TERMS
+★ Usability: how well a specific user in a specific context can use a product to reach a defined goal. Measured throughout development, not only at the end.
+★ Metrics: the measurements or criteria used in testing to decide if something is successful.
+★ Testing: procedures to make sure the system works and is easy and intuitive for the target user.
+EASIER: Usability is "how easy is it?", metrics are the numbers that answer it, testing is how you collect them.
+
+USABILITY ELEMENTS (THE 5 ES)
+⚙ Effectiveness (useful): does what the user needs.
+⚙ Efficiency (usable): reaches the goal without wasted effort.
+⚙ Engagement (used): pleasant enough that people use it.
+⚙ Error tolerance: prevents errors and helps recovery.
+⚙ Ease of learning: quick to learn.
+★ Usability metrics: measure how easy a system is with a group of users, by repeatedly watching them do tasks.
+
+PERFORMANCE METRICS
+★ Measure how big an issue is and how many people will hit it.
+⚙ Task success: did they finish the task?
+⚙ Time on task (task completion time, task time): how long it took.
+⚙ Errors: incorrect actions by the user.
+⚙ Efficiency: effort needed. Cognitive (deciding what to do) or physical (clicks, typing, scrolling).
+⚙ Learnability: time and effort to become proficient.
+★ Time on task measures time. Efficiency measures effort.
+
+ISSUE-BASED METRICS
+★ Identify what is and isn't an issue, the questions that come up, and participant behavior.
+⚙ Participant bias: who is tested (demographics, role, abilities, how many, how much feedback).
+⚙ Task bias: clear vs open-ended tasks, self-generated vs manually operated.
+⚙ Method bias: devices, data gathering, algorithms, features focused on.
+⚙ Artifact bias: hardware, software, system performance.
+⚙ Environment bias: room size, equipment, noise and interruptions.
+⚙ Moderator bias: rapport, user comfort.
+
+SELF-REPORTED METRICS
+★ The user's own view of the system.
+⚙ Likert scale: level of agreement (very unsatisfied to very satisfied).
+⚙ Bipolar adjective pairs (useful vs useless), grouped into creativity, function, comfort. Also called a semantic differential scale.
+⚙ Open-ended questions.
+⚙ Oral: easiest for quick ratings, but the observer must take notes.
+⚙ Written: quick or long surveys, but answers must be typed in by hand.
+⚙ Online: quick or long surveys, but needs a computer.
+★ Selection bias: participants picked for certain traits, not random.
+★ Reporting bias: revealing or hiding information selectively.
+★ Social desirability bias: more positive answers in person or by phone.
+★ Avoiding bias: the data collector should not be the test monitor (avoids the observer-expectancy effect). Keep surveys anonymous (avoids prejudice like ageism, classism, racism, sexism).
+★ Quantitative analysis: give numbers, average them, look at the top 2 and bottom 2 answers.
+★ Qualitative analysis: summarize open answers, find keywords with apriori coding (categories decided beforehand), group into themes.
+
+BEHAVIORAL AND PSYCHOLOGICAL METRICS
+★ Verbal behaviors: what users say during oral testing.
+★ Non-verbal behaviors: emotions shown, which need observation.
+⚙ Captured by: facial expressions, eye tracking, scan paths, skin conductance, posture, pressure, brain signals, motion.
+
+USABILITY TESTING
+★ Tests the functionality of features, operations and constraints.
+⚙ Steps: 1 planning, 2 set user tasks, 3 recruit testers, 4 facilitate (moderate).
+⚙ Methods: in-person (same place), remote (online), guerrilla (quick and informal, people in public places like a cafe).
+★ SUS (System Usability Scale): a survey with 10 questions, each answered 1 (strongly disagree) to 5 (strongly agree).
+⚙ Odd questions are positive (would use frequently, easy to use, well integrated, quick to learn, confident).
+⚙ Even questions are negative (too complex, need technical support, inconsistent, awkward, had to learn a lot first).
+
+WATCH OUT
+⚙ Rapport is moderator bias. Room size is environment bias.
+⚙ Selection bias is who is picked. Social desirability is being too nice.
+⚙ Testing steps in order: plan, set tasks, recruit, facilitate.
