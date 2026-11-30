@@ -69,10 +69,10 @@ x: 1, 3, 4, 6, 8, 9, 11, 14. y: 1, 2, 4, 4, 5, 7, 8, 9.
 ⚙ $N = 8$, $\sum x = 56$, $\sum y = 40$, $\sum x^{2} = 524$, $\sum xy = 364$
 ⚙ Denominator: $8(524) - 56^{2} = 4192 - 3136 = 1056$
 ⚙ a numerator: $(40)(524) - (56)(364) = 20960 - 20384 = 576$
-⚙ $a = 576 / 1056 = 0.5454$... which rounds to 0.55
+⚙ $a = \dfrac{576}{1056} = 0.5454$... which rounds to 0.55
 ⚙ b numerator: $8(364) - (56)(40) = 2912 - 2240 = 672$
-⚙ $b = 672 / 1056 = 0.6363$... which rounds to 0.64
-⚙ Check with the shortcut: $\bar{x} = 56 / 8 = 7$, $\bar{y} = 40 / 8 = 5$, $a = 5 - 0.6364(7) = 5 - 4.4545 = 0.5455$
+⚙ $b = \dfrac{672}{1056} = 0.6363$... which rounds to 0.64
+⚙ Check with the shortcut: $\bar{x} = \dfrac{56}{8} = 7$, $\bar{y} = \dfrac{40}{8} = 5$, $a = 5 - 0.6364(7) = 5 - 4.4545 = 0.5455$
 ★ Regression equation: $y = 0.55 + 0.64x$
 ⚙ Predict $x = 0$: $y = 0.55 + 0.64(0) = 0.55$
 ⚙ Predict $x = 1$: $y = 0.55 + 0.64(1) = 1.19$
@@ -85,8 +85,8 @@ x: 1, 3, 4, 6. y: 3, 7, 9, 13.
 ⚙ Table rows (x, y, $x^{2}$, xy): (1, 3, 1, 3), (3, 7, 9, 21), (4, 9, 16, 36), (6, 13, 36, 78)
 ⚙ $N = 4$, $\sum x = 14$, $\sum y = 32$, $\sum x^{2} = 62$, $\sum xy = 138$
 ⚙ Denominator: $4(62) - 14^{2} = 248 - 196 = 52$
-⚙ $a = ((32)(62) - (14)(138)) / 52 = (1984 - 1932) / 52 = 52 / 52 = 1$
-⚙ $b = (4(138) - (14)(32)) / 52 = (552 - 448) / 52 = 104 / 52 = 2$
+⚙ $a = \dfrac{(32)(62) - (14)(138)}{52} = \dfrac{1984 - 1932}{52} = \dfrac{52}{52} = 1$
+⚙ $b = \dfrac{4(138) - (14)(32)}{52} = \dfrac{552 - 448}{52} = \dfrac{104}{52} = 2$
 ★ Regression equation: $y = 1 + 2x$
 ⚙ Predict $x = 0$: $y = 1 + 2(0) = 1$
 ⚙ Predict $x = 1$: $y = 1 + 2(1) = 3$
@@ -101,10 +101,10 @@ x: 1, 3, 10, 16, 26, 36. y: 42, 50, 75, 100, 150, 200. The video uses x as the a
 ⚙ $\sum y = 42 + 50 + 75 + 100 + 150 + 200 = 617$
 ⚙ $\sum x^{2} = 1 + 9 + 100 + 256 + 676 + 1296 = 2338$
 ⚙ $\sum xy = 42 + 150 + 750 + 1600 + 3900 + 7200 = 13642$
-⚙ $b = (6(13642) - (92)(617)) / (6(2338) - 92^{2}) = (81852 - 56764) / (14028 - 8464) = 25088 / 5564 = 4.51$
-⚙ $\bar{x} = 92 / 6 = 15.3333$ and $\bar{y} = 617 / 6 = 102.8333$
+⚙ $b = \dfrac{6(13642) - (92)(617)}{6(2338) - 92^{2}} = \dfrac{81852 - 56764}{14028 - 8464} = \dfrac{25088}{5564} = 4.51$
+⚙ $\bar{x} = \dfrac{92}{6} = 15.3333$ and $\bar{y} = \dfrac{617}{6} = 102.8333$
 ⚙ $a = 102.8333 - 4.5090(15.3333) = 102.8333 - 69.1378 = 33.6955$, which rounds to 33.70
-⚙ Check with the a formula: $((617)(2338) - (92)(13642)) / 5564 = (1442546 - 1255064) / 5564 = 187482 / 5564 = 33.6955$
+⚙ Check with the a formula: $a = \dfrac{(617)(2338) - (92)(13642)}{5564} = \dfrac{1442546 - 1255064}{5564} = \dfrac{187482}{5564} = 33.6955$
 ★ Regression equation: $y = 33.70 + 4.51x$
 ⚙ Predict $x = 12$: $y = 33.6955 + 4.5090(12) = 33.6955 + 54.108 = 87.80$
 The video rounds $\bar{x}$ to 15.3 and gets $a = 33.83$ and a prediction of 87.95. Without that early rounding, $a = 33.70$ and the prediction is 87.80. Round only at the end.
@@ -155,7 +155,7 @@ Ten students' grades. Algebra (x): 85, 79, 83, 88, 76, 81, 87, 77, 90, 95. Calcu
 ⚙ x part: $10(71059) - 841^{2} = 710590 - 707281 = 3309$
 ⚙ y part: $10(64478) - 802^{2} = 644780 - 643204 = 1576$
 ⚙ Denominator: $\sqrt{3309 \times 1576} = \sqrt{5214984} = 2283.63$
-⚙ $r = 2018 / 2283.63 = 0.8837$
+⚙ $r = \dfrac{2018}{2283.63} = 0.8837$
 ★ $r = 0.8837$, a very significant correlation between grades in Algebra and Calculus.
 
 EXAMPLE: HEIGHTS OF FATHERS AND ELDEST SONS
@@ -167,7 +167,7 @@ Heights in inches of 12 fathers (x) and their eldest sons (y).
 ⚙ x part: $12(53418) - 800^{2} = 641016 - 640000 = 1016$
 ⚙ y part: $12(54849) - 811^{2} = 658188 - 657721 = 467$
 ⚙ Denominator: $\sqrt{1016 \times 467} = \sqrt{474472} = 688.82$
-⚙ $r = 484 / 688.82 = 0.7027$, about 0.7
+⚙ $r = \dfrac{484}{688.82} = 0.7027$, about 0.7
 ★ $r = 0.70$, a significant correlation between the height of the father and the height of the eldest son.
 Generally, the taller the father, the taller the son.
 
@@ -180,11 +180,11 @@ Twelve freshmen. Find r, the regression line, and interpret.
 ⚙ Numerator: $12(61685) - (725)(1011) = 740220 - 732975 = 7245$
 ⚙ x part: $12(44475) - 725^{2} = 533700 - 525625 = 8075$
 ⚙ y part: $12(85905) - 1011^{2} = 1030860 - 1022121 = 8739$
-⚙ $r = 7245 / \sqrt{8075 \times 8739} = 7245 / \sqrt{70567425} = 7245 / 8400.44 = 0.86$
+⚙ $r = \dfrac{7245}{\sqrt{8075 \times 8739}} = \dfrac{7245}{\sqrt{70567425}} = \dfrac{7245}{8400.44} = 0.86$
 ★ $r = 0.86$, a very significant relationship between intelligence test scores and math performance.
-⚙ $b = 7245 / 8075 = 0.8972$, about 0.90
-⚙ $a = ((1011)(44475) - (725)(61685)) / 8075 = (44964225 - 44721625) / 8075 = 242600 / 8075 = 30.04$
-⚙ Check: $\bar{x} = 725 / 12 = 60.42$, $\bar{y} = 1011 / 12 = 84.25$, and $84.25 - 0.8972(60.42) = 30.04$
+⚙ $b = \dfrac{7245}{8075} = 0.8972$, about 0.90
+⚙ $a = \dfrac{(1011)(44475) - (725)(61685)}{8075} = \dfrac{44964225 - 44721625}{8075} = \dfrac{242600}{8075} = 30.04$
+⚙ Check: $\bar{x} = \dfrac{725}{12} = 60.42$, $\bar{y} = \dfrac{1011}{12} = 84.25$, and $84.25 - 0.8972(60.42) = 30.04$
 ★ Regression equation: $y = 30.04 + 0.90x$
 The slide asks for this equation but does not show it; the answer above was computed and checked both ways.
 

@@ -21,21 +21,21 @@ EASIER: If a billionaire joins a group, the mean income jumps, the median barely
 EXAMPLE: MEAN FROM A FREQUENCY TABLE
 ⚙ 20 families own 1 car, 40 own 2, 25 own 3, 15 own 4.
 ⚙ $\sum fx = 20 + 80 + 75 + 60 = 235$ and $N = 100$
-⚙ $\mu = 235 / 100 = 2.35$ cars per family
+⚙ $\mu = \dfrac{235}{100} = 2.35$ cars per family
 
 EXAMPLE: MISSING SCORE FOR A TARGET MEAN
 ⚙ 10 scores add up to 75. What 11th score makes the mean 8?
-⚙ $8 = (75 + s) / 11$, so $88 = 75 + s$, so $s = 13$
+⚙ $8 = \dfrac{75 + s}{11}$, so $88 = 75 + s$, so $s = 13$
 
 EXAMPLE: MEDIAN OF AN EVEN SET
-⚙ Sorted: 4, 5, 10, 15, 18, 25, 27, 32. Position $(8 + 1) / 2 = 4.5$
-⚙ Average the 4th and 5th values: $(15 + 18) / 2 = 16.5$
+⚙ Sorted: 4, 5, 10, 15, 18, 25, 27, 32. Position $\dfrac{8 + 1}{2} = 4.5$
+⚙ Average the 4th and 5th values: $\dfrac{15 + 18}{2} = 16.5$
 
 WEIGHTED MEAN
 ★ Weighted mean: $\bar{x}_{w} = \dfrac{\sum wx}{\sum w}$
 EASIER: Multiply each value by its weight and add. Then divide by the total of the weights.
 ⚙ Two groups: 10 students averaged 80, 15 averaged 60.
-⚙ $(80 × 10 + 60 × 15) / 25 = 1700 / 25 = 68$
+⚙ $\dfrac{80 × 10 + 60 × 15}{25} = \dfrac{1700}{25} = 68$
 ★ Not 70. Averaging 80 and 60 directly ignores that more students scored 60.
 
 QUARTILES, DECILES, PERCENTILES
@@ -51,14 +51,14 @@ EASIER: Position 2.6 means start at the 2nd value and go 60 percent of the way t
 
 EXAMPLE: POSITION WITH A DECIMAL
 ⚙ Sorted: 1, 2, 3, 4, 5, 6, 7, 9. Here $n + 1 = 9$.
-⚙ $P_{85}$ position $= 85(9) / 100 = 7.65$
+⚙ $P_{85}$ position $= \dfrac{85(9)}{100} = 7.65$
 ⚙ 7th value is 7, 8th is 9: $7 + 0.65(9 - 7) = 8.3$
 ★ 7.65 is the position, not the answer. The answer is 8.3.
 
 PERCENTILE RANK
 ★ Percentile rank of x $= \dfrac{(\text{values below } x) + 0.5}{\text{total values}} × 100\%$
 ⚙ Scores sorted: 2, 3, 5, 6, 8, 10, 12, 15, 18, 20. Rank of 12?
-⚙ 6 values are below 12: $(6 + 0.5) / 10 × 100\% = 65\%$
+⚙ 6 values are below 12: $\dfrac{6 + 0.5}{10} × 100\% = 65\%$
 Difference: percentile rank goes from a score to a percent. Finding a percentile goes from a percent to a score.
 
 RANGE AND IQR
@@ -79,11 +79,11 @@ COEFFICIENT OF VARIATION
 ★ CV has no unit, so it can compare spread between groups in different units (cm vs kg).
 
 EXAMPLE: FULL SPREAD OF SIX SCORES
-⚙ Scores: 7, 5, 9, 7, 8, 6. Mean $= 42 / 6 = 7$. Range $= 9 - 5 = 4$.
+⚙ Scores: 7, 5, 9, 7, 8, 6. Mean $= \dfrac{42}{6} = 7$. Range $= 9 - 5 = 4$.
 ⚙ Sorted: 5, 6, 7, 7, 8, 9. $Q_{1} = 6$, $Q_{3} = 8$, IQR $= 2$.
-⚙ $\sum x^{2} = 304$, so $\sigma^{2} = 304 / 6 - 49 = 1.67$ and $\sigma = 1.29$
-⚙ Squared deviations add to 10, so $s^{2} = 10 / 5 = 2$ and $s = 1.41$
-⚙ Sample CV $= (1.41 / 7) × 100\% = 20.14\%$
+⚙ $\sum x^{2} = 304$, so $\sigma^{2} = \dfrac{304}{6} - 49 = 1.67$ and $\sigma = 1.29$
+⚙ Squared deviations add to 10, so $s^{2} = \dfrac{10}{5} = 2$ and $s = 1.41$
+⚙ Sample CV $= \dfrac{1.41}{7} × 100\% = 20.14\%$
 
 WATCH OUT
 ⚙ Always sort before median, quartiles, or percentiles.

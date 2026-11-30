@@ -68,21 +68,21 @@ A survey of 100 families in a Makati village asked how many cars they own.
 ⚙ 25 families own 3 cars: $fx = 25 × 3 = 75$
 ⚙ 15 families own 4 cars: $fx = 15 × 4 = 60$
 ⚙ $N = 20 + 40 + 25 + 15 = 100$ and $\sum(fx) = 20 + 80 + 75 + 60 = 235$
-⚙ $\mu = 235 / 100 = 2.35$
+⚙ $\mu = \dfrac{235}{100} = 2.35$
 ★ The mean number of cars per family is 2.35.
 
 EXAMPLE: MEAN OF TEN SCORES
 Scores of 10 students in Math Ed 503: 10, 5, 4, 3, 11, 7, 9, 12, 8, 6.
 ⚙ $\sum(x) = 10 + 5 + 4 + 3 + 11 + 7 + 9 + 12 + 8 + 6 = 75$
-⚙ $\bar{x} = 75 / 10 = 7.5$
+⚙ $\bar{x} = \dfrac{75}{10} = 7.5$
 ★ The mean score is 7.5.
 
 EXAMPLE: FINDING A MISSING SCORE FOR A TARGET MEAN
 What must the 11th student score so that the mean of all 11 scores is 8?
-⚙ Let s be the 11th score. Then $8 = (75 + s) / 11$
+⚙ Let s be the 11th score. Then $8 = \dfrac{75 + s}{11}$
 ⚙ Multiply both sides by 11: $88 = 75 + s$
 ⚙ $s = 88 - 75 = 13$
-⚙ Check: $(75 + 13) / 11 = 88 / 11 = 8$
+⚙ Check: $\dfrac{75 + 13}{11} = \dfrac{88}{11} = 8$
 ★ The 11th student must score 13.
 
 WEIGHTED MEAN
@@ -99,14 +99,14 @@ A student got 40, 50, 60, 80, and 45 in Math, Statistics, Physics, Chemistry, an
 ⚙ Chemistry: $3 × 80 = 240$
 ⚙ Biology: $1 × 45 = 45$
 ⚙ $\sum(w x) = 200 + 100 + 240 + 240 + 45 = 825$ and $\sum(w) = 5 + 2 + 4 + 3 + 1 = 15$
-⚙ $\bar{x}_{w} = 825 / 15 = 55$
+⚙ $\bar{x}_{w} = \dfrac{825}{15} = 55$
 ★ The weighted mean is 55 marks per subject.
 
 EXAMPLE: COMBINED AVERAGE OF TWO GROUPS
 In a class of 25, 10 students averaged 80 and the other 15 averaged 60. What is the class average?
 ⚙ Step 1: multiply each average by its number of students and add: $80 × 10 + 60 × 15 = 800 + 900 = 1700$
 ⚙ Step 2: total number of students = 25
-⚙ Step 3: weighted average = $1700 / 25 = 68$
+⚙ Step 3: weighted average = $\dfrac{1700}{25} = 68$
 ★ The class average is 68.
 Common mistake: averaging 80 and 60 directly gives 70, which ignores that more students scored 60.
 
@@ -119,17 +119,17 @@ COMPUTING THE MEDIAN FOR UNGROUPED DATA
 EXAMPLE: MEDIAN OF AN ODD SET
 Seven customers spent (in dollars): 15, 18, 10, 4, 27, 5, 32.
 ⚙ Sorted: 4, 5, 10, 15, 18, 27, 32
-⚙ Position: $(7 + 1) / 2 = 4$, so take the 4th value
+⚙ Position: $\dfrac{7 + 1}{2} = 4$, so take the 4th value
 ★ The median is $15.
 
 EXAMPLE: MEDIAN OF AN EVEN SET
 An eighth customer who spent $25 is added.
 ⚙ Sorted: 4, 5, 10, 15, 18, 25, 27, 32
-⚙ Position: $(8 + 1) / 2 = 4.5$, so average the 4th and 5th values
-⚙ Median = $(15 + 18) / 2 = 16.5$
+⚙ Position: $\dfrac{8 + 1}{2} = 4.5$, so average the 4th and 5th values
+⚙ Median = $\dfrac{15 + 18}{2} = 16.5$
 ★ The median is $16.50.
 ⚙ Set 1, 3, 6, 6, 6, 8, 10 has 7 values; the 4th value is 6, so the median is 6.
-⚙ Set 12, 14, 15, 16, 16, 16, 17, 18, 20, 21 has 10 values; the 5th and 6th values are 16 and 16, so the median is $(16 + 16) / 2 = 16$.
+⚙ Set 12, 14, 15, 16, 16, 16, 17, 18, 20, 21 has 10 values; the 5th and 6th values are 16 and 16, so the median is $\dfrac{16 + 16}{2} = 16$.
 
 COMPUTING THE MODE FOR UNGROUPED DATA
 For ungrouped data the mode is found by inspection: count which value appears most often.
@@ -166,21 +166,21 @@ EASIER: A position of 2.6 means "start at the 2nd value and go 60 percent of the
 
 EXAMPLE: QUARTILES, DECILES, AND PERCENTILES OF AN ODD SET
 Data: 3, 5, 2, 7, 6, 4, 9. Sorted: 2, 3, 4, 5, 6, 7, 9. Here $n = 7$, so $n + 1 = 8$.
-⚙ $Q_{1}$ position = $1(8) / 4 = 2$, so $Q_{1}$ is the 2nd value, 3. 25 percent of the data are below 3.
-⚙ $Q_{3}$ position = $3(8) / 4 = 6$, so $Q_{3}$ is the 6th value, 7. 75 percent of the data are below 7.
-⚙ $D_{2}$ position = $2(8) / 10 = 1.6$, so $D_{2} = 2 + 0.6(3 - 2) = 2.6$. 20 percent of the data are below 2.6.
-⚙ $D_{7}$ position = $7(8) / 10 = 5.6$, so $D_{7} = 6 + 0.6(7 - 6) = 6.6$. 70 percent of the data are below 6.6.
-⚙ $P_{32}$ position = $32(8) / 100 = 2.56$, so $P_{32} = 3 + 0.56(4 - 3) = 3.56$. 32 percent of the data are below 3.56.
-⚙ $P_{85}$ position = $85(8) / 100 = 6.8$, so $P_{85} = 7 + 0.8(9 - 7) = 8.6$. 85 percent of the data are below 8.6.
+⚙ $Q_{1}$ position = $\dfrac{1(8)}{4} = 2$, so $Q_{1}$ is the 2nd value, 3. 25 percent of the data are below 3.
+⚙ $Q_{3}$ position = $\dfrac{3(8)}{4} = 6$, so $Q_{3}$ is the 6th value, 7. 75 percent of the data are below 7.
+⚙ $D_{2}$ position = $\dfrac{2(8)}{10} = 1.6$, so $D_{2} = 2 + 0.6(3 - 2) = 2.6$. 20 percent of the data are below 2.6.
+⚙ $D_{7}$ position = $\dfrac{7(8)}{10} = 5.6$, so $D_{7} = 6 + 0.6(7 - 6) = 6.6$. 70 percent of the data are below 6.6.
+⚙ $P_{32}$ position = $\dfrac{32(8)}{100} = 2.56$, so $P_{32} = 3 + 0.56(4 - 3) = 3.56$. 32 percent of the data are below 3.56.
+⚙ $P_{85}$ position = $\dfrac{85(8)}{100} = 6.8$, so $P_{85} = 7 + 0.8(9 - 7) = 8.6$. 85 percent of the data are below 8.6.
 
 EXAMPLE: QUARTILES, DECILES, AND PERCENTILES OF AN EVEN SET
 Data: 3, 5, 2, 7, 6, 4, 9, 1. Sorted: 1, 2, 3, 4, 5, 6, 7, 9. Here $n = 8$, so $n + 1 = 9$.
-⚙ $Q_{1}$ position = $1(9) / 4 = 2.25$, so $Q_{1} = 2 + 0.25(3 - 2) = 2.25$.
-⚙ $Q_{3}$ position = $3(9) / 4 = 6.75$, so $Q_{3} = 6 + 0.75(7 - 6) = 6.75$.
-⚙ $D_{2}$ position = $2(9) / 10 = 1.8$, so $D_{2} = 1 + 0.8(2 - 1) = 1.8$.
-⚙ $D_{7}$ position = $7(9) / 10 = 6.3$, so $D_{7} = 6 + 0.3(7 - 6) = 6.3$.
-⚙ $P_{32}$ position = $32(9) / 100 = 2.88$, so $P_{32} = 2 + 0.88(3 - 2) = 2.88$.
-⚙ $P_{85}$ position = $85(9) / 100 = 7.65$, so $P_{85} = 7 + 0.65(9 - 7) = 8.3$. 85 percent of the data are below 8.3.
+⚙ $Q_{1}$ position = $\dfrac{1(9)}{4} = 2.25$, so $Q_{1} = 2 + 0.25(3 - 2) = 2.25$.
+⚙ $Q_{3}$ position = $\dfrac{3(9)}{4} = 6.75$, so $Q_{3} = 6 + 0.75(7 - 6) = 6.75$.
+⚙ $D_{2}$ position = $\dfrac{2(9)}{10} = 1.8$, so $D_{2} = 1 + 0.8(2 - 1) = 1.8$.
+⚙ $D_{7}$ position = $\dfrac{7(9)}{10} = 6.3$, so $D_{7} = 6 + 0.3(7 - 6) = 6.3$.
+⚙ $P_{32}$ position = $\dfrac{32(9)}{100} = 2.88$, so $P_{32} = 2 + 0.88(3 - 2) = 2.88$.
+⚙ $P_{85}$ position = $\dfrac{85(9)}{100} = 7.65$, so $P_{85} = 7 + 0.65(9 - 7) = 8.3$. 85 percent of the data are below 8.3.
 Note: the 7.65 in $P_{85}$ is the position, not the value. The 7th value is 7 and the 8th is 9, so the value is 8.3.
 
 PERCENTILE RANK
@@ -191,13 +191,13 @@ EXAMPLE: PERCENTILE RANK OF A SCORE
 Ten students took a 20-point test: 18, 15, 12, 6, 8, 2, 3, 5, 20, 10. Find the percentile rank of 12.
 ⚙ Sorted: 2, 3, 5, 6, 8, 10, 12, 15, 18, 20
 ⚙ Values below 12: 2, 3, 5, 6, 8, 10, which is 6 values
-⚙ Percentile rank = $((6 + 0.5) / 10) × 100\% = 65\%$
+⚙ Percentile rank = $\dfrac{6 + 0.5}{10} × 100\% = 65\%$
 ★ A score of 12 did better than 65 percent of the class.
 
 EXAMPLE: VALUE AT THE 75TH PERCENTILE
 Scores: 60, 55, 30, 80, 45, 57, 68, 81, 72, 37, 44, 32, 39, 41, 56.
 ⚙ Sorted: 30, 32, 37, 39, 41, 44, 45, 55, 56, 57, 60, 68, 72, 80, $81 (n = 15)$
-⚙ Position of $P_{75} = 75(15 + 1) / 100 = 75(16) / 100 = 12$
+⚙ Position of $P_{75} = \dfrac{75(15 + 1)}{100} = \dfrac{75(16)}{100} = 12$
 ⚙ The 12th value is 68.
 ★ $P_{75} = 68$. A student who scored 68 did better than 75 percent of the class.
 Difference: percentile rank starts from a score and gives a percent. Finding a percentile starts from a percent and gives a score.
@@ -241,9 +241,9 @@ INTERQUARTILE RANGE
 
 EXAMPLE: IQR OF 20 EXAM MARKS
 Marks in order: 43, 48, 50, 50, 52, 53, 56, 58, 59, 60, 62, 65, 66, 68, 70, 71, 74, 76, 78, 80.
-⚙ Median: halfway between the 10th and 11th values = $(60 + 62) / 2 = 61$
-⚙ Lower quartile: halfway between the 5th and 6th values = $(52 + 53) / 2 = 52.5$
-⚙ Upper quartile: halfway between the 15th and 16th values = $(70 + 71) / 2 = 70.5$
+⚙ Median: halfway between the 10th and 11th values = $\dfrac{60 + 62}{2} = 61$
+⚙ Lower quartile: halfway between the 5th and 6th values = $\dfrac{52 + 53}{2} = 52.5$
+⚙ Upper quartile: halfway between the 15th and 16th values = $\dfrac{70 + 71}{2} = 70.5$
 ⚙ IQR = $70.5 - 52.5 = 18$
 ⚙ Range = $80 - 43 = 37$
 This example finds the quartiles as the middle of each half of the data. The k(n + 1) / 4 position formula would give slightly different quartiles ($Q_{1} = 52.25$, $Q_{3} = 70.75$), so use the method your teacher asks for.
@@ -281,29 +281,29 @@ EASIER: SD tells how spread out data are in their own units. CV tells how big th
 
 EXAMPLE: FULL SPREAD ANALYSIS OF SIX SCORES
 Six students in Educ-502 scored 7, 5, 9, 7, 8, and 6.
-⚙ Mean: $(7 + 5 + 9 + 7 + 8 + 6) / 6 = 42 / 6 = 7$
+⚙ Mean: $\dfrac{7 + 5 + 9 + 7 + 8 + 6}{6} = \dfrac{42}{6} = 7$
 ⚙ Range: $9 - 5 = 4$
 ⚙ Sorted: 5, 6, 7, 7, 8, 9. Lower half 5, 6, 7 has middle 6, so $Q_{1} = 6$. Upper half 7, 8, 9 has middle 8, so $Q_{3} = 8$.
 ⚙ IQR = $8 - 6 = 2$
 ⚙ Squares: 49, 25, 81, 49, 64, 36, so $\sum(x^{2}) = 304$
-⚙ Population variance: $\sigma^{2} = 304 / 6 - 7^{2} = 50.67 - 49 = 1.67$
+⚙ Population variance: $\sigma^{2} = \dfrac{304}{6} - 7^{2} = 50.67 - 49 = 1.67$
 ⚙ Deviations from 7: 0, -2, 2, 0, 1, -1. Squared: 0, 4, 4, 0, 1, 1. Sum = 10
-⚙ Sample variance: $s^{2} = 10 / (6 - 1) = 10 / 5 = 2$
+⚙ Sample variance: $s^{2} = \dfrac{10}{6 - 1} = \dfrac{10}{5} = 2$
 ⚙ Population SD: $\sigma = \sqrt{1.67} = 1.29$
 ⚙ Sample SD: $s = \sqrt{2} = 1.41$
-⚙ Population CV = $(1.29 / 7) × 100\% = 18.43\%$
-⚙ Sample CV = $(1.41 / 7) × 100\% = 20.14\%$
-Check: the two variance formulas agree if you divide the same sum of squared deviations by N: $10 / 6 = 1.67$.
+⚙ Population CV = $\dfrac{1.29}{7} × 100\% = 18.43\%$
+⚙ Sample CV = $\dfrac{1.41}{7} × 100\% = 20.14\%$
+Check: the two variance formulas agree if you divide the same sum of squared deviations by N: $\dfrac{10}{6} = 1.67$.
 Using unrounded SDs gives CVs of 18.44% and 20.20%; the slide rounds the SD first.
 
 EXAMPLE: SAMPLE SD AND CV OF FIVE VALUES
 Added example: a sample of 4, 8, 6, 10, 12.
-⚙ Mean: $(4 + 8 + 6 + 10 + 12) / 5 = 40 / 5 = 8$
+⚙ Mean: $\dfrac{4 + 8 + 6 + 10 + 12}{5} = \dfrac{40}{5} = 8$
 ⚙ Deviations: -4, 0, -2, 2, 4. Squared: 16, 0, 4, 4, 16. Sum = 40
-⚙ $s^{2} = 40 / (5 - 1) = 10$
+⚙ $s^{2} = \dfrac{40}{5 - 1} = 10$
 ⚙ $s = \sqrt{10} = 3.16$
-⚙ CV = $(3.16 / 8) × 100\% = 39.5\%$
-⚙ Check with the population formula: $\sum(x^{2}) = 16 + 64 + 36 + 100 + 144 = 360$, and $360 / 5 - 8^{2} = 72 - 64 = 8$, which equals $40 / 5$.
+⚙ CV = $\dfrac{3.16}{8} × 100\% = 39.5\%$
+⚙ Check with the population formula: $\sum(x^{2}) = 16 + 64 + 36 + 100 + 144 = 360$, and $\dfrac{360}{5} - 8^{2} = 72 - 64 = 8$, which equals $\dfrac{40}{5}$.
 
 COMMON MISTAKES
 ⚙ Finding the median, quartiles, or percentiles without sorting the data first.
@@ -324,11 +324,11 @@ EXAM TIPS
 
 SELF-TEST
 Q: Find the median of 9, 2, 7, 4, 5, 8.
-★ Sorted: 2, 4, 5, 7, 8, 9. Median = $(5 + 7) / 2 = 6$.
+★ Sorted: 2, 4, 5, 7, 8, 9. Median = $\dfrac{5 + 7}{2} = 6$.
 Q: Which average works for nominal data such as gender?
 ★ The mode.
 Q: Two quizzes have weights 1 and 3 and scores 80 and 90. What is the weighted mean?
-★ $(1 × 80 + 3 × 90) / (1 + 3) = (80 + 270) / 4 = 350 / 4 = 87.5$.
+★ $\dfrac{1 × 80 + 3 × 90}{1 + 3} = \dfrac{80 + 270}{4} = \dfrac{350}{4} = 87.5$.
 Q: What is the formula for the interquartile range?
 ★ IQR = $Q_{3} - Q_{1}$.
 Q: What does sample variance divide by?
