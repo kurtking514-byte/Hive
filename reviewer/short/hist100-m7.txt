@@ -1,0 +1,61 @@
+Module 7 Taxation in the Philippines
+Short version for the exam
+
+WHAT TAXATION IS
+★ The government's power to impose compulsory charges for public revenue. Not a donation.
+★ Inherent in sovereignty, but limited by law and the Constitution. Taxes are the "lifeblood" of government.
+
+3 INHERENT POWERS OF THE STATE
+⚙ Taxation: raises money (income tax, VAT). Must be legal, fair, for public purpose.
+⚙ Police power: regulates behavior for public welfare (traffic laws, zoning). Must not be arbitrary.
+⚙ Eminent domain: takes private property for public use, with just compensation.
+
+TAX VS OTHER CHARGES
+⚙ Tax: compulsory, for revenue, not tied to one service.
+⚙ License fee: for permission (business permit). Toll: for using a facility (expressway).
+⚙ Special assessment: for a property benefit from a public improvement. Penalty: punishment. Debt: from a contract.
+★ A tax is imposed by law, paid in money, compulsory, and for a public purpose.
+
+GOOD TAX SYSTEM AND FAIRNESS
+⚙ Fiscal adequacy (enough revenue), theoretical justice (ability to pay), administrative feasibility (practical to collect), transparency, accountability.
+★ Horizontal equity: similar people, similar tax. Vertical equity: more ability, pay more.
+★ Progressive: rate rises with income. Proportional: one flat rate. Regressive: heavier on the poor relative to income.
+★ Tax incidence: who really carries the cost (consumers pay VAT through prices).
+★ Avoidance is legal. Evasion is illegal.
+
+HISTORY
+⚙ Pre-colonial: tribute to datus.
+⚙ Spanish: tribute, cedula, polo y servicios (forced labor), bandala (forced sales).
+⚙ American: modern revenue system, BIR begins.
+⚙ Milestones: 1977 NIRC, 1988 VAT, 1997 NIRC (Tax Code), 2005 EVAT, 2017 onward TRAIN, CREATE, EOPT, digital VAT.
+
+LEGAL BASES
+⚙ 1987 Constitution, NIRC, Local Government Code, customs laws, revenue regulations.
+★ Art. VI Sec. 28: taxes must be uniform and equitable, and Congress shall make the system progressive.
+★ Revenue bills start in the House of Representatives. No jail for non-payment of poll tax.
+⚙ Congress makes tax laws. BIR collects internal taxes. BOC collects customs. LGUs collect local taxes. Court of Tax Appeals handles disputes.
+
+TAX REFORM (CTRP)
+⚙ TRAIN (RA 10963): Package 1, lower income tax, higher excise and VAT changes.
+⚙ Tax amnesty (RA 11213). CREATE (RA 11534) and CREATE MORE (RA 12066): lower corporate tax.
+⚙ Sin taxes (RA 11346, RA 11467). Property valuation (RA 12001).
+⚙ Ease of Paying Taxes (RA 11976). Digital services VAT (RA 12023).
+
+TRAIN INCOME TAX (2023 ONWARD)
+⚙ Up to P250,000: 0%.
+⚙ P250,000–P400,000: 15% of the excess over P250,000.
+⚙ P400,000–P800,000: P22,500 + 20% of the excess over P400,000.
+⚙ P800,000–P2M: P102,500 + 25% of the excess over P800,000.
+⚙ P2M–P8M: P402,500 + 30% of the excess. Over P8M: P2,202,500 + 35% of the excess.
+EXAMPLE: P600,000 INCOME
+⚙ Excess over P400,000 is P200,000. 20% of that is P40,000.
+⚙ P22,500 + P40,000 = P62,500 tax.
+⚙ P300,000 income: 15% of P50,000 = P7,500.
+★ Criticism: indirect taxes raise prices for the poor. Help: Unconditional Cash Transfer.
+
+TYPES OF TAXES
+★ Direct: paid by the one who bears it (income, estate, donor's, real property).
+★ Indirect: passed on through prices (VAT, excise, customs).
+★ National (BIR or BOC) vs local (LGUs: real property tax, business tax, community tax).
+⚙ Estate tax: property after death. Donor's tax: gifts during life.
+⚙ Withholding tax: the payer withholds and remits it (creditable or final).
