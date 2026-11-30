@@ -80,7 +80,7 @@
 "$2n$"
 ],
 "answer": 2,
-"explanation": "The count is n + (n-1) + ... + $2 + 1 = n(n+1)/2$. For $n = 7$ this gives $7 \\cdot 8/2 = 28$, which matches $7+6+5+4+3+2+1$. The other formulas give 24.5, 21, and 14 for $n = 7$, none of which is the correct count of 28.",
+"explanation": "The count is:\n$n + (n - 1) + \\dots + 2 + 1 = \\dfrac{n(n + 1)}{2}$\nWhen n is 7:\n$\\dfrac{7 \\cdot 8}{2} = 28$\nThat matches 7 + 6 + 5 + 4 + 3 + 2 + 1. The other formulas give 24.5, 21, and 14 when n is 7, none of which is the correct count of 28.",
 "source": "notes"
 },
 {
@@ -116,7 +116,7 @@
 "Multiply 5 by 234, then divide by 120 minutes"
 ],
 "answer": 3,
-"explanation": "Convert the period length to 120 minutes, find the total minutes missed as $5 \\cdot 234 = 1170$, then divide by 120 to get 9.75 periods. The other orders mix up units or divide by the wrong quantity and do not give 9.75.",
+"explanation": "Convert the period length to 120 minutes and find the total minutes missed:\n$5 \\cdot 234 = 1170$\nThen divide by 120 to get 9.75 periods. The other orders mix up units or divide by the wrong quantity and do not give 9.75.",
 "source": "notes"
 },
 {
@@ -164,7 +164,7 @@
 "10"
 ],
 "answer": 1,
-"explanation": "The four outer digits are 1, 2, 4, 5 with total 12. The row ends and the column ends must each add to half of that, which is 6. The common sum is $3 + 6 = 9$. For example $2+3+4 = 9$ and $1+3+5 = 9$. The value 6 forgets the center, 12 is the total of the outer digits, and 10 is the common sum when the center is 5.",
+"explanation": "The four outer digits are 1, 2, 4, 5 with total 12. The row ends and the column ends must each add to half of that, which is 6.\nThe common sum: $3 + 6 = 9$\nFor example: $2 + 3 + 4 = 9$, $1 + 3 + 5 = 9$\nThe value 6 forgets the center, 12 is the total of the outer digits, and 10 is the common sum when the center is 5.",
 "source": "notes"
 },
 {
@@ -176,7 +176,7 @@
 "90"
 ],
 "answer": 2,
-"explanation": "The count is $9+8+7+6+5+4+3+2+1 = 45$, which equals $9 \\cdot 10/2 = 45$. The value 81 is $9^{2}$, 36 is $8 \\cdot 9/2$ (using n-1 instead of n), and 90 is $9 \\cdot 10$ without dividing by 2.",
+"explanation": "Add the counts:\n$9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 = 45$\nThe formula gives the same:\n$\\dfrac{9 \\cdot 10}{2} = 45$\nThe value 81 is $9^{2}$, 36 is $8 \\cdot 9/2$ (using n-1 instead of n), and 90 is $9 \\cdot 10$ without dividing by 2.",
 "source": "notes"
 },
 {
@@ -188,7 +188,7 @@
 "16/3"
 ],
 "answer": 0,
-"explanation": "Undo the steps in reverse order: $20 + 4 = 24$, then $24/3 = 8$. Check: $8 \\cdot 3 = 24$ and $24 - 4 = 20$. The value 24 skips the division by 3, 72 multiplies by 3 instead of dividing, and $16/3$ subtracts 4 instead of adding it.",
+"explanation": "Undo the steps in reverse order:\n$20 + 4 = 24$, $\\dfrac{24}{3} = 8$\nCheck: $8 \\cdot 3 = 24$, $24 - 4 = 20$\nThe value 24 skips the division by 3, 72 multiplies by 3 instead of dividing, and $16/3$ subtracts 4 instead of adding it.",
 "source": "notes"
 },
 {
@@ -248,7 +248,7 @@
 "reflection"
 ],
 "answer": 0,
-"explanation": "An exercise may be easy or hard, but the path toward the solution is always apparent, for example solving $2x + 6 = 14$ right after learning linear equations. An open sentence is a math sentence with a blank or letter, an estimate is a rough guess of the size of an answer, and reflection is the thinking done in the look-back step.",
+"explanation": "An exercise may be easy or hard, but the path toward the solution is always apparent, for example solving a linear equation right after learning how:\n$2x + 6 = 14$\nAn open sentence is a math sentence with a blank or letter, an estimate is a rough guess of the size of an answer, and reflection is the thinking done in the look-back step.",
 "source": "notes"
 },
 {
@@ -296,7 +296,7 @@
 "Let a letter stand for the unknown; solve for it; write the open sentence; check in the original problem"
 ],
 "answer": 0,
-"explanation": "The letter must exist before an open sentence can be written, and the sentence must exist before it can be solved. Example: let p be the pencil price, write $p + (p + 15) = 35$, solve $2p + 15 = 35$ to get $p = 10$, then check $10 + 25 = 35$ and $25 - 10 = 15$.",
+"explanation": "The letter must exist before an open sentence can be written, and the sentence must exist before it can be solved. Example: let p be the pencil price. Write the open sentence, solve it, then check:\n$p + (p + 15) = 35$\n$2p + 15 = 35$, $p = 10$\nCheck: $10 + 25 = 35$, $25 - 10 = 15$",
 "source": "notes"
 },
 {
@@ -356,7 +356,7 @@
 "97"
 ],
 "answer": 0,
-"explanation": "The differences are 4, 4, 4, so the nth term is $5 + 4(n - 1) = 4n + 1$, and $n = 25$ gives 101. Second check: $5 + 24  \\cdot  4 = 5 + 96 = 101$. The value 100 drops the + 1 (4n), 105 adds 4 twenty-five times to 5 (using n instead of n - 1), and 97 is the 24th term.",
+"explanation": "The differences are 4, 4, 4, so the nth term is:\n$5 + 4(n - 1) = 4n + 1$\nThe 25th term is 101. Second check:\n$5 + 24 \\cdot 4 = 5 + 96 = 101$\nThe value 100 drops the + 1 (4n), 105 adds 4 twenty-five times to 5 (using n instead of n - 1), and 97 is the 24th term.",
 "source": "notes"
 }
 ]
