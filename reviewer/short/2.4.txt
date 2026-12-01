@@ -1,0 +1,45 @@
+2.4 Radix Conversion
+Short version for the exam
+
+RADIX
+★ Radix: the total number of unique digits used in a number system. Also called the base.
+★ Every digit must be smaller than the base. 385 is not valid in base 8.
+⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.
+EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12.
+
+PLACE VALUE IN ANY BASE
+★ Value: add each digit times the base raised to its position (from the right, starting at 0).
+⚙ Base 5 example:
+⚙ $243_{5} = 2×25 + 4×5 + 3 = 73_{10}$
+
+RADIX CONVERSION
+★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.
+★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.
+⚙ Step 1: convert to decimal (multiply by place values and add).
+⚙ Step 2: divide by the new base and write the remainder.
+⚙ Step 3: repeat until the quotient is 0.
+⚙ Step 4: read the remainders bottom to top. Remainders of 10 or more become letters.
+
+EXAMPLE: BASE 5 TO BASE 7
+⚙ $243_{5} = 73_{10}$
+⚙ 73 ÷ 7 = 10 r 3
+⚙ 10 ÷ 7 = 1 r 3
+⚙ 1 ÷ 7 = 0 r 1
+⚙ Read upward:
+⚙ $243_{5} = 133_{7}$
+
+EXAMPLE: BASE 2 TO BASE 8
+⚙ Through decimal:
+⚙ $101101_{2} = 45_{10} = 55_{8}$
+⚙ Shortcut: group in threes, 101 | 101 is 5, 5. Same answer, less work.
+
+EXAMPLE: DECIMAL TO BASE 12
+⚙ 142 ÷ 12 = 11 r 10 (A)
+⚙ 11 ÷ 12 = 0 r 11 (B)
+⚙ Read upward:
+⚙ $142 = \mathrm{BA}_{12}$
+
+WATCH OUT
+⚙ No digit can equal or exceed the base.
+⚙ Read remainders bottom to top.
+⚙ Check by converting back to decimal.

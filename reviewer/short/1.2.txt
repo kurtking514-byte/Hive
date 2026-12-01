@@ -1,0 +1,28 @@
+1.2 Processes, Procedures, and Algorithms
+Short version for the exam
+
+COMPUTER SCIENCE
+★ Computer science: the study of information processes.
+★ Process: a sequence of steps that changes the state of the world to reach a goal.
+★ Information process: works with abstract information (numbers, text), not physical things.
+⚙ Baking a cake or planting a tree is a process, but not an information process. Sorting names is one.
+
+KEY VOCABULARY
+★ Process: carrying out the steps.
+★ Procedure: the description of a process (the list of steps).
+★ Mechanical procedure: can be followed exactly, with no thought or judgment.
+★ Algorithm: a mechanical procedure that is guaranteed to finish.
+EASIER: The procedure is the recipe. The process is the cooking.
+⚙ "Count from 1 upward forever" is mechanical but not an algorithm. "Count from 1 to 10" is an algorithm.
+
+PROBLEMS WITH LISTING STEPS
+⚙ Coffee procedure: open lid, place filter, add coffee, fill decanter, pour water into reservoir, close lid, decanter on warming plate, press ON.
+★ Problem 1: natural language is ambiguous. "Add coffee" means grounds, but a machine wouldn't know. Steps assume it's plugged in.
+★ Problem 2: the description grows with the number of steps. Computers run trillions of steps.
+★ So we need descriptions that are clear (no ambiguity), brief, and fully detailed (machines have no common sense).
+★ That's why we use programming languages instead of English.
+
+WATCH OUT
+⚙ Procedure is the written steps. Process is doing them.
+⚙ Not every procedure is an algorithm. It must also stop.
+⚙ In business process management, "procedure" and "process" mean different things. Use the computer science meanings.

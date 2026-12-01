@@ -1,0 +1,54 @@
+2.2 One's Complement and Two's Complement
+Short version for the exam
+
+THE PROBLEM
+★ Bits have no minus sign, so we need a rule that makes some bit patterns negative and still lets simple addition work.
+
+SIGNED MAGNITUDE
+★ The leftmost bit (MSB) is the sign: 0 positive, 1 negative. The other bits are the size.
+⚙ In 4 bits, +3 is 0011 and -3 is 1011.
+⚙ Why it fails, 3 + (-3):
+⚙ 0011 + 1011 = 1110
+⚙ That reads as -6, not 0.
+
+1'S COMPLEMENT
+★ Flip every bit (0 becomes 1, 1 becomes 0).
+⚙ +5 is 0101, so -5 is 1010.
+★ Addition needs an end-around carry: add the carry out back at the right.
+⚙ 5 + (-3), with -3 as 1100:
+⚙ 0101 + 1100 = 1 0001
+⚙ Add the carry back:
+⚙ 0001 + 1 = 0010
+★ Still fails: two zeros, 0000 (+0) and 1111 (-0).
+
+2'S COMPLEMENT (USED TODAY)
+★ Flip every bit, then add 1.
+⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.
+⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.
+★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.
+⚙ 5 - 3 becomes 5 + (-3):
+⚙ 0101 + 1101 = 1 0010
+⚙ Drop the carry: 0010, which is +2.
+★ The computer needs only an adder, no separate subtractor circuit.
+
+RANGE
+★ With n bits: $-2^{n-1}$ to $2^{n-1} - 1$
+⚙ 4 bits: -8 to +7. 8 bits: -128 to +127. 16 bits: -32,768 to +32,767.
+⚙ There is one more negative than positive. In 4 bits, 1000 is -8 and has no positive partner.
+
+READING A 2'S COMPLEMENT NUMBER
+★ MSB 0: positive, read it normally. MSB 1: negative, take the 2's complement again and put a minus sign in front.
+⚙ 1110: flip to 0001, add 1 to get 0010 (2), so 1110 is -2.
+★ Shortcut: from the right, copy up to and including the first 1, then flip every bit to its left.
+⚙ 0110100 becomes 1001100.
+
+THE THREE METHODS
+⚙ Signed magnitude: flip the sign bit. 2 zeros. Addition doesn't work simply.
+⚙ 1's complement: flip all bits. 2 zeros. Needs an end-around carry.
+⚙ 2's complement: flip all bits and add 1. 1 zero. Simple addition.
+
+WATCH OUT
+⚙ Don't forget to add 1. Flipping alone is the 1's complement.
+⚙ Drop the final carry in 2's complement addition.
+⚙ Always state the number of bits. -5 is 1011 in 4 bits but 11111011 in 8 bits.
+⚙ Overflow: in 4 bits, 7 + 1 gives 1000, which reads as -8.

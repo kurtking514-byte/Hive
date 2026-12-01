@@ -1,0 +1,49 @@
+2.1 Decimal and Binary
+Short version for the exam
+
+PLACE VALUE
+★ Positional system: a digit's value depends on where it sits.
+★ Number the positions from the right, starting at 0. The place value is the base raised to that position.
+★ Any number to the power 0 is 1.
+⚙ Decimal example:
+⚙ $478 = 4×10^{2} + 7×10^{1} + 8×10^{0}$
+
+DECIMAL AND BINARY
+★ Decimal (Latin decem, ten): base 10, digits 0 to 9.
+★ Binary (Latin binarius, two): base 2, digits 0 and 1.
+★ Bit: one binary digit.
+★ Binary place values: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024.
+★ MSB (Most Significant Bit): the leftmost bit. LSB (Least Significant Bit): the rightmost bit.
+★ Computers use binary because transistors are on or off, and two states are easy to tell apart even with electrical noise.
+⚙ Binary doesn't detect errors by itself. Parity bits and checksums are added on top.
+
+BINARY TO DECIMAL
+⚙ Multiply each bit by its place value, then add.
+⚙ $1011_{2} = 8 + 0 + 2 + 1 = 11$
+⚙ $10101_{2} = 16 + 4 + 1 = 21$
+
+DECIMAL TO BINARY: DIVISION
+★ Divide by 2 and write the remainder. Repeat until the quotient is 0. Read the remainders bottom to top.
+⚙ 37 ÷ 2 = 18 r 1
+⚙ 18 ÷ 2 = 9 r 0
+⚙ 9 ÷ 2 = 4 r 1
+⚙ 4 ÷ 2 = 2 r 0
+⚙ 2 ÷ 2 = 1 r 0
+⚙ 1 ÷ 2 = 0 r 1
+⚙ Bottom to top:
+⚙ $37 = 100101_{2}$
+★ The last remainder is the MSB. The first remainder is the LSB.
+
+DECIMAL TO BINARY: SUBTRACTION
+★ Go through the powers of two from the largest that fits. If it fits, write 1 and subtract. If not, write 0.
+⚙ 75: 64 fits (11 left), 32 no, 16 no, 8 fits (3 left), 4 no, 2 fits (1 left), 1 fits.
+⚙ Result:
+⚙ $75 = 1001011_{2}$
+⚙ The video's other answers: 142 is 10001110, 339 is 101010011.
+
+WATCH OUT
+⚙ Read the remainders bottom to top.
+⚙ Positions start at 0, not 1.
+⚙ The LSB is the rightmost bit.
+⚙ Write a 0 when a power doesn't fit.
+⚙ Check by converting back to decimal.

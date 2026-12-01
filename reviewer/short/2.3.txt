@@ -1,0 +1,51 @@
+2.3 Octal and Hexadecimal
+Short version for the exam
+
+THE BASES
+★ Binary: base 2, digits 0 and 1.
+★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.
+★ Decimal: base 10, digits 0 to 9.
+★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.
+★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15.
+⚙ Powers of 8: 1, 8, 64, 512. Powers of 16: 1, 16, 256, 4096.
+
+TO DECIMAL
+★ Multiply each digit by the base raised to its position (from the right, starting at 0), then add.
+⚙ Octal 472:
+⚙ $472_{8} = 4×64 + 7×8 + 2 = 314$
+⚙ Hex ABC:
+⚙ $\mathrm{ABC}_{16} = 10×256 + 11×16 + 12 = 2748$
+
+FROM DECIMAL
+★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.
+★ In hex, a remainder of 10 to 15 becomes A to F.
+⚙ 31 ÷ 8 = 3 r 7
+⚙ 3 ÷ 8 = 0 r 3
+⚙ Read upward:
+⚙ $31 = 37_{8}$
+⚙ 255 to hex: remainders 15 and 15, so FF.
+
+BINARY AND OCTAL
+★ $8 = 2^{3}$
+★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.
+⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.
+⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.
+⚙ Answer:
+⚙ $1111110_{2} = 176_{8}$
+⚙ Octal to binary: write each digit as 3 bits. 56 becomes 101 110.
+
+BINARY AND HEXADECIMAL
+★ $16 = 2^{4}$
+★ So one hex digit is exactly 4 bits, with weights 8, 4, 2, 1.
+⚙ Binary to hex: group in fours from the right, pad the left.
+⚙ 1010 0001 0011 1101 becomes A, 1, 3, D.
+⚙ Answer:
+⚙ $1010000100111101_{2} = \mathrm{A13D}_{16}$
+⚙ Hex to binary: write each digit as 4 bits. A9 becomes 1010 1001.
+
+WATCH OUT
+⚙ Octal groups are 3 bits (4, 2, 1). Hex groups are 4 bits (8, 4, 2, 1).
+⚙ Always group from the right and pad on the left.
+⚙ $8^{2}$ is 64, not 16.
+⚙ Read division remainders bottom to top.
+⚙ Check by converting both numbers to decimal.

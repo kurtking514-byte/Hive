@@ -1,0 +1,39 @@
+1.1 Computers
+Short version for the exam
+
+WHAT IS A COMPUTER
+★ Computer: a machine that follows instructions to work with information.
+★ It does three things: accepts input, executes a mechanical procedure, produces output.
+★ Mechanical procedure: every step can be done without thought or judgment.
+★ Dictionary definition: a programmable electronic device that accepts data, performs mathematical and logical operations at high speed, and displays the results.
+★ Universal computer: can do any mechanical computation on discrete inputs, limited only by memory and time.
+⚙ Computers are everywhere: cars, TVs, microwaves, access cards.
+
+THINKING TOOLS
+⚙ Language (share ideas), writing (record ideas), computing (machines do mental tasks).
+
+THE COMPUTING CYCLE (IPOS)
+★ Input: data enters (keyboard, scanner, mouse). Raw data.
+★ Processing: the computer turns raw data into information.
+★ Output: results shown (monitor, printer, speakers).
+★ Storage: data saved for later (hard drive, USB). Prevents data loss.
+EASIER: In, Process, Out, Save.
+⚙ Grocery checkout: scan barcode (input), look it up (processing), show name and price (output), record the sale (storage).
+⚙ Some books add feedback as a fifth element.
+
+TYPES OF COMPUTERS
+★ Classified by purpose, size, speed, and cost.
+★ Supercomputer: fastest, for complex calculations (weather forecasting, simulations).
+★ Mainframe: huge volumes of simple transactions with extreme reliability (banks, airlines, credit cards).
+★ Redundancy: built-in backup parts so repairs need no shutdown. Gives near-zero downtime.
+★ Microcomputer (PC): for personal or home use. Keyboard, mouse, monitor, system unit.
+★ Notebook / laptop: portable, battery-powered, about 2 to 8 lbs.
+★ Tablet: smaller than a laptop, touchscreen, finger or stylus (a special pen).
+★ Handheld: smartphones, GPS, handheld consoles. Often used as a PIM (Personal Information Manager: email, contacts, schedules).
+⚙ Largest to smallest: supercomputer, mainframe, PC, laptop, tablet, handheld.
+
+WATCH OUT
+⚙ Supercomputer is calculations. Mainframe is transactions.
+⚙ Mainframes are not obsolete.
+⚙ A server is a role, not a type of PC.
+⚙ Don't forget the S (Storage) in IPOS.

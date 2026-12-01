@@ -1,0 +1,53 @@
+3.1 Bitwise Operations
+Short version for the exam
+
+BASICS
+★ Bitwise operators work on each pair of bits in the same position. 0 is False, 1 is True.
+⚙ && and || work on whole true/false values. & and | work bit by bit.
+⚙ In C, 5 && 3 is true, but 5 & 3 is 1 (101 & 011 gives 001).
+⚙ The examples use 47 (00101111) and 72 (01001000).
+
+THE 6 OPERATORS
+★ AND (&): 1 only if both bits are 1.
+★ OR (|): 0 only if both bits are 0.
+★ XOR (^): 1 only if the bits are different.
+★ NOT (~): flips every bit (the 1's complement).
+★ Left shift (a << b): adds b zeros on the right.
+★ Right shift (a >> b): chops off the last b bits and adds b zeros on the left.
+★ AND, OR, XOR are commutative (47 & 72 equals 72 & 47).
+★ NOT and left shift depend on the bit width (8-bit vs 16-bit).
+
+THE KEY ANSWERS
+⚙ 47 & 72 gives 00001000, which is 8.
+⚙ 47 | 72 gives 01101111, which is 111.
+⚙ 47 ^ 72 gives 01100111, which is 103.
+⚙ ~47 is 11010000 in 8 bits, but 11111111 11010000 in 16 bits.
+⚙ ~72 is 10110111 in 8 bits (183 unsigned, -73 in 2's complement).
+
+LEFT SHIFT
+★ Doubles the number for each place shifted, if there's no overflow.
+★ Overflow: the result goes beyond what the bits can hold. Extra bits on the left are dropped.
+⚙ 47 << 2 is 188 in both 8 and 16 bits (47 × 4 fits).
+⚙ 47 << 4 is 240 in 8 bits (overflow) but 752 in 16 bits.
+⚙ 47 << 8 is 0 in 8 bits but 12032 in 16 bits.
+
+RIGHT SHIFT
+★ Halves the number for each place shifted. Odd numbers lose the remainder (rounds down).
+⚙ 47 >> 2 is 11 (47 ÷ 4 is 11.75, rounded down).
+⚙ 72 >> 6 is 1 (72 ÷ 64 is 1.125, rounded down).
+
+USES
+★ AND with 1 checks if a number is odd. 47 & 1 is 1 (odd). 72 & 1 is 0 (even).
+★ Bitmasks control status flags, like one bit per room heater.
+⚙ AND checks if a flag is on. OR turns flags on. XOR toggles a flag. AND with a flipped mask turns flags off.
+★ XOR encryption: data ^ key makes ciphertext. Ciphertext ^ key gives the data back.
+★ Unix permissions: read 4, write 2, execute 1. 644 is owner read and write, group and others read only. 777 is everything for everyone.
+★ RGB: 32-bit colors pack Alpha, Red, Green, Blue (8 bits each) with shifts and OR. Unpack with a shift then AND 0xFF.
+★ RGB 5-6-5 packs a color into 16 bits: 5 red, 6 green, 5 blue.
+⚙ Syntax: VB.NET uses And, Or, Xor. JavaScript and Python use &, |, ^. In VB.NET, ^ means power.
+
+WATCH OUT
+⚙ & is not &&. | is not ||.
+⚙ Always note the bit width for NOT and left shift.
+⚙ A left shift doesn't double if a 1 falls off the end.
+⚙ XOR toggles, so it can add a permission instead of removing it.

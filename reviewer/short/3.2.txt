@@ -1,0 +1,64 @@
+3.2 Arithmetic Operations
+Short version for the exam
+
+THE KEY IDEA
+★ The four operations are addition, subtraction, multiplication, and division.
+★ The steps are the same as in decimal. Only the base changes.
+★ A carry or a borrow is worth the base: 2 in binary, 8 in octal, 16 in hex.
+⚙ Check any answer by converting to decimal and doing the math there.
+
+ADDITION
+★ Add digits right to left. When a column reaches the base, subtract the base, write what's left, and carry 1.
+★ Overflow: in a fixed number of bits, drop any extra digit on the left.
+EASIER: Like an odometer. When a wheel reaches the base, it rolls back to 0 and pushes the next wheel up.
+⚙ Binary rules: 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 0 carry 1, 1 + 1 + 1 = 1 carry 1.
+⚙ Binary: 1011 + 1101 = 11000 (11 + 13 = 24).
+⚙ 4-bit overflow: 1100 + 0110 = 1 0010, so keep 0010.
+⚙ Octal: 567 + 243. First column 7 + 3 = 10, which is 1×8 + 2, so write 2, carry 1.
+⚙ Octal answer:
+⚙ $567 + 243 = 1032_{8}$
+⚙ Hex: DA + DA. A + A = 20, which is 1×16 + 4, so write 4, carry 1. D + D + 1 = 27, which is 1×16 + 11, so write B, carry 1.
+⚙ Hex answer:
+⚙ $\mathrm{DA} + \mathrm{DA} = \mathrm{1B4}_{16}$
+
+SUBTRACTION
+★ Minuend: the top number. Subtrahend: the number being subtracted.
+★ Borrow when the top digit is smaller. The borrowed 1 is worth the base, and the digit you borrowed from drops by 1.
+★ If the next digit is 0, keep going left until you reach a non-zero digit to borrow from.
+⚙ Binary rules: 0 − 0 = 0, 1 − 0 = 1, 1 − 1 = 0, and 0 − 1 borrows (2 − 1 = 1).
+⚙ Binary: 11011 − 10110 = 00101 (27 − 22 = 5).
+⚙ Octal: 743 − 564. 3 − 4 can't be done, so borrow 8: 11 − 4 = 7.
+⚙ Octal answer:
+⚙ $743 − 564 = 157_{8}$
+⚙ Hex: B2 − 4C. 2 − C can't be done, so borrow 16: 18 − 12 = 6. Then A − 4 = 6.
+⚙ Hex answer:
+⚙ $\mathrm{B2} − \mathrm{4C} = 66_{16}$
+
+MULTIPLICATION
+★ Multiplicand: the number being multiplied. Multiplier: the number you multiply by.
+★ Multiply by each multiplier digit to make a row (a partial product). Shift each new row one place left. Add the rows.
+★ If a product is too big for one digit, divide it by the base. Write the remainder and carry the quotient.
+⚙ Binary rules: only 1 × 1 = 1. Each row is a copy of the multiplicand (digit 1) or all zeros (digit 0).
+⚙ Binary: 110 × 11. Rows 110 and 1100 add up to 10010 (6 × 3 = 18).
+⚙ Octal: 72 × 12. Row 1 is 164 (2 × 7 = 14, which is 1×8 + 6). Row 2 is 720. Add them.
+⚙ Octal answer:
+⚙ $72 × 12 = 1104_{8}$
+⚙ Hex: 94 × 12. Row 1 is 128 (2 × 9 = 18, which is 1×16 + 2). Row 2 is 940. Add them.
+⚙ Hex answer:
+⚙ $94 × 12 = \mathrm{A68}_{16}$
+
+DIVISION
+★ Dividend: the number being divided. Divisor: the number you divide by. Quotient: the answer. Remainder: what's left over.
+★ Use long division from left to right. Bringing down a digit is the same as multiplying the remainder by the base and adding the next digit.
+⚙ Binary: 101010 ÷ 110 is 111 with remainder 0 (42 ÷ 6 = 7).
+⚙ Octal: write a table of the divisor's multiples first. 1104 ÷ 12 is 72 in base 8 (580 ÷ 10 = 58).
+⚙ Octal with points: remove the points, divide, then put the point back.
+⚙ Hex: B41F ÷ A is 1203 with remainder 1 (46111 ÷ 10 = 4611 r 1).
+
+WATCH OUT
+⚙ Carry and borrow the base (2, 8, or 16), never 10.
+⚙ A column total equal to the base still carries. 8 in octal is written 10.
+⚙ No 8 or 9 in octal. No letters past F in hex.
+⚙ Shift each new multiplication row one place left.
+⚙ Subtract 1 from the digit you borrowed from.
+⚙ Check by converting to decimal.
