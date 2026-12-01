@@ -1,0 +1,61 @@
+Lecture 10 Quality Testing
+Short version for the exam
+
+QUALITY TESTING
+★ Evaluating software to make sure it meets requirements and works as intended.
+★ In HCI it focuses on user experience, usability and accessibility.
+
+5 TYPES OF TESTING
+★ Functional: does each feature work as intended? Test individual parts. ("Save" really saves.)
+★ Usability: can people easily use it? Watch users in a controlled space with moderators, find confusing spots.
+★ Performance: how it handles load. Load testing (expected users) and stress testing (beyond the limit). Finds bottlenecks (points that slow everything).
+★ Accessibility: usable by people with disabilities. Check standards like WCAG (Web Content Accessibility Guidelines) and use assistive tech (screen readers, keyboard-only).
+★ Regression: new changes don't break old features. Full (everything) or partial (only changed parts).
+EASIER: Functional asks "does it work?" Usability asks "can a person use it easily?" A feature can work and still be confusing.
+
+WHY TEST
+⚙ Ensures quality: finds bugs early.
+⚙ Enhances user experience.
+⚙ Cost-effective: fixing early is cheaper than after deployment (release to real users).
+⚙ Reduces risk of failures and business losses.
+
+SOFTWARE REFACTORING
+★ Restructuring code WITHOUT changing its external behavior.
+EASIER: Tidying your room without throwing anything out. Users see the same program.
+⚙ Benefits: readability, less complexity (sometimes faster), maintainability.
+⚙ Techniques: rename variables or methods, break long methods into smaller ones, remove duplicate code, introduce design patterns, simplify conditions.
+★ Adding a new feature is not refactoring.
+
+SOFTWARE MAINTENANCE
+★ Modifying software after release to fix faults, improve performance or adapt to change.
+⚙ Corrective: fix reported bugs. Reactive. (Fix a crash on photo upload.)
+⚙ Perfective: enhance features from user feedback. (Add dark mode because users asked.)
+⚙ Adaptive: fit a new environment or technology. (Update for a new Android version.)
+⚙ Preventive: stop future problems. Refactoring, optimizing, updating documentation.
+★ Challenges: complex old code, changing requirements, resource allocation, technical debt (future cost of shortcuts taken now).
+★ Why it matters: user satisfaction, cost efficiency, risk management, regulatory compliance.
+
+QUALITY MANAGEMENT
+★ A structured approach so every part of a project meets quality standards. Parts: planning, assurance, control, improvement, documentation.
+★ QA (Quality Assurance): checks the PROCESS. Prevents defects with audits.
+★ QC (Quality Control): tests the PRODUCT. Reactive, finds defects.
+EASIER: QA checks the recipe and kitchen routine. QC tastes the finished dish.
+★ ISO 9001:2015: international standard for a QMS (quality management system), focused on customer expectations.
+
+TQM (TOTAL QUALITY MANAGEMENT)
+★ Holistic: improves quality in the whole organization through continuous improvement and all employees.
+⚙ 8 elements: customer focus, total employee involvement, process-centered, integrated system, continuous improvement, fact-based decision making, leadership commitment, communications.
+EASIER: "Everyone, always, with data."
+
+SIX SIGMA
+★ Data-driven method to reduce defects and variation using statistics.
+★ Failure rate 0.00034% (3.4 defects per million). Sigma is one standard deviation.
+⚙ DMAIC: Define (the problem from customer needs), Measure (quantify it, set limits of Y), Analyze (find the causes), Improve (how changes in X affect Y), Control (keep the solution working).
+EASIER: Y is the result you care about. X is what you change to affect it.
+
+WATCH OUT
+⚙ Refactoring keeps behavior the same.
+⚙ Perfective comes from user feedback. Preventive stops future problems.
+⚙ QA is process. QC is product.
+⚙ Regression is "old features still work". Performance is speed under load.
+⚙ DMAIC order: Define, Measure, Analyze, Improve, Control.

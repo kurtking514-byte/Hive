@@ -1,0 +1,67 @@
+Lecture 8 Context
+Short version for the exam
+
+CONTEXT, UI AND UX
+★ Context (also called paradigm): how the HCI will be formed. It studies strategies for building usable interactive systems.
+★ UI (User Interface): the look, feel, presentation and interactivity. Goal: intuitive use. Closely tied to graphic design.
+★ UX (User Experience): how the user interacts with the system (easy to reach pages, easy navigation, no help needed). Goal: a pleasant experience.
+★ UI is a part of UX. UI is graphic design. UX is system analysis (features, constraints, quality assurance).
+EASIER: In a restaurant, UI is the menu design and plating. UX is the whole visit.
+⚙ Bottom navigation: UX picks the most used actions and makes them easy to reach but hard to press by accident. UI picks clear icons with labels, small but tappable.
+⚙ Signup form: UX uses one-line textboxes, sample answers, top-to-bottom steps. UI uses equal widths, labels on the left, a blue Save button.
+
+GRAPHIC DESIGN
+★ Graphic design: the art, science and profession of presenting information visually.
+⚙ Elements (building blocks): color and texture; line, shape and form; space and size; typography.
+⚙ Factors (how you arrange them): balance; proximity and alignment; contrast; repetition and movement; white space.
+
+THE 3 PRINCIPLES
+⚙ Learnability: predictability, synthesizability, familiarity, generalizability, consistency.
+⚙ Flexibility: multithreading, task migratability, task substitutivity, customizability.
+⚙ Robustness: observability, recoverability, responsiveness.
+
+LEARNABILITY
+★ How easily new users start using the system well. Better learnability means less training.
+★ Recognition over recall. Common designs like bottom navigation (Instagram, Reddit, Twitter).
+★ Predictability (operation visibility): the user can foresee what can be done next.
+⚙ Slider dots show how many items. A save prompt shows the file name, type and source. Blue buttons mark the next step (Google's "Print").
+★ Synthesizability: the user can tell the effect of past actions.
+⚙ Immediate honesty: shows changes right away (pasted files highlighted, old folder says "This folder is empty").
+⚙ Eventual honesty: the user must find out alone (Command Prompt gives no feedback).
+★ Familiarity: using prior knowledge on a new system.
+⚙ Guessability: matches how real-world objects work.
+⚙ Metaphor: another way to understand the system.
+⚙ Affordance: the look suggests how to use it.
+⚙ Floppy disk save icon. Volume sliders copied from physical soundboards.
+★ Generalizability: skills carry over between similar apps.
+⚙ Photoshop and Illustrator share tools. MMORPGs use Enter to chat.
+★ Consistency: same input and output behavior in similar situations (terms, formatting, icons).
+⚙ Facebook's navigation is on top on both mobile and desktop. Bad: Submit in different places.
+EASIER: Familiarity comes from the real world. Generalizability comes from other apps. Consistency is sameness inside one system.
+
+FLEXIBILITY
+★ More ways for user and system to exchange information. Adapts to different users and uses.
+★ Multithreading: more than one task at a time.
+⚙ Interleaved: many open, one active at a time (several Word documents, only one being edited).
+⚙ Concurrent: many at once (editing in Word while music plays and a file downloads; Discord voice while gaming).
+★ Task migratability: passing a task between user and system. A spell checker suggests but doesn't auto-correct.
+★ Task substitutivity: input and output values can replace each other. Type a line's coordinates or draw it and see them (Photoshop line tool).
+★ Customizability: adaptability (the user changes it) or adaptivity (the system changes itself). Themes, notifications, wallpaper, font size.
+
+ROBUSTNESS
+★ Durability: supporting users so they reach their goals on their own.
+★ Observability: the user understands the system's state from what they see.
+⚙ Spinners and progress bars. Error pages that explain why.
+⚙ 3xx: the client must take more action. 4xx: client error (404 not found). 5xx: server error (500).
+★ Recoverability: reaching the goal after an error.
+⚙ Forward (negotiation): work from the current state. The username stays when the password is wrong.
+⚙ Backward (undo): go back to an earlier state. Undo in Word and Excel, Word's document recovery.
+★ Responsiveness: rate of communication. Short, instant responses are better. Touch animations, VR display following head movement.
+
+WATCH OUT
+⚙ UI is part of UX, not the other way around.
+⚙ Predictability is what happens next. Synthesizability is what already happened.
+⚙ Command Prompt is eventual honesty.
+⚙ Undo is backward recovery.
+⚙ 4xx is client error. 5xx is server error.
+⚙ Adaptability is by the user. Adaptivity is by the system.

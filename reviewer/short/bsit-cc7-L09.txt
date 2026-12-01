@@ -1,0 +1,82 @@
+Lecture 9 Measuring UX
+Short version for the exam
+
+USABILITY
+★ Usability: how well a specific user in a specific context can use a product to reach a goal effectively, efficiently, and satisfactorily.
+★ Usability is measured continuously through the whole product lifecycle, not once at the end.
+
+THE 5 PILLARS
+★ Effectiveness (Useful): can users complete tasks accurately?
+★ Efficiency (Usable): how fast and with how little effort, once they know the system?
+★ Engagement (Used): how pleasant and satisfying is it?
+★ Error Tolerance: prevents errors, limits their impact, helps recovery (undo, "Are you sure?").
+★ Ease of Learning (Learnability): how easily first-time users do basic tasks.
+EASIER: Useful gets the job done, Usable gets it done fast, Used means people enjoy it.
+
+METRICS AND TESTING
+★ Metrics: quantitative or qualitative criteria to set benchmarks and judge if an interaction succeeds.
+★ Testing: structured procedures that check requirements and whether the design is easy to use.
+⚙ Metrics are what you measure. Testing is the procedure where you measure them.
+
+PERFORMANCE METRICS
+⚙ Core: Task Success, Time on Task, Errors, Efficiency, Learnability.
+★ Task Success (completion rate): tracked as a percentage. Binary success is pass or fail. Partial success gives graded credit.
+★ Time on Task: how long a task takes from start to finish.
+⚙ Successful task time: average of only those who succeeded. Failed task time: time before giving up or running out.
+★ Errors: incorrect actions or unintended inputs, showing friction points.
+★ Cognitive efficiency: mental effort deciding what to do. Physical efficiency: clicks, keystrokes, mouse travel.
+★ Learnability (metric): how fast performance improves over repeated tries.
+
+SLIPS AND MISTAKES
+★ Slip: right goal, wrong action (typing "svae" for "save").
+★ Mistake: wrong mental model or misleading UI cue (looking for logout in Settings).
+
+ISSUE-BASED METRICS
+★ Finding visual, structural, or logical defects by watching participants.
+⚙ Focus: Identification (real defect vs normal exploring), Usability Questions (moments of confusion), Behavior Tracking (hesitations, misclicks, backtracking).
+
+ISSUE-BASED BIASES
+⚙ Participant: demographics, role, capabilities, sample size, feedback tendency.
+⚙ Task: defined vs open-ended, self-generated vs manually operated.
+⚙ Method: devices, data gathering, algorithms, scope focus.
+⚙ Artifact: slow hardware, bugs, low-fidelity prototype.
+⚙ Environment: room, noise, temperature, interruptions.
+⚙ Moderator: demeanor, rapport, body language, hints.
+
+SELF-REPORTED METRICS
+★ Subjective data: how users feel and how satisfied they are.
+★ Likert scale: level of agreement, 5 or 7 points, Strongly Disagree to Strongly Agree.
+★ Semantic differential: opposite adjectives at each end of a line (Boring ______ Stimulating).
+⚙ Subscales: Creativity (flexible vs rigid), Function (useful vs useless), Comfort (comfortable vs threatening).
+⚙ Collection: Oral (needs note-taking), Written (needs data entry), Online (automatic, needs computers).
+★ Apriori coding: define the codebook of themes before analysis, then tag and group comments into themes.
+★ Top-2 / Bottom-2: percentage in the top two positive vs bottom two negative categories.
+
+SELF-REPORT BIASES
+★ Selection bias: non-random participants who don't represent users.
+★ Reporting bias: users hide or reveal selectively.
+★ Social desirability bias: users are too nice to avoid offending the researcher.
+⚙ Fix 1: separate the survey collector from the facilitator (prevents the Observer-Expectancy Effect).
+⚙ Fix 2: make surveys anonymous.
+
+BEHAVIORAL AND PSYCHOLOGICAL METRICS
+★ Objective data from speech, body, and signals.
+★ Verbal: comments and self-talk via the Think-Aloud Protocol. Non-verbal: sighs, posture, facial expressions.
+⚙ Facial coding (emotions), eye tracking (gaze, heatmaps), GSR (skin: stress, arousal), posture and pressure (tension), EEG (brain: cognitive load).
+
+USABILITY TESTING
+⚙ Steps: 1 Planning, 2 Set User Tasks, 3 Recruit Testers, 4 Facilitate / Moderate Testing.
+⚙ Formats: In-person (lab, most control), Remote (video, user's home), Guerrilla (quick, strangers in public).
+
+SYSTEM USABILITY SCALE (SUS)
+★ Created by John Brooke in 1986. Reliable, low-cost survey for perceived usability.
+★ 10 items, 5-point Likert scale (1 Strongly Disagree to 5 Strongly Agree).
+★ Odd items (1, 3, 5, 7, 9) are positive. Even items (2, 4, 6, 8, 10) are negative.
+⚙ Item 1: I would like to use this system frequently. Item 2: unnecessarily complex. Item 4: need a technical person. Item 10: needed to learn a lot first.
+
+WATCH OUT
+⚙ Slip is the wrong action. Mistake is the wrong idea.
+⚙ Self-reported is subjective. Behavioral is objective.
+⚙ Selection bias is who. Social desirability is being too nice.
+⚙ GSR is stress through skin. EEG is brain load.
+⚙ Efficiency is for users who know the system. Learnability is for first-timers.
