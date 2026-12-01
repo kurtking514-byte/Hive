@@ -20,7 +20,7 @@
 "11 and 13"
 ],
 "answer": 0,
-"explanation": "A=10, B=11, C=12, D=13, E=14, F=15, so D is 13 and B is 11.",
+"explanation": "A is 10, B is 11, C is 12, D is 13, E is 14 and F is 15, so D is 13 and B is 11.",
 "source": "notes"
 },
 {
@@ -164,7 +164,7 @@
 "D20"
 ],
 "answer": 0,
-"explanation": "Remainders are read from the last to the first, so 2 then D, giving $\\mathrm{2D}_{16}$. Check: 2×16 + 13 = 45.",
+"explanation": "Remainders are read from the last to the first, so 2 then D, giving $\\mathrm{2D}_{16}$.\nCheck: $2×16 + 13 = 45$",
 "source": "notes"
 },
 {
@@ -176,7 +176,7 @@
 "17B"
 ],
 "answer": 2,
-"explanation": "Remainders are read from the last to the first, so 1, then 11 (B), then 7, giving 1B7. Check: 256 + 176 + 7 = 439.",
+"explanation": "Remainders are read from the last to the first, so 1, then 11 (B), then 7, giving 1B7.\nCheck: $256 + 176 + 7 = 439$",
 "source": "notes"
 },
 {
@@ -284,7 +284,7 @@
 "D0"
 ],
 "answer": 1,
-"explanation": "200 / 16 = 12 R8 and 12 / 16 = 0 R12. Reading upward gives C then 8, so $\\mathrm{C8}_{16}$.",
+"explanation": "Divide by 16 and read the remainders upward:\n$200 ÷ 16 = 12$, remainder 8\n$12 ÷ 16 = 0$, remainder 12\nThat gives C then 8, so $\\mathrm{C8}_{16}$.",
 "source": "notes"
 },
 {
@@ -296,7 +296,7 @@
 "3D8"
 ],
 "answer": 2,
-"explanation": "1000 / 16 = 62 R8, 62 / 16 = 3 R14 (E), 3 / 16 = 0 R3. Reading upward gives 3E8. Check: 768 + 224 + 8 = 1000.",
+"explanation": "Divide by 16 and read the remainders upward:\n$1000 ÷ 16 = 62$, remainder 8\n$62 ÷ 16 = 3$, remainder 14 (E)\n$3 ÷ 16 = 0$, remainder 3\nThat gives 3E8.\nCheck: $768 + 224 + 8 = 1000$",
 "source": "notes"
 },
 {
@@ -308,7 +308,7 @@
 "100000111001"
 ],
 "answer": 3,
-"explanation": "Write each octal digit as 3 bits: 4 = 100, 0 = 000, 7 = 111, 1 = 001, giving 100000111001.",
+"explanation": "Write each octal digit as 3 bits, giving 100000111001:\n$4_{8} = 100_{2}$, $0_{8} = 000_{2}$, $7_{8} = 111_{2}$, $1_{8} = 001_{2}$",
 "source": "notes"
 },
 {
@@ -320,7 +320,7 @@
 "E19F"
 ],
 "answer": 0,
-"explanation": "1110 = 14 (E), 0010 = 2, 1001 = 9, 1111 = 15 (F), giving E29F.",
+"explanation": "Each group of 4 bits is one hex digit, giving E29F:\n$1110_{2} = 14 = \\mathrm{E}$\n$0010_{2} = 2$\n$1001_{2} = 9$\n$1111_{2} = 15 = \\mathrm{F}$",
 "source": "notes"
 },
 {
@@ -344,7 +344,7 @@
 "154"
 ],
 "answer": 0,
-"explanation": "1×8^2 + 5×8^1 + 4×8^0 = 64 + 40 + 4 = 108.",
+"explanation": "$1×8^{2} + 5×8^{1} + 4×8^{0} = 64 + 40 + 4 = 108$",
 "source": "notes"
 },
 {
@@ -356,7 +356,7 @@
 "1138"
 ],
 "answer": 2,
-"explanation": "4×8^2 + 7×8^1 + 2×8^0 = 256 + 56 + 2 = 314. The value 1138 is 472 read as a base 16 number.",
+"explanation": "$4×8^{2} + 7×8^{1} + 2×8^{0} = 256 + 56 + 2 = 314$\nThe value 1138 is 472 read as a base 16 number.",
 "source": "notes"
 }
 ]

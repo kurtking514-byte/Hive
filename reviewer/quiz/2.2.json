@@ -32,7 +32,7 @@
 "0101"
 ],
 "answer": 1,
-"explanation": "5 = 0101, flip to get 1010, then add 1 to get 1011. The pattern 1010 is only the 1's complement.",
+"explanation": "5 is 0101. Flip it to get 1010, then add 1 to get 1011. The pattern 1010 is only the 1's complement.",
 "source": "notes"
 },
 {
@@ -44,7 +44,7 @@
 "-128 to +127"
 ],
 "answer": 3,
-"explanation": "The range is $-2^{n-1}$ to +$(2^{n-1} - 1)$, which for n = 8 is -128 to +127.",
+"explanation": "The range is $-2^{n-1}$ to $+(2^{n-1} - 1)$. When n is 8, that is -128 to +127.",
 "source": "notes"
 },
 {
@@ -56,7 +56,7 @@
 "-248"
 ],
 "answer": 0,
-"explanation": "The MSB is 1, so it is negative. Flip to get 00000111, add 1 to get 00001000 = 8, so the value is -8.",
+"explanation": "The MSB is 1, so it is negative. Flip to get 00000111, then add 1 to get 00001000, which is 8. So the value is -8.",
 "source": "notes"
 },
 {
@@ -140,7 +140,7 @@
 "10000101"
 ],
 "answer": 2,
-"explanation": "5 = 00000101, flip to 11111010, add 1 to get 11111011. Answers depend on the number of bits used.",
+"explanation": "5 is 00000101. Flip it to 11111010, then add 1 to get 11111011. Answers depend on the number of bits used.",
 "source": "notes"
 },
 {
@@ -164,7 +164,7 @@
 "1101"
 ],
 "answer": 1,
-"explanation": "-5 = 1011, and 0011 + 1011 = 1110 with no carry out. 1110 reads as -2, which is correct.",
+"explanation": "In 4 bits, -5 is 1011. The sum has no carry out:\n$0011 + 1011 = 1110$\n1110 reads as -2, which is correct.",
 "source": "notes"
 },
 {
@@ -200,7 +200,7 @@
 "+8"
 ],
 "answer": 0,
-"explanation": "The MSB is 1, so flip 1000 to 0111 and add 1 to get 1000 = 8. The value is -8, the most negative 4-bit number.",
+"explanation": "The MSB is 1, so flip 1000 to 0111 and add 1 to get 1000, which is 8. The value is -8, the most negative 4-bit number.",
 "source": "notes"
 },
 {
@@ -224,7 +224,7 @@
 "-4"
 ],
 "answer": 3,
-"explanation": "The MSB is 1, so flip 1100 to 0011 and add 1 to get 0100 = 4. The value is -4.",
+"explanation": "The MSB is 1, so flip 1100 to 0011 and add 1 to get 0100, which is 4. The value is -4.",
 "source": "notes"
 },
 {
@@ -248,7 +248,7 @@
 "10011"
 ],
 "answer": 1,
-"explanation": "-4 = 1100 (0100 flips to 1011, plus 1 gives 1100). 0111 + 1100 = 10011, and discarding the carry leaves 0011 = +3.",
+"explanation": "-4 is 1100 (0100 flips to 1011, plus 1 gives 1100). Add, then discard the carry:\n$0111 + 1100 = 10011$\nThat leaves 0011, which is +3.",
 "source": "notes"
 },
 {
@@ -296,7 +296,7 @@
 "0001"
 ],
 "answer": 2,
-"explanation": "+7 = 0111, and flipping every bit gives 1000. The pattern 1001 would be the 2's complement.",
+"explanation": "+7 is 0111, and flipping every bit gives 1000. The pattern 1001 would be the 2's complement.",
 "source": "notes"
 },
 {
@@ -356,7 +356,7 @@
 "Add 1 to get 11110111, so the value is -9"
 ],
 "answer": 1,
-"explanation": "For a negative 2's complement number, apply the 2's complement again: flip then add 1 gives 00001010 = 10, so the value is -10.",
+"explanation": "For a negative 2's complement number, apply the 2's complement again: flip then add 1 gives 00001010, which is 10. So the value is -10.",
 "source": "notes"
 }
 ]

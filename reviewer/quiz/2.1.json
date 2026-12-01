@@ -44,7 +44,7 @@
 "Because positions start at 0 and any base raised to the power 0 equals 1"
 ],
 "answer": 3,
-"explanation": "The rightmost position is position 0, and base^0 = 1 for any base.",
+"explanation": "The rightmost position is position 0, and any base to the power 0 is 1:\n$\\text{base}^{0} = 1$",
 "source": "notes"
 },
 {
@@ -80,7 +80,7 @@
 "21"
 ],
 "answer": 3,
-"explanation": "1×16 + 0×8 + 1×4 + 0×2 + 1×1 = 16 + 4 + 1 = 21.",
+"explanation": "$1×16 + 0×8 + 1×4 + 0×2 + 1×1 = 16 + 4 + 1 = 21$",
 "source": "notes"
 },
 {
@@ -92,7 +92,7 @@
 "1101001"
 ],
 "answer": 2,
-"explanation": "75 = 64 + 8 + 2 + 1, so the 64, 8, 2 and 1 positions are 1: 1001011.",
+"explanation": "The 64, 8, 2 and 1 positions are 1, giving 1001011:\n$75 = 64 + 8 + 2 + 1$",
 "source": "notes"
 },
 {
@@ -104,7 +104,7 @@
 "10001110"
 ],
 "answer": 3,
-"explanation": "142 = 128 + 8 + 4 + 2, which gives 10001110.",
+"explanation": "The 128, 8, 4 and 2 positions are 1, giving 10001110:\n$142 = 128 + 8 + 4 + 2$",
 "source": "notes"
 },
 {
@@ -116,7 +116,7 @@
 "1110100"
 ],
 "answer": 0,
-"explanation": "100 = 64 + 32 + 4, so the 64, 32 and 4 positions are 1: 1100100.",
+"explanation": "The 64, 32 and 4 positions are 1, giving 1100100:\n$100 = 64 + 32 + 4$",
 "source": "notes"
 },
 {
@@ -128,7 +128,7 @@
 "11000"
 ],
 "answer": 1,
-"explanation": "Remainders are read from bottom to top (last remainder first), giving 10010 = 16 + 2 = 18.",
+"explanation": "Remainders are read from bottom to top (last remainder first), giving 10010:\n$10010_{2} = 16 + 2 = 18$",
 "source": "notes"
 },
 {
@@ -176,7 +176,7 @@
 "4"
 ],
 "answer": 1,
-"explanation": "32 and 16 are larger than 11, so they get 0; 8 is the next power that fits (11-8=3).",
+"explanation": "32 and 16 are larger than 11, so they get 0. 8 is the next power that fits:\n$11 - 8 = 3$",
 "source": "notes"
 },
 {
@@ -188,7 +188,7 @@
 "1100 is correct; the student should have divided by 10 instead of 2"
 ],
 "answer": 1,
-"explanation": "The last remainder is the MSB, so the remainders must be read bottom to top, giving 1100 = 8 + 4 = 12. Top to bottom gives 0011 = 3.",
+"explanation": "The last remainder is the MSB, so the remainders must be read bottom to top:\n$1100_{2} = 8 + 4 = 12$\nTop to bottom gives the wrong value:\n$0011_{2} = 3$",
 "source": "notes"
 },
 {
@@ -224,7 +224,7 @@
 "101010101"
 ],
 "answer": 2,
-"explanation": "339 = 256 + 64 + 16 + 2 + 1, so the 256, 64, 16, 2 and 1 positions are 1: 101010011.",
+"explanation": "The 256, 64, 16, 2 and 1 positions are 1, giving 101010011:\n$339 = 256 + 64 + 16 + 2 + 1$",
 "source": "notes"
 },
 {
@@ -236,7 +236,7 @@
 "46"
 ],
 "answer": 1,
-"explanation": "1×32 + 1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 32 + 16 + 4 + 2 = 54.",
+"explanation": "$1×32 + 1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 32 + 16 + 4 + 2 = 54$",
 "source": "notes"
 },
 {
@@ -260,7 +260,7 @@
 "1, 0, 1"
 ],
 "answer": 0,
-"explanation": "142÷2=71 r0; 71÷2=35 r1; 35÷2=17 r1. The first remainder is the LSB.",
+"explanation": "Divide by 2 and keep each remainder. The first remainder is the LSB:\n$142 ÷ 2 = 71$, remainder 0\n$71 ÷ 2 = 35$, remainder 1\n$35 ÷ 2 = 17$, remainder 1",
 "source": "notes"
 },
 {
@@ -272,7 +272,7 @@
 "1110"
 ],
 "answer": 1,
-"explanation": "The values are 15, 21, 19 and 14. The 5-bit number 10101 = 16 + 4 + 1 = 21 is the largest.",
+"explanation": "The values are 15, 21, 19 and 14. The 5-bit number 10101 is the largest:\n$10101_{2} = 16 + 4 + 1 = 21$",
 "source": "notes"
 },
 {
@@ -296,7 +296,7 @@
 "The value is 9, because the place values are powers of 2 (8 + 1), not powers of 10"
 ],
 "answer": 3,
-"explanation": "Binary place values are 8, 4, 2, 1, so 1001 = 8 + 1 = 9.",
+"explanation": "Binary place values are 8, 4, 2, 1, so:\n$1001_{2} = 8 + 1 = 9$",
 "source": "notes"
 },
 {
@@ -332,7 +332,7 @@
 "Converting back gives 43; the right answer is 101101"
 ],
 "answer": 3,
-"explanation": "101011 = 32 + 8 + 2 + 1 = 43. The correct conversion is 45 = 32 + 8 + 4 + 1 = 101101.",
+"explanation": "Converting 101011 back gives 43, not 45:\n$101011_{2} = 32 + 8 + 2 + 1 = 43$\nThe correct conversion is 101101:\n$45 = 32 + 8 + 4 + 1$",
 "source": "notes"
 },
 {

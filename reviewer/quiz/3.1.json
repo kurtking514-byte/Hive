@@ -248,7 +248,7 @@
 "01111110; XOR with the same key again"
 ],
 "answer": 3,
-"explanation": "01010011 XOR 00101101 = 01111110, and XORing with the same key again cancels it out and returns 01010011.",
+"explanation": "XOR with the key:\n$01010011 \\text{ XOR } 00101101 = 01111110$\nXORing with the same key again cancels it out and returns 01010011.",
 "source": "notes"
 },
 {
@@ -260,7 +260,7 @@
 "97"
 ],
 "answer": 2,
-"explanation": "01101100 XOR 00101101 = 01000001, which is 64+1 = 65, because applying the same key again recovers the original data.",
+"explanation": "Applying the same key again recovers the original data:\n$01101100 \\text{ XOR } 00101101 = 01000001$\n$01000001_{2} = 64 + 1 = 65$",
 "source": "notes"
 },
 {
@@ -320,7 +320,7 @@
 "65489"
 ],
 "answer": 1,
-"explanation": "Flipping 00000000 00101111 gives 11111111 11010000, which is 65535 - 47 = 65488.",
+"explanation": "Flipping 00000000 00101111 gives 11111111 11010000, which is:\n$65535 - 47 = 65488$",
 "source": "notes"
 },
 {
@@ -356,7 +356,7 @@
 "`6 & 3` is 2 and `6 && 3` is 3"
 ],
 "answer": 3,
-"explanation": "110 AND 011 = 010, which is 2, while `&&` is a logical operator that returns its last operand, 3, when both operands are truthy.",
+"explanation": "110 AND 011 gives 010, which is 2, while `&&` is a logical operator that returns its last operand, 3, when both operands are truthy.",
 "source": "extra"
 }
 ]

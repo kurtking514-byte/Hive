@@ -20,7 +20,7 @@
 "Write 1, carry 0"
 ],
 "answer": 2,
-"explanation": "1 + 1 + 1 = 3 in decimal, which is $11_{2}$, so write 1 and carry 1.",
+"explanation": "Write 1 and carry 1, because in decimal:\n$1 + 1 + 1 = 3 = 11_{2}$",
 "source": "notes"
 },
 {
@@ -56,7 +56,7 @@
 "21"
 ],
 "answer": 3,
-"explanation": "The borrow equals the base, 16, so the top digit becomes 5 + 16 = 21.",
+"explanation": "The borrow equals the base, 16, so the top digit becomes:\n$5 + 16 = 21$",
 "source": "notes"
 },
 {
@@ -68,7 +68,7 @@
 "Write 42, carry 0"
 ],
 "answer": 2,
-"explanation": "6 × 7 = 42 in decimal, and 42 = 5 × 8 + 2, so write the remainder 2 and carry the quotient 5.",
+"explanation": "Write the remainder 2 and carry the quotient 5:\n$6 × 7 = 42$\n$42 = 5 × 8 + 2$",
 "source": "notes"
 },
 {
@@ -80,7 +80,7 @@
 "Write 2, carry 1"
 ],
 "answer": 3,
-"explanation": "7 + 3 = 10 in decimal, and 10 = 1 × 8 + 2, so the digit is 2 and the carry is 1.",
+"explanation": "The digit is 2 and the carry is 1:\n$7 + 3 = 10$\n$10 = 1 × 8 + 2$",
 "source": "notes"
 },
 {
@@ -92,7 +92,7 @@
 "2 + 5"
 ],
 "answer": 1,
-"explanation": "6 + 2 = 8, which is $10_{8}$, so write 0 and carry 1. The other pairs total 7, which is a valid single digit.",
+"explanation": "Write 0 and carry 1, because:\n$6 + 2 = 8 = 10_{8}$\nThe other pairs total 7, which is a valid single digit.",
 "source": "notes"
 },
 {
@@ -104,7 +104,7 @@
 "$\\mathrm{1F34}_{16}$"
 ],
 "answer": 1,
-"explanation": "C x 3 = 36 gives 4 carry 2; B x 3 + 2 = 35 gives 3 carry 2; A x 3 + 2 = 32 gives 0 carry 2; the final carry gives 2. The result is $2034_{16}$.",
+"explanation": "Multiply each digit by 3 from the right, carrying in base 16. The result is $2034_{16}$.\nC: $12 × 3 = 36$, write 4, carry 2\nB: $11 × 3 + 2 = 35$, write 3, carry 2\nA: $10 × 3 + 2 = 32$, write 0, carry 2\nThe final carry gives 2.",
 "source": "notes"
 },
 {
@@ -116,7 +116,7 @@
 "Quotient 11, remainder $10_{2}$"
 ],
 "answer": 0,
-"explanation": "$101_{2}$ is 5 and $11_{2}$ is 3. 5 = 1 × 3 + 2, so the quotient is 1 and the remainder is 2, which is $10_{2}$.",
+"explanation": "$101_{2}$ is 5 and $11_{2}$ is 3. So the quotient is 1 and the remainder is 2, which is $10_{2}$:\n$5 = 1 × 3 + 2$",
 "source": "notes"
 },
 {
@@ -128,7 +128,7 @@
 "$0010_{2}$"
 ],
 "answer": 3,
-"explanation": "11 + 7 = 18, which is $10010_{2}$. Keeping only the lowest 4 bits leaves $0010_{2}$.",
+"explanation": "In decimal:\n$11 + 7 = 18 = 10010_{2}$\nKeeping only the lowest 4 bits leaves $0010_{2}$.",
 "source": "extra"
 },
 {
@@ -224,7 +224,7 @@
 "$1111_{2}$"
 ],
 "answer": 1,
-"explanation": "11 + 6 = 17 in decimal, which is $10001_{2}$. Column by column: 1+0=1, 1+1=0 carry 1, 0+1+1=0 carry 1, 1+0+1=0 carry 1, then the final carry gives 1.",
+"explanation": "In decimal:\n$11 + 6 = 17 = 10001_{2}$\nColumn by column, the final carry gives the leading 1:\n$1 + 0 = 1$\n$1 + 1 = 0$, carry 1\n$0 + 1 + 1 = 0$, carry 1\n$1 + 0 + 1 = 0$, carry 1",
 "source": "notes"
 },
 {
@@ -236,7 +236,7 @@
 "$2443_{8}$"
 ],
 "answer": 0,
-"explanation": "Columns from the right: 6+5=11 gives 3 carry 1; 7+4+1=12 gives 4 carry 1; 7+3+1=11 gives 3 carry 1; 1+1=2. The result is $2343_{8}$.",
+"explanation": "Add the columns from the right. The result is $2343_{8}$.\n$6 + 5 = 11$, write 3, carry 1\n$7 + 4 + 1 = 12$, write 4, carry 1\n$7 + 3 + 1 = 11$, write 3, carry 1\n$1 + 1 = 2$",
 "source": "notes"
 },
 {
@@ -260,7 +260,7 @@
 "$01001_{2}$"
 ],
 "answer": 1,
-"explanation": "22 - 11 = 11 in decimal, which is $01011_{2}$ in five bits.",
+"explanation": "In decimal:\n$22 - 11 = 11$\nThat is $01011_{2}$ in five bits.",
 "source": "notes"
 },
 {
@@ -272,7 +272,7 @@
 "$655_{8}$"
 ],
 "answer": 2,
-"explanation": "Units: borrow 8, 8-3=5. Tens: 1 after lending, borrow 8 gives 9, 9-5=4. Hundreds: 7 became 6. The result is $645_{8}$.",
+"explanation": "Work from the units, borrowing 8 when needed. The result is $645_{8}$.\nUnits, after borrowing 8:\n$8 - 3 = 5$\nTens: 1 after lending, then borrow 8 to get 9:\n$9 - 5 = 4$\nHundreds: 7 became 6.",
 "source": "notes"
 },
 {
@@ -284,7 +284,7 @@
 "$\\mathrm{2EB}_{16}$"
 ],
 "answer": 0,
-"explanation": "Units: 2+16-7=11 which is B. Tens: A became 9, 9+16-B(11)=14 which is E. Hundreds: 3 became 2, 2-1=1. The result is $\\mathrm{1EB}_{16}$.",
+"explanation": "Work from the units, borrowing 16 when needed. The result is $\\mathrm{1EB}_{16}$.\nUnits: $2 + 16 - 7 = 11$, which is B.\nTens: A became 9.\n$9 + 16 - 11 = 14$, which is E.\nHundreds: 3 became 2.\n$2 - 1 = 1$",
 "source": "notes"
 },
 {
@@ -296,7 +296,7 @@
 "$110111_{2}$"
 ],
 "answer": 3,
-"explanation": "11 × 5 = 55 in decimal, which is $110111_{2}$. Partial products are 1011 and 101100, and their sum is 110111.",
+"explanation": "In decimal:\n$11 × 5 = 55 = 110111_{2}$\nThe partial products are 1011 and 101100, and their sum is 110111.",
 "source": "notes"
 },
 {
@@ -308,7 +308,7 @@
 "$236_{8}$"
 ],
 "answer": 0,
-"explanation": "5 × 6 = 30 = 3 × 8 + 6, so write 6 carry 3. Then 3 × 6 + 3 = 21 = 2 × 8 + 5, so write 5 carry 2. The result is $256_{8}$.",
+"explanation": "The result is $256_{8}$.\n$5 × 6 = 30 = 3 × 8 + 6$, write 6, carry 3\n$3 × 6 + 3 = 21 = 2 × 8 + 5$, write 5, carry 2\nThe last carry gives 2.",
 "source": "notes"
 },
 {
@@ -320,7 +320,7 @@
 "$\\mathrm{B0}_{16}$"
 ],
 "answer": 1,
-"explanation": "B x 4 = 44 = 2 × 16 + 12, so write C carry 2. Then 2 × 4 + 2 = 10, which is A. The result is $\\mathrm{AC}_{16}$.",
+"explanation": "The result is $\\mathrm{AC}_{16}$.\n$11 × 4 = 44 = 2 × 16 + 12$, write C, carry 2\n$2 × 4 + 2 = 10$, which is A",
 "source": "notes"
 },
 {
@@ -332,7 +332,7 @@
 "$1101_{2}$"
 ],
 "answer": 3,
-"explanation": "$110100_{2}$ is 52 and $100_{2}$ is 4, and 52 / 4 = 13, which is $1101_{2}$.",
+"explanation": "$110100_{2}$ is 52 and $100_{2}$ is 4:\n$52 ÷ 4 = 13 = 1101_{2}$",
 "source": "notes"
 },
 {
@@ -344,7 +344,7 @@
 "Quotient 1A, remainder $2_{16}$"
 ],
 "answer": 0,
-"explanation": "$\\mathrm{7F}_{16}$ is 127. 127 = 25 × 5 + 2, and 25 is $19_{16}$, so the quotient is 19 and the remainder is 2.",
+"explanation": "$\\mathrm{7F}_{16}$ is 127, and 25 is $19_{16}$, so the quotient is 19 and the remainder is 2:\n$127 = 25 × 5 + 2$",
 "source": "notes"
 },
 {

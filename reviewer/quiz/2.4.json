@@ -260,7 +260,7 @@
 "412"
 ],
 "answer": 2,
-"explanation": "3×125 + 4×25 + 1×5 + 2 = 375 + 100 + 5 + 2 = 482.",
+"explanation": "$3×125 + 4×25 + 1×5 + 2 = 375 + 100 + 5 + 2 = 482$",
 "source": "notes"
 },
 {
@@ -272,7 +272,7 @@
 "53"
 ],
 "answer": 2,
-"explanation": "Grouping gives 110 = 6 and 101 = 5, so the result is $65_{8}$, which equals 53 in decimal.",
+"explanation": "Grouping gives 110 and 101:\n$110_{2} = 6$, $101_{2} = 5$\nSo the result is $65_{8}$, which equals 53 in decimal.",
 "source": "extra"
 },
 {
@@ -356,7 +356,7 @@
 "4A"
 ],
 "answer": 3,
-"explanation": "58/12 = 4 r10, and 10 is written A, so the result is 4A; check: 4×12 + 10 = 58.",
+"explanation": "Divide by 12. The remainder 10 is written A, so the result is 4A:\n$58 ÷ 12 = 4$, remainder 10\nCheck: $4×12 + 10 = 58$",
 "source": "notes"
 }
 ]
