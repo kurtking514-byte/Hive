@@ -1,0 +1,51 @@
+1 Introduction to Programming
+Short version for the exam
+
+PROGRAM
+★ Program: a sequence of instructions that says how to perform a computation.
+★ Computation types: mathematical (solving equations), symbolic (search and replace text), graphical (images, video).
+★ Programming: creating instructions a computer can follow to do specific tasks.
+★ Programmer: writes code to solve problems, automate tasks, and build software.
+
+FIVE BASIC INSTRUCTIONS
+★ Input: get data from the keyboard, a file, a network, or a device.
+★ Output: show data on screen or save it to a file, network, or device.
+★ Math: basic operations like addition and multiplication.
+★ Conditional execution: check conditions and run the right code.
+★ Repetition: do an action again and again, usually with some change.
+EASIER: Get data, show data, calculate, decide, loop.
+
+ALGORITHMS
+★ Algorithm: a finite, well-defined sequence of steps to do a task or solve a problem.
+★ Input: zero or more inputs.
+★ Output: one or more outputs.
+★ Finite: has a clear start and end, and always stops.
+★ Well-defined (definiteness): every step is precise and clear.
+★ Effectiveness: every step is simple enough to actually do.
+EASIER: Inputs can be zero, but there must be at least one output.
+⚙ Creating one, in order: Requirements gathering, Design, Analysis, Refinement and coding, Verification.
+⚙ Verification has 3 aspects: program, proving, and testing and debugging.
+⚙ UC example decisions: "Is there food?" (no means cook first) and "Private vehicle?" (no means public transport).
+
+PROGRAMMING LANGUAGES
+★ Programming language: a formal language of instructions that produce output. Two main types: low-level and high-level.
+★ Compiled: a compiler translates the whole code into machine code or bytecode before running (C, C++, Java).
+⚙ Compiled pros: performance, error checking, executable files. Cons: compilation time, less flexibility.
+★ Interpreted: an interpreter runs the code line by line without translating it all first (Python, JavaScript, Ruby).
+⚙ Interpreted pros: flexibility, ease of use, platform independence. Cons: slower, errors show up while running.
+
+FLOWCHARTS
+★ Flowchart: a diagram of the steps and decisions in a process, linked by arrows.
+★ Oval: start or end.
+★ Rectangle: a process or action.
+★ Diamond: a decision (yes/no, true/false).
+★ Parallelogram: input or output.
+★ Arrow: the direction of flow.
+★ Small circle: a connector to another page or a junction.
+⚙ Advantages: visual clarity, effective analysis, documentation, better communication.
+⚙ Limitations: gets messy when complex, misses language details, must be updated when the algorithm changes.
+
+WATCH OUT
+⚙ Diamond is decision, parallelogram is input/output. Don't mix them up.
+⚙ Python is interpreted. C, C++, and Java are compiled.
+⚙ An algorithm can have zero inputs but needs at least one output.

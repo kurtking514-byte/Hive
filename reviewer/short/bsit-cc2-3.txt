@@ -1,0 +1,71 @@
+Lessons 3.0–3.2 Decision Control Structure
+Short version for the exam
+
+BOOLEANS
+★ Boolean: a value that is either True or False.
+★ Comparing values gives a Boolean.
+⚙ print(10 > 9)      # Outputs True
+⚙ print(10 != 10)    # Outputs False
+★ not flips a Boolean. not True is False.
+
+AND, OR
+★ and: True only if both are True.
+★ or: True if at least one is True.
+★ With numbers or strings, they return one of the values, not just True or False.
+⚙ 1 and 2 gives 2. 0 and 1 gives 0.
+⚙ 1 or 0 gives 1. 0 or 0 gives 0.
+EASIER: and returns the first False value, or the last value if none are False. or returns the first True value, or the last value if none are True.
+
+IF, ELIF, ELSE
+★ if: runs its body only if the condition is True.
+⚙ if condition:
+⚙     body
+★ 0 and the empty string count as False. Every other number or string counts as True.
+★ elif: checks another condition when the ones before it were False.
+★ Use elif instead of many ifs. Once one branch is True, the rest are skipped.
+★ else: runs only if every condition before it was False. It comes last.
+⚙ a = 5
+⚙ b = 5
+⚙ if b > a:
+⚙     print("b is greater than a")
+⚙ elif a == b:
+⚙     print("a and b are equal")
+⚙ else:
+⚙     print("a is greater than b")
+
+NESTED IF-ELSE
+★ Nested if-else: an if inside another if or elif. Use it to check several conditions before deciding.
+⚙ num = 67
+⚙ if num > 0:
+⚙     if num % 2 == 0:
+⚙         print("The number is positive and is even.")
+⚙     else:
+⚙         print("The number is positive but odd.")
+⚙ else:
+⚙     print("The number is not positive.")
+⚙ Output: The number is positive but odd.
+★ num % 2 == 0 means even.
+⚙ Login: the outer if checks the username, the inner if checks the password.
+⚙ Right username, wrong password prints Invalid password. Wrong username prints Invalid username.
+
+MATCH CASE
+★ Match case: matches a value against known options. Added in Python 3.10.
+★ It can't use relational or logical operators. Best when a value has several known options.
+⚙ Advantages: conciseness, readability, safety (all cases handled).
+⚙ match code:
+⚙     case "A":
+⚙         print("Alpha")
+⚙     case "B":
+⚙         print("Bravo")
+⚙     case _:
+⚙         print("Unknown Code")
+★ | (pipe) matches more than one value: case 2 | 4 | 6:
+★ If guard: adds a condition to a case: case "A" | "B" if bankBalance > 0:
+★ case _: is the default. It runs when nothing else matches. Put it last.
+
+WATCH OUT
+⚙ 0 and "" are False. Everything else is True.
+⚙ else runs only when all conditions above it are False.
+⚙ elif is skipped once an earlier branch was True.
+⚙ The default case is case _: (underscore).
+⚙ Match case has no >, <, and, or.

@@ -1,0 +1,70 @@
+M1 Python Variables, Data Types, Expressions, and Statements
+Short version for the exam
+
+DATA TYPES
+★ Data type: the kind of value a variable holds and what you can do with it.
+★ Python is dynamically typed: you don't declare the type, Python figures it out while running.
+★ Five main types: Integer, Floating Point, String, Boolean, Null.
+★ Integer: a whole number (zero, positive, negative). No set size limit.
+⚙ Prefixes: 0b binary, 0o octal, 0x hex. 0b1010 prints 10, 0o14 prints 12, 0xF prints 15.
+★ Floating point: a number with a decimal point, like -73.435.
+★ String: a sequence of characters in quotes.
+⚙ Use "double quotes" for text with apostrophes, 'single quotes' for text with double quotes.
+⚙ Backslash is the escape character. Triple quotes make a multiline string.
+★ Boolean: True or False.
+★ Null: the None keyword, meaning no value.
+
+VARIABLES
+★ Variable: a name assigned to a value so you can use it later.
+⚙ Create one with name = value. No declaration needed, but it must get a value.
+★ Names are case sensitive. age, Age, and AGE are three different variables.
+⚙ Using Greeting when you made greeting gives NameError.
+★ Valid names use letters, digits, and underscores, and can't start with a digit.
+⚙ Valid: String1, _a1p4a, list_of_names. Invalid: 9lives, 2beOrNot2Be.
+★ Use descriptive names: seconds_per_hour is clearer than s.
+⚙ Camel Case: myAge. Pascal Case: MyAge. Snake Case: my_age.
+★ Constants use UPPER_SNAKE_CASE by convention (PI, MAX_STUDENTS). Python has no true constants.
+★ Comment: starts with #. Python ignores it. Inline comments sit at the end of a code line.
+
+EXPRESSIONS AND STATEMENTS
+★ Expression: a combination of values, variables, and operators. A single value or variable counts.
+★ Statement: a unit of code Python can run, like an assignment or a print call.
+★ Operator: a symbol like + that works on values. The values are operands.
+⚙ Arithmetic: + - * / ** (power) // (floor division) % (modulo, the remainder).
+⚙ "Hel" + "lo" gives Hello (concatenation).
+★ Augmented assignment: count += 5 means count = count + 5. Also -=, *=, /=.
+⚙ Relational: == != > < >= <=. They return True or False.
+⚙ Logical: and (both True), or (at least one True), not (flips it).
+
+OUTPUT AND INPUT
+★ print() shows text or values. It ends with a new line unless you set end.
+⚙ print("Hello!", end=" ") keeps the next print on the same line.
+⚙ Use + to join strings and commas to mix text and numbers.
+★ f-string: put values or expressions inside curly braces.
+⚙ f"The total is {price * 7} pesos"
+★ input() always gives a string. Convert it with type casting.
+⚙ age = int(input("Enter your age: "))
+
+LISTS
+★ List: an ordered, changeable collection in square brackets. Items can be any type, even other lists.
+⚙ names = ['Alice', 'Bob', 'Craig', 'Diana', 'Eric']
+★ Zero-indexed: names[0] is Alice. Negative counts from the end: names[-1] is Eric.
+⚙ append(value) adds to the end. insert(index, value) adds at a spot.
+⚙ remove(value) deletes the first match. index(value) finds its position.
+⚙ len(list) is the length. count(value) counts matches. reverse() flips the order.
+⚙ pop() removes and returns the last item. del list[i] removes one item.
+
+TUPLES AND DICTIONARIES
+★ Tuple: like a list but fixed and unchangeable, written in parentheses.
+⚙ ip_address = ('10.20.30.40', 8080)
+⚙ A one-item tuple needs a trailing comma: ('Only member',)
+★ Dictionary: key-value pairs in curly braces. Each key is unique. Reusing a key overwrites it.
+⚙ state_capitals['California'] gets a value.
+⚙ state_capitals['Hawaii'] = 'Honolulu' adds one. del state_capitals['California'] removes one.
+
+WATCH OUT
+⚙ input() returns a string. Convert before doing math.
+⚙ Names can't start with a digit.
+⚙ Lists start at index 0.
+⚙ Lists are mutable. Tuples are not.
+⚙ A one-item tuple needs the comma.

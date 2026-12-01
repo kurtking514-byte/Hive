@@ -1,0 +1,87 @@
+Lesson 4.0 Iterative Control Structure
+Short version for the exam
+
+ITERATION
+★ Iteration: the recurrence or duplication of an action or event.
+★ Iterative control structure: code that repeats statements while a condition is True. Also called a repetition control structure.
+★ Loop: the most common name for it. It can repeat zero or more times.
+
+FOUR PARTS OF A LOOP
+★ Counter variable declaration: create the counter with a starting value before the loop.
+★ Condition: True means repeat. False means exit the loop.
+★ Body: the code that repeats while the condition is True.
+★ Counter variable update: changes the counter so the condition eventually becomes False.
+★ Infinite loop: the condition never becomes False, so it never stops. Usually a missing update.
+EASIER: Start at 0 laps, ask "fewer than 5?", run a lap, add 1. Forget to add 1 and you run forever.
+
+PRE-TEST VS POST-TEST
+★ Pre-test loop: checks the condition first. Runs 0 or more times. while and for loops are pre-test.
+★ Post-test loop: runs the body first, then checks. Always runs at least once.
+★ Python has no post-test loop. Java's do-while is post-test.
+
+WHILE LOOP
+★ while loop: repeats a block while its condition is True. Then the program continues below it.
+⚙ i = 0
+⚙ while i < 5:
+⚙     print("Hello!")
+⚙     i += 1
+⚙ Hello! prints 5 times. The condition is checked 6 times.
+★ Without i += 1 it prints forever.
+
+OPTIONAL KEYWORDS
+★ break: stops the loop and exits it.
+★ continue: skips the rest of this round and jumps to the next one.
+★ else (on a loop): runs only if the loop ended without break. It lines up with while or for.
+★ pass: does nothing. It fills a block that needs content.
+EASIER: break leaves the loop. continue skips one round. pass does nothing.
+⚙ i = 0
+⚙ while i < 10:
+⚙     if i == 6 or i == 7:
+⚙         i += 1
+⚙         continue
+⚙     print(i)
+⚙     i += 1
+⚙ Output: 0 1 2 3 4 5 8 9. The update must come before continue.
+
+FOR LOOP
+★ for loop: goes through a sequence (a list or a string) one item at a time.
+★ It moves to the next item by itself. No update line needed. It's a pre-test loop.
+⚙ for fruit in ["apple", "banana", "cherry"]:
+⚙     print(fruit)
+⚙ Looping over "I love programming." prints 19 lines, one per character (spaces count).
+
+RANGE
+★ range(stop): from 0 up to, but not including, stop.
+★ range(start, stop): start is included, stop is not.
+★ range(start, stop, step): jumps by step instead of 1.
+⚙ range(5) gives 0 1 2 3 4.
+⚙ range(5, 9) gives 5 6 7 8.
+⚙ range(0, 10, 2) gives 0 2 4 6 8.
+⚙ range(10, 0, -3) gives 10 7 4 1.
+
+NESTED LOOPS
+★ Loop nesting: a loop inside another loop. Any mix of for and while works.
+★ Indentation decides if loops are nested or one after the other.
+★ Outer runs A times and inner runs B times, so the inner body runs A × B times.
+⚙ for a in range(2):
+⚙     for b in range(2):
+⚙         print(a, b)
+⚙ Output: 0 0, 0 1, 1 0, 1 1 (4 lines).
+
+PRACTICE ANSWER
+⚙ Sum of even numbers from 0 to 20 is 110.
+⚙ total = 0
+⚙ i = 0
+⚙ while i <= 20:
+⚙     if i % 2 == 0:
+⚙         total += i
+⚙     i += 1
+⚙ print(total)
+
+WATCH OUT
+⚙ range stop is never included. range(5) starts at 0.
+⚙ Loop else is skipped if break happened.
+⚙ Put the update before continue, or the loop never ends.
+⚙ Put the update outside the if, or the loop can get stuck.
+⚙ = assigns, == compares.
+⚙ break and continue only work inside loops.
