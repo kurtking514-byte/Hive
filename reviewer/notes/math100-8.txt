@@ -29,13 +29,13 @@ HOW TO COMPUTE N MOD M
 Added example: a negative number $\bmod m$ is never negative. $-3 \bmod 11$ is 8, not -3 and not 3.
 
 CONGRUENCE
-★ Definition: $x ≡ y \pmod{z}$ if x - y is a multiple of z.
+★ Definition: if x - y is a multiple of z, then x is congruent to y mod z: $x ≡ y \pmod{z}$
 EASIER: Two numbers are congruent $\bmod z$ when they leave the same remainder after dividing by z.
-⚙ $3 ≡ 15 \pmod{12}$, since $15 - 3 = 12$ is a multiple of 12.
-⚙ $3 ≡ 27 \pmod{12}$, since $27 - 3 = 24$ is a multiple of 12.
-⚙ $3 ≡ -9 \pmod{12}$, since $-9 - 3 = -12$ is a multiple of 12.
-⚙ $0 ≡ 2 \pmod{2}$ and $0 ≡ -8 \pmod{2}$, since 2 and -8 are multiples of 2.
-⚙ $1 ≡ 3 \pmod{2}$ and $1 ≡ -1 \pmod{2}$, since the differences are 2.
+⚙ $3 ≡ 15 \pmod{12}$, since $15 - 3 = 12$, a multiple of 12.
+⚙ $3 ≡ 27 \pmod{12}$, since $27 - 3 = 24$, a multiple of 12.
+⚙ $3 ≡ -9 \pmod{12}$, since $-9 - 3 = -12$, a multiple of 12.
+⚙ $0 ≡ 2 \pmod{2}$ and $0 ≡ -8 \pmod{2}$. Both 2 and -8 are multiples of 2.
+⚙ $1 ≡ 3 \pmod{2}$ and $1 ≡ -1 \pmod{2}$. The differences are both 2.
 
 CRYPTOGRAPHY TERMS
 ★ Cryptography: the study of methods for sending secret messages.
@@ -57,7 +57,7 @@ THE CAESAR CIPHER
 ★ General shift k: $C = (P + k) \bmod 26$ and $P = (C - k) \bmod 26$.
 ⚙ Letter table for the Caesar cipher: $A=0$, $B=1$, $C=2$, $D=3$, $E=4$, $F=5$, $G=6$, $H=7$, $I=8$, $J=9$, $K=10$, $L=11$, $M=12$.
 ⚙ $N=13$, $O=14$, $P=15$, $Q=16$, $R=17$, $S=18$, $T=19$, $U=20$, $V=21$, $W=22$, $X=23$, $Y=24$, $Z=25$.
-Note: the slide's text says $A = 01$ to $Z = 26$, but its table and worked examples use $A = 0$ to $Z = 25$. Use $A = 0$ for the Caesar examples.
+Note: the slide's text numbers the letters from A as 01 to Z as 26, but its table and worked examples use A as 0 to Z as 25. Use A as 0 for the Caesar examples.
 
 EXAMPLE: ENCRYPT HOW ARE YOU (SHIFT 3)
 ⚙ Step 1: letters to numbers: 7 14 22, 0 17 4, 24 14 20.
@@ -93,10 +93,10 @@ MULTIPLICATIVE INVERSE
 ★ Multiplicative inverse of $a \bmod m$: the number that, multiplied by a, gives a result congruent to $1 \bmod m$.
 ★ In cyclic coding, addition is undone by subtraction, but multiplication cannot be undone by dividing. You multiply by the inverse instead.
 ⚙ To find it: try 0, 1, 2, ... and stop when a times the number $\bmod m$ equals 1.
-⚙ Inverse of $3 \bmod 5$ is 2, since $3 × 2 = 6$ and $6 \bmod 5 = 1$.
-⚙ Inverse of $5 \bmod 7$ is 3, since $5 × 3 = 15$ and $15 \bmod 7 = 1$.
-⚙ Inverse of $13 \bmod 9$ is 7, since $13 × 7 = 91$ and $91 \bmod 9 = 1$.
-⚙ Inverse of $3 \bmod 26$ is 9, since $3 × 9 = 27$ and $27 \bmod 26 = 1$.
+⚙ The inverse of $3 \bmod 5$ is 2. Check: $3 × 2 = 6$ and $6 \bmod 5 = 1$.
+⚙ The inverse of $5 \bmod 7$ is 3. Check: $5 × 3 = 15$ and $15 \bmod 7 = 1$.
+⚙ The inverse of $13 \bmod 9$ is 7. Check: $13 × 7 = 91$ and $91 \bmod 9 = 1$.
+⚙ The inverse of $3 \bmod 26$ is 9. Check: $3 × 9 = 27$ and $27 \bmod 26 = 1$.
 Note: one slide says "the multiplicative inverse of 7 with respect to modulo 7 is 3". It should say the inverse of $5 \bmod 7$ is 3.
 
 INVERTING A CONGRUENCE
@@ -118,9 +118,9 @@ EXAMPLE: INVERT $C ≡ (13P + 5)$ MOD 9
 ★ Apart from using the inverse instead of dividing, solving a congruence is like solving an equation.
 
 CYCLIC CODING
-★ Cyclic coding uses a congruence such as $c ≡ (p + 5) \bmod 26$ to code letters.
+★ Cyclic coding uses a congruence to code letters, such as: $c ≡ (p + 5) \bmod 26$
 ⚙ Cyclic coding table: $A=1$, $B=2$, $C=3$, up to $Z=26$ (Z counts as 0 when the result is $0 \bmod 26$).
-Difference: the Caesar examples use $A = 0$ to $Z = 25$; the cyclic coding examples use $A = 1$ to $Z = 26$. Check which table the problem uses.
+Difference: the Caesar examples number A as 0 to Z as 25, and the cyclic coding examples number A as 1 to Z as 26. Check which table the problem uses.
 EXAMPLE: DECODE OTFS I'FWH WITH $C ≡ (P + 5)$ MOD 26
 ⚙ Invert: $p ≡ (c - 5) \bmod 26$.
 ⚙ O: $15 - 5 = 10$, which is J.
@@ -140,7 +140,7 @@ EXAMPLE: DECODE FKDNQRWVPSCXAEJ WITH $C ≡ (3P - 5)$ MOD 26
 
 EXTENDED EUCLIDEAN ALGORITHM
 ★ A method for finding the multiplicative inverse when trying numbers one by one would take too long.
-⚙ Inverse of $13 \bmod 22$: divide $22 = 1(13) + 9$, $13 = 1(9) + 4$, $9 = 2(4) + 1$, $4 = 4(1) + 0$. The result is 17.
+⚙ Inverse of $13 \bmod 22$. Divide: $22 = 1(13) + 9$, $13 = 1(9) + 4$, $9 = 2(4) + 1$, $4 = 4(1) + 0$. The result is 17.
 ⚙ Check: $17 × 13 = 221$, and $221 \bmod 22 = 1$.
 ⚙ Inverse of $17 \bmod 97$: $97 = 5(17) + 12$, $17 = 1(12) + 5$, $12 = 2(5) + 2$, $5 = 2(2) + 1$, $2 = 2(1) + 0$. The result is 40.
 ⚙ Check: $40 × 17 = 680$, and $680 \bmod 97 = 1$.
@@ -164,7 +164,7 @@ Note: in these activity items, "shift 9" and "shift 15" work by moving each lett
 COMMON MISTAKES
 ⚙ Leaving a negative answer: $-4 \bmod 26$ is 22, not -4.
 ⚙ Dividing to undo multiplication. Use the multiplicative inverse.
-⚙ Mixing up the two letter tables ($A = 0$ for Caesar, $A = 1$ for cyclic coding).
+⚙ Mixing up the two letter tables: A is 0 for Caesar and 1 for cyclic coding.
 ⚙ Subtracting the key when encrypting or adding it when decrypting.
 ⚙ In clock problems, forgetting the remainder hours after counting whole days.
 
@@ -177,7 +177,7 @@ SELF-TEST
 Q: What is $-18 \bmod 7$?
 ★ 3.
 Q: Is $3 ≡ 27 \pmod{12}$?
-★ Yes, because $27 - 3 = 24$ is a multiple of 12.
+★ Yes, because $27 - 3 = 24$, a multiple of 12.
 Q: Encrypt the letter Y with the Caesar cipher (shift 3).
 ★ $Y = 24$; $24 + 3 = 27$; $27 \bmod 26 = 1$, which is B.
 Q: What is the multiplicative inverse of $3 \bmod 5$?
@@ -185,4 +185,4 @@ Q: What is the multiplicative inverse of $3 \bmod 5$?
 Q: Invert $c ≡ (5p - 1) \bmod 7$.
 ★ $p ≡ 3(c + 1) \bmod 7$.
 Q: A paper is due 50 hours after 9:00 AM Monday. When is it due?
-★ $50 = 2$ days and 2 hours, so Wednesday at 11:00 AM.
+★ 50 hours is 2 days and 2 hours, so Wednesday at 11:00 AM.

@@ -38,13 +38,13 @@ EXAMPLE: SAME P1000 AT 7% FOR 10 YEARS
 
 EFFECTIVE RATE
 ★ The simple rate that would give the same amount as the compounding did.
-⚙ Put the compound interest into $I = Prt$ and solve for r.
+⚙ Put the compound interest into this formula and solve for r: $I = Prt$
 ⚙ P500 example: $85.83 = 500 × r × 2$, so $r = 0.08583 = 8.583\%$
 EASIER: The bank said 8%, but compounding made it act like a simple 8.583%.
 
 SIMPLE VS COMPOUND
 ★ After 1 year they are the same. After that, compound pulls ahead.
-⚙ P1000 at 7% after 30 years: simple $1000(1 + 0.07 × 30) = 3100$, compound $1000(1.07)^{30} = 7612.26$.
+⚙ P1000 at 7% after 30 years. Simple: $1000(1 + 0.07 × 30) = 3100$. Compound: $1000(1.07)^{30} = 7612.26$.
 ★ Simple grows in a straight line. Compound grows faster and faster.
 ★ Earning money: compound is better. Paying a loan: simple costs less.
 

@@ -58,8 +58,8 @@ COMPUTING THE MEAN FOR UNGROUPED DATA
 ★ Sample mean: $\bar{x} = \dfrac{\sum x}{n}$
 ★ Population mean: $\mu = \dfrac{\sum x}{N}$
 EASIER: Both are the same recipe: add all the values, then divide by how many values there are. Only the letters change (sample or population).
-★ Mean from a frequency table: $\mu = \dfrac{\sum fx}{N}$, where f is how many times each value x appears.
-EASIER: fx is the value times how many times it appears, so 3 people with 2 cars give $fx = 2 × 3 = 6$ cars. Add the fx column, then divide by the total number of people N.
+★ Mean from a frequency table: $\mu = \dfrac{\sum fx}{N}$. Here f is how many times each value x appears.
+EASIER: fx is the value times how many times it appears. For 3 people with 2 cars: $fx = 2 × 3 = 6$ cars. Add the fx column, then divide by the total number of people N.
 
 EXAMPLE: MEAN FROM A FREQUENCY TABLE
 A survey of 100 families in a Makati village asked how many cars they own.
@@ -73,7 +73,7 @@ A survey of 100 families in a Makati village asked how many cars they own.
 
 EXAMPLE: MEAN OF TEN SCORES
 Scores of 10 students in Math Ed 503: 10, 5, 4, 3, 11, 7, 9, 12, 8, 6.
-⚙ $\sum(x) = 10 + 5 + 4 + 3 + 11 + 7 + 9 + 12 + 8 + 6 = 75$
+⚙ Add the ten scores: $\sum(x) = 75$
 ⚙ $\bar{x} = \dfrac{75}{10} = 7.5$
 ★ The mean score is 7.5.
 
@@ -119,13 +119,13 @@ COMPUTING THE MEDIAN FOR UNGROUPED DATA
 EXAMPLE: MEDIAN OF AN ODD SET
 Seven customers spent (in dollars): 15, 18, 10, 4, 27, 5, 32.
 ⚙ Sorted: 4, 5, 10, 15, 18, 27, 32
-⚙ Position: $\dfrac{7 + 1}{2} = 4$, so take the 4th value
+⚙ Position: $\dfrac{7 + 1}{2} = 4$. Take the 4th value.
 ★ The median is $15.
 
 EXAMPLE: MEDIAN OF AN EVEN SET
 An eighth customer who spent $25 is added.
 ⚙ Sorted: 4, 5, 10, 15, 18, 25, 27, 32
-⚙ Position: $\dfrac{8 + 1}{2} = 4.5$, so average the 4th and 5th values
+⚙ Position: $\dfrac{8 + 1}{2} = 4.5$. Average the 4th and 5th values.
 ⚙ Median = $\dfrac{15 + 18}{2} = 16.5$
 ★ The median is $16.50.
 ⚙ Set 1, 3, 6, 6, 6, 8, 10 has 7 values; the 4th value is 6, so the median is 6.
@@ -151,40 +151,40 @@ MEASURES OF RELATIVE STANDING
 ⚙ Percentiles show standing compared with others. If a score of 55 equals $P_{65}$, that person did better than 65 percent of test takers, and 35 percent did better.
 ⚙ Percentiles are used as a ranking or comparison standard.
 ⚙ Percentiles are used to transmute (convert) raw scores into school marks.
-The slide also shows a percentile formula for grouped data, $P_{k} = L + i × \dfrac{\frac{kn}{100} - cf}{f}$. This module computes only ungrouped data.
+The slide also shows a percentile formula for grouped data: $P_{k} = L + i × \dfrac{\frac{kn}{100} - cf}{f}$. This module computes only ungrouped data.
 Difference: $Q_{2} = D_{5} = P_{50}$ = median. They are four names for the same point.
 
 POSITION FORMULAS FOR UNGROUPED DATA
 ⚙ Step 1: arrange the data in ascending order.
 ⚙ Step 2: find the position.
-★ Quartile position: k(n + 1) / 4, where $k = 1$, 2, 3
-★ Decile position: k(n + 1) / 10, where $k = 1$ to 9
-★ Percentile position: k(n + 1) / 100, where $k = 1$ to 99
+★ Quartile position, where k is 1, 2 or 3: $\dfrac{k(n + 1)}{4}$
+★ Decile position, where k is 1 to 9: $\dfrac{k(n + 1)}{10}$
+★ Percentile position, where k is 1 to 99: $\dfrac{k(n + 1)}{100}$
 ⚙ Step 3: if the position is a whole number, take that value.
 ⚙ Step 4: if the position has a decimal, interpolate: value = (value at whole part) + (decimal part) × (next value - value at whole part).
 EASIER: A position of 2.6 means "start at the 2nd value and go 60 percent of the way to the 3rd value."
 
 EXAMPLE: QUARTILES, DECILES, AND PERCENTILES OF AN ODD SET
 Data: 3, 5, 2, 7, 6, 4, 9. Sorted: 2, 3, 4, 5, 6, 7, 9. Here $n = 7$, so $n + 1 = 8$.
-⚙ $Q_{1}$ position = $\dfrac{1(8)}{4} = 2$, so $Q_{1}$ is the 2nd value, 3. 25 percent of the data are below 3.
-⚙ $Q_{3}$ position = $\dfrac{3(8)}{4} = 6$, so $Q_{3}$ is the 6th value, 7. 75 percent of the data are below 7.
-⚙ $D_{2}$ position = $\dfrac{2(8)}{10} = 1.6$, so $D_{2} = 2 + 0.6(3 - 2) = 2.6$. 20 percent of the data are below 2.6.
-⚙ $D_{7}$ position = $\dfrac{7(8)}{10} = 5.6$, so $D_{7} = 6 + 0.6(7 - 6) = 6.6$. 70 percent of the data are below 6.6.
-⚙ $P_{32}$ position = $\dfrac{32(8)}{100} = 2.56$, so $P_{32} = 3 + 0.56(4 - 3) = 3.56$. 32 percent of the data are below 3.56.
-⚙ $P_{85}$ position = $\dfrac{85(8)}{100} = 6.8$, so $P_{85} = 7 + 0.8(9 - 7) = 8.6$. 85 percent of the data are below 8.6.
+⚙ $Q_{1}$ position: $\dfrac{1(8)}{4} = 2$. So $Q_{1}$ is the 2nd value, 3. 25 percent of the data are below 3.
+⚙ $Q_{3}$ position: $\dfrac{3(8)}{4} = 6$. So $Q_{3}$ is the 6th value, 7. 75 percent of the data are below 7.
+⚙ $D_{2}$ position: $\dfrac{2(8)}{10} = 1.6$, so $D_{2} = 2 + 0.6(3 - 2) = 2.6$. 20 percent of the data are below 2.6.
+⚙ $D_{7}$ position: $\dfrac{7(8)}{10} = 5.6$, so $D_{7} = 6 + 0.6(7 - 6) = 6.6$. 70 percent of the data are below 6.6.
+⚙ $P_{32}$ position: $\dfrac{32(8)}{100} = 2.56$, so $P_{32} = 3 + 0.56(4 - 3) = 3.56$. 32 percent of the data are below 3.56.
+⚙ $P_{85}$ position: $\dfrac{85(8)}{100} = 6.8$, so $P_{85} = 7 + 0.8(9 - 7) = 8.6$. 85 percent of the data are below 8.6.
 
 EXAMPLE: QUARTILES, DECILES, AND PERCENTILES OF AN EVEN SET
 Data: 3, 5, 2, 7, 6, 4, 9, 1. Sorted: 1, 2, 3, 4, 5, 6, 7, 9. Here $n = 8$, so $n + 1 = 9$.
-⚙ $Q_{1}$ position = $\dfrac{1(9)}{4} = 2.25$, so $Q_{1} = 2 + 0.25(3 - 2) = 2.25$.
-⚙ $Q_{3}$ position = $\dfrac{3(9)}{4} = 6.75$, so $Q_{3} = 6 + 0.75(7 - 6) = 6.75$.
-⚙ $D_{2}$ position = $\dfrac{2(9)}{10} = 1.8$, so $D_{2} = 1 + 0.8(2 - 1) = 1.8$.
-⚙ $D_{7}$ position = $\dfrac{7(9)}{10} = 6.3$, so $D_{7} = 6 + 0.3(7 - 6) = 6.3$.
-⚙ $P_{32}$ position = $\dfrac{32(9)}{100} = 2.88$, so $P_{32} = 2 + 0.88(3 - 2) = 2.88$.
-⚙ $P_{85}$ position = $\dfrac{85(9)}{100} = 7.65$, so $P_{85} = 7 + 0.65(9 - 7) = 8.3$. 85 percent of the data are below 8.3.
+⚙ $Q_{1}$ position: $\dfrac{1(9)}{4} = 2.25$, so $Q_{1} = 2 + 0.25(3 - 2) = 2.25$.
+⚙ $Q_{3}$ position: $\dfrac{3(9)}{4} = 6.75$, so $Q_{3} = 6 + 0.75(7 - 6) = 6.75$.
+⚙ $D_{2}$ position: $\dfrac{2(9)}{10} = 1.8$, so $D_{2} = 1 + 0.8(2 - 1) = 1.8$.
+⚙ $D_{7}$ position: $\dfrac{7(9)}{10} = 6.3$, so $D_{7} = 6 + 0.3(7 - 6) = 6.3$.
+⚙ $P_{32}$ position: $\dfrac{32(9)}{100} = 2.88$, so $P_{32} = 2 + 0.88(3 - 2) = 2.88$.
+⚙ $P_{85}$ position: $\dfrac{85(9)}{100} = 7.65$, so $P_{85} = 7 + 0.65(9 - 7) = 8.3$. 85 percent of the data are below 8.3.
 Note: the 7.65 in $P_{85}$ is the position, not the value. The 7th value is 7 and the 8th is 9, so the value is 8.3.
 
 PERCENTILE RANK
-★ Percentile rank of x $= \dfrac{(\text{number of values below } x) + 0.5}{\text{total number of values}} × 100\%$
+★ Percentile rank of x, where B is the number of values below x and N is the total number of values: $\text{PR} = \dfrac{B + 0.5}{N} × 100\%$
 EASIER: Count the values below x, add 0.5, divide by how many values there are, then turn it into a percent.
 
 EXAMPLE: PERCENTILE RANK OF A SCORE
@@ -216,7 +216,7 @@ For grouped data, the range is the upper limit of the highest interval minus the
 ⚙ The larger the range, the more dispersed the observations.
 ⚙ The range uses only the lowest and highest values.
 ⚙ The range is useful for showing the spread in a data set and comparing the spread of similar data sets.
-⚙ Figure 1: semester 1 range = $6 - 4 = 2$. Semester 2 range = $7 - 3 = 4$.
+⚙ Figure 1, semester 1 range: $6 - 4 = 2$. Semester 2 range: $7 - 3 = 4$.
 
 EXAMPLE: COMPARING SPREAD WITH THE RANGE
 Table 1 shows marks of 14 students (A to N).
@@ -229,7 +229,7 @@ The slide reads the lowest coursework mark as 27 and the highest exam mark as 45
 
 OUTLIERS AND THE RANGE
 Since the range uses only the two extreme values, one outlier can make it misleading.
-⚙ If one student got 0 for coursework, the coursework range becomes $48 - 0 = 48$, which does not describe the rest of the class.
+⚙ If one student got 0 for coursework, the range jumps to 48: $48 - 0 = 48$. That does not describe the rest of the class.
 To reduce the effect of outliers, the interquartile range is often used instead.
 
 INTERQUARTILE RANGE
@@ -246,7 +246,7 @@ Marks in order: 43, 48, 50, 50, 52, 53, 56, 58, 59, 60, 62, 65, 66, 68, 70, 71, 
 ⚙ Upper quartile: halfway between the 15th and 16th values = $\dfrac{70 + 71}{2} = 70.5$
 ⚙ IQR = $70.5 - 52.5 = 18$
 ⚙ Range = $80 - 43 = 37$
-This example finds the quartiles as the middle of each half of the data. The k(n + 1) / 4 position formula would give slightly different quartiles ($Q_{1} = 52.25$, $Q_{3} = 70.75$), so use the method your teacher asks for.
+This example finds the quartiles as the middle of each half of the data. The k(n + 1) / 4 position formula would give slightly different quartiles: $Q_{1} = 52.25$ and $Q_{3} = 70.75$. Use the method your teacher asks for.
 
 VARIANCE
 ★ Population variance: $\sigma^{2} = \dfrac{\sum x^{2}}{N} - \mu^{2}$
@@ -283,7 +283,7 @@ EXAMPLE: FULL SPREAD ANALYSIS OF SIX SCORES
 Six students in Educ-502 scored 7, 5, 9, 7, 8, and 6.
 ⚙ Mean: $\dfrac{7 + 5 + 9 + 7 + 8 + 6}{6} = \dfrac{42}{6} = 7$
 ⚙ Range: $9 - 5 = 4$
-⚙ Sorted: 5, 6, 7, 7, 8, 9. Lower half 5, 6, 7 has middle 6, so $Q_{1} = 6$. Upper half 7, 8, 9 has middle 8, so $Q_{3} = 8$.
+⚙ Sorted: 5, 6, 7, 7, 8, 9. The lower half 5, 6, 7 has middle 6. The upper half 7, 8, 9 has middle 8. So $Q_{1} = 6$ and $Q_{3} = 8$.
 ⚙ IQR = $8 - 6 = 2$
 ⚙ Squares: 49, 25, 81, 49, 64, 36, so $\sum(x^{2}) = 304$
 ⚙ Population variance: $\sigma^{2} = \dfrac{304}{6} - 7^{2} = 50.67 - 49 = 1.67$

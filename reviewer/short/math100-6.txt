@@ -2,7 +2,7 @@ Module 6 Linear Equations
 Short version for the exam
 
 THE BIG IDEA
-★ An equation has one answer, like $x = 5$. An inequality has a whole range of answers, like "everything below 5".
+★ An equation has one answer, like x is 5. An inequality has a whole range of answers, like "everything below 5".
 ★ Signs: < less than, ≤ less than or equal, > greater than, ≥ greater than or equal.
 
 SOLVING
@@ -21,7 +21,7 @@ WORD PROBLEMS
 ★ "At least" is ≥. "At most" is ≤. "More than" is >. "Less than" is <.
 EXAMPLE: SAVINGS
 ⚙ P3800 in the account, P750 for rent, keep at least P500. How much can be withdrawn?
-⚙ $3800 - 750 - w ≥ 500$, so 2550 ≥ w.
+⚙ $3800 - 750 - w ≥ 500$, so $2550 ≥ w$.
 ★ She can withdraw at most P2550.
 EXAMPLE: PAGES TO TRANSLATE
 ⚙ P15 per page plus P100 per month for 3 months. Goal: at least P1500.
@@ -29,7 +29,7 @@ EXAMPLE: PAGES TO TRANSLATE
 ★ At least 80 pages.
 
 GRAPHING IN TWO VARIABLES
-⚙ Step 1: get y alone ($y = mx + b$ form). Watch for dividing by a negative.
+⚙ Step 1: get y alone, like this: $y = mx + b$. Watch for dividing by a negative.
 ⚙ Step 2: draw the boundary line.
 ★ < or > : dotted line (points on the line don't count).
 ★ ≤ or ≥ : solid line (points on the line count).

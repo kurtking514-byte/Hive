@@ -10,7 +10,7 @@ MEAN, MEDIAN, MODE
 ★ Mean: the average. Add all values, divide by how many.
 ★ Sample mean: $\bar{x} = \dfrac{\sum x}{n}$. Population mean: $\mu = \dfrac{\sum x}{N}$.
 EASIER: Same recipe both times. Only the letters change.
-★ From a frequency table: $\mu = \dfrac{\sum fx}{N}$, where f is how many times value x appears.
+★ From a frequency table: $\mu = \dfrac{\sum fx}{N}$. Here f is how many times value x appears.
 ★ Median: the middle value. 50 percent of scores are on each side.
 ⚙ Sort first. Position = (N + 1) / 2. Even count: average the two middle values.
 ★ Mode: the value that appears most often. Two modes = bimodal. All values equally often = no mode.
@@ -56,7 +56,7 @@ EXAMPLE: POSITION WITH A DECIMAL
 ★ 7.65 is the position, not the answer. The answer is 8.3.
 
 PERCENTILE RANK
-★ Percentile rank of x $= \dfrac{(\text{values below } x) + 0.5}{\text{total values}} × 100\%$
+★ Percentile rank of x, where B is the number of values below x and N is the total number of values: $\text{PR} = \dfrac{B + 0.5}{N} × 100\%$
 ⚙ Scores sorted: 2, 3, 5, 6, 8, 10, 12, 15, 18, 20. Rank of 12?
 ⚙ 6 values are below 12: $\dfrac{6 + 0.5}{10} × 100\% = 65\%$
 Difference: percentile rank goes from a score to a percent. Finding a percentile goes from a percent to a score.
@@ -82,7 +82,7 @@ EXAMPLE: FULL SPREAD OF SIX SCORES
 ⚙ Scores: 7, 5, 9, 7, 8, 6. Mean $= \dfrac{42}{6} = 7$. Range $= 9 - 5 = 4$.
 ⚙ Sorted: 5, 6, 7, 7, 8, 9. $Q_{1} = 6$, $Q_{3} = 8$, IQR $= 2$.
 ⚙ $\sum x^{2} = 304$, so $\sigma^{2} = \dfrac{304}{6} - 49 = 1.67$ and $\sigma = 1.29$
-⚙ Squared deviations add to 10, so $s^{2} = \dfrac{10}{5} = 2$ and $s = 1.41$
+⚙ Squared deviations add to 10. So $s^{2} = \dfrac{10}{5} = 2$ and $s = 1.41$
 ⚙ Sample CV $= \dfrac{1.41}{7} × 100\% = 20.14\%$
 
 WATCH OUT

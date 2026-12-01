@@ -7,7 +7,7 @@ KEY TERMS
 ★ Dependent variable (y): the outcome, which depends on x. It is the predicted score and is plotted on the y-axis.
 ★ Regression line (least squares regression line): the straight line that best fits the points, chosen so the errors between actual and estimated values are as small as possible.
 ★ Least squares method: the method used to find the regression line by minimizing the errors (the differences between actual and estimated y values).
-★ y-intercept (a): the value of y when $x = 0$, where the line crosses the y-axis.
+★ y-intercept (a): the value of y when x is 0, where the line crosses the y-axis.
 ★ Slope (b): how much y changes when x increases by 1.
 ★ Scatter diagram (scatter plot): a graph of the data pairs as points, used to see the relationship between x and y.
 ★ Correlation: a statistical tool that measures whether two or more quantitative variables are related, and if so, how close or significant the relationship is.
@@ -48,9 +48,9 @@ THE REGRESSION EQUATION
 ★ $a = \dfrac{(\sum y)(\sum x^{2}) - (\sum x)(\sum xy)}{N(\sum x^{2}) - (\sum x)^{2}}$
 ★ $b = \dfrac{N(\sum xy) - (\sum x)(\sum y)}{N(\sum x^{2}) - (\sum x)^{2}}$
 EASIER: Both formulas have the same bottom part, $N(\sum x^{2}) - (\sum x)^{2}$, so work it out once and reuse it. Every piece comes from the column totals of your table: $\sum x$, $\sum y$, $\sum x^{2}$, $\sum xy$.
-★ Shortcut for a once b is known: $a = \bar{y} - b\bar{x}$, where $\bar{y} = \frac{\sum y}{N}$ and $\bar{x} = \frac{\sum x}{N}$ are the means of y and x.
+★ Shortcut for a once b is known: $a = \bar{y} - b\bar{x}$. The means of y and x: $\bar{y} = \frac{\sum y}{N}$ and $\bar{x} = \frac{\sum x}{N}$
 ⚙ N is the number of data pairs.
-Some books and videos write the line as $\hat{y} = b_{0} + b_{1} x$. Here $b_{0}$ is the intercept (our a) and $b_{1}$ is the slope (our b).
+Some books and videos write the line like this: $\hat{y} = b_{0} + b_{1} x$. Here $b_{0}$ is the intercept (our a) and $b_{1}$ is the slope (our b).
 Difference: $\sum x^{2}$ means square each x and then add. $(\sum x)^{2}$ means add all the x values and then square the total.
 Difference: $\sum xy$ means multiply each x by its own y and then add. $(\sum x)(\sum y)$ means add each column first and then multiply the two totals.
 
@@ -69,9 +69,9 @@ x: 1, 3, 4, 6, 8, 9, 11, 14. y: 1, 2, 4, 4, 5, 7, 8, 9.
 ⚙ $N = 8$, $\sum x = 56$, $\sum y = 40$, $\sum x^{2} = 524$, $\sum xy = 364$
 ⚙ Denominator: $8(524) - 56^{2} = 4192 - 3136 = 1056$
 ⚙ a numerator: $(40)(524) - (56)(364) = 20960 - 20384 = 576$
-⚙ $a = \dfrac{576}{1056} = 0.5454$... which rounds to 0.55
+⚙ $a = \dfrac{576}{1056} = 0.5454\ldots$, which rounds to 0.55
 ⚙ b numerator: $8(364) - (56)(40) = 2912 - 2240 = 672$
-⚙ $b = \dfrac{672}{1056} = 0.6363$... which rounds to 0.64
+⚙ $b = \dfrac{672}{1056} = 0.6363\ldots$, which rounds to 0.64
 ⚙ Check with the shortcut: $\bar{x} = \dfrac{56}{8} = 7$, $\bar{y} = \dfrac{40}{8} = 5$, $a = 5 - 0.6364(7) = 5 - 4.4545 = 0.5455$
 ★ Regression equation: $y = 0.55 + 0.64x$
 ⚙ Predict $x = 0$: $y = 0.55 + 0.64(0) = 0.55$
@@ -92,7 +92,7 @@ x: 1, 3, 4, 6. y: 3, 7, 9, 13.
 ⚙ Predict $x = 1$: $y = 1 + 2(1) = 3$
 ⚙ Predict $x = 3$: $y = 1 + 2(3) = 7$
 ⚙ Predict $x = 16$: $y = 1 + 2(16) = 33$
-Added example: every data point fits this line exactly (for example $x = 4$ gives $1 + 8 = 9$), so the correlation here is perfect, $r = 1$.
+Added example: every data point fits this line exactly. When x is 4: $1 + 8 = 9$. So the correlation here is perfect: $r = 1$
 
 EXAMPLE: REGRESSION LINE FROM THE VIDEO
 x: 1, 3, 10, 16, 26, 36. y: 42, 50, 75, 100, 150, 200. The video uses x as the age of a cow and y as its weight.
@@ -107,16 +107,16 @@ x: 1, 3, 10, 16, 26, 36. y: 42, 50, 75, 100, 150, 200. The video uses x as the a
 ⚙ Check with the a formula: $a = \dfrac{(617)(2338) - (92)(13642)}{5564} = \dfrac{1442546 - 1255064}{5564} = \dfrac{187482}{5564} = 33.6955$
 ★ Regression equation: $y = 33.70 + 4.51x$
 ⚙ Predict $x = 12$: $y = 33.6955 + 4.5090(12) = 33.6955 + 54.108 = 87.80$
-The video rounds $\bar{x}$ to 15.3 and gets $a = 33.83$ and a prediction of 87.95. Without that early rounding, $a = 33.70$ and the prediction is 87.80. Round only at the end.
+The video rounds $\bar{x}$ to 15.3, so it gets 33.83 for a and a prediction of 87.95. Without that early rounding, a is 33.70 and the prediction is 87.80. Round only at the end.
 
 CORRELATION
 ★ Correlation describes the degree of relationship between two sets of variables.
 ★ The strength of a correlation is measured by r.
-⚙ $r = 1$: maximum (perfect) positive correlation.
-⚙ $r = -1$: maximum (perfect) negative correlation.
-⚙ $r = 0$: zero correlation, meaning no linear relationship.
-★ A value of $r = 0$ does not always mean there is no correlation; there could be a nonlinear (curved) relationship.
-Scatter plot examples on the slide: perfect positive $(r = 1.0)$, strong positive $(r = 0.80)$, zero $(r = 0)$, perfect negative $(r = -1.0)$, moderate negative $(r = -0.43)$, and strong correlation with an outlier $(r = 0.71)$.
+⚙ Maximum (perfect) positive correlation: $r = 1$
+⚙ Maximum (perfect) negative correlation: $r = -1$
+⚙ Zero correlation, meaning no linear relationship: $r = 0$
+★ An r of 0 does not always mean there is no correlation. There could be a nonlinear (curved) relationship.
+Scatter plot examples on the slide. Perfect positive: $r = 1.0$. Strong positive: $r = 0.80$. Zero: $r = 0$. Perfect negative: $r = -1.0$. Moderate negative: $r = -0.43$. Strong, with an outlier: $r = 0.71$.
 Added example: the sign of r shows direction (positive or negative) and the size of r, ignoring the sign, shows strength.
 
 INTERPRETING R (SEVILLA, 1994)
@@ -133,7 +133,7 @@ PEARSON PRODUCT MOMENT CORRELATION
 ⚙ It is one of the most widely used correlation measures.
 ⚙ It is a parametric test: it assumes the sample comes from a normally distributed population.
 ⚙ It is used when the data are at the interval or ratio level of measurement.
-★ $r = \dfrac{N(\sum xy) - (\sum x)(\sum y)}{\sqrt{[N(\sum x^{2}) - (\sum x)^{2}]\,[N(\sum y^{2}) - (\sum y)^{2}]}}$
+★ Pearson r: $r = \dfrac{N(\sum xy) - (\sum x)(\sum y)}{\sqrt{X \cdot Y}}$. The x part: $X = N(\sum x^{2}) - (\sum x)^{2}$. The y part: $Y = N(\sum y^{2}) - (\sum y)^{2}$.
 EASIER: The top is the same as the top of b. The bottom has two brackets: the x part (same as the bottom of b) and the y part (the same thing done with y). Multiply the two parts, take the square root, then divide.
 ⚙ N is the number of data pairs, and x and y are the individual data.
 ⚙ Pay close attention to the difference between $\sum xy$ and $(\sum x)(\sum y)$. Tabulate the calculation.
@@ -156,7 +156,7 @@ Ten students' grades. Algebra (x): 85, 79, 83, 88, 76, 81, 87, 77, 90, 95. Calcu
 ⚙ y part: $10(64478) - 802^{2} = 644780 - 643204 = 1576$
 ⚙ Denominator: $\sqrt{3309 \times 1576} = \sqrt{5214984} = 2283.63$
 ⚙ $r = \dfrac{2018}{2283.63} = 0.8837$
-★ $r = 0.8837$, a very significant correlation between grades in Algebra and Calculus.
+★ A very significant correlation between grades in Algebra and Calculus: $r = 0.8837$
 
 EXAMPLE: HEIGHTS OF FATHERS AND ELDEST SONS
 Heights in inches of 12 fathers (x) and their eldest sons (y).
@@ -168,7 +168,7 @@ Heights in inches of 12 fathers (x) and their eldest sons (y).
 ⚙ y part: $12(54849) - 811^{2} = 658188 - 657721 = 467$
 ⚙ Denominator: $\sqrt{1016 \times 467} = \sqrt{474472} = 688.82$
 ⚙ $r = \dfrac{484}{688.82} = 0.7027$, about 0.7
-★ $r = 0.70$, a significant correlation between the height of the father and the height of the eldest son.
+★ A significant correlation between the height of the father and the height of the eldest son: $r = 0.70$
 Generally, the taller the father, the taller the son.
 
 EXAMPLE: INTELLIGENCE TEST SCORES AND MATH GRADES
@@ -181,7 +181,7 @@ Twelve freshmen. Find r, the regression line, and interpret.
 ⚙ x part: $12(44475) - 725^{2} = 533700 - 525625 = 8075$
 ⚙ y part: $12(85905) - 1011^{2} = 1030860 - 1022121 = 8739$
 ⚙ $r = \dfrac{7245}{\sqrt{8075 \times 8739}} = \dfrac{7245}{\sqrt{70567425}} = \dfrac{7245}{8400.44} = 0.86$
-★ $r = 0.86$, a very significant relationship between intelligence test scores and math performance.
+★ A very significant relationship between intelligence test scores and math performance: $r = 0.86$
 ⚙ $b = \dfrac{7245}{8075} = 0.8972$, about 0.90
 ⚙ $a = \dfrac{(1011)(44475) - (725)(61685)}{8075} = \dfrac{44964225 - 44721625}{8075} = \dfrac{242600}{8075} = 30.04$
 ⚙ Check: $\bar{x} = \dfrac{725}{12} = 60.42$, $\bar{y} = \dfrac{1011}{12} = 84.25$, and $84.25 - 0.8972(60.42) = 30.04$
@@ -190,12 +190,12 @@ The slide asks for this equation but does not show it; the answer above was comp
 
 USING THE CASIO FX-991EX OR FX-570EX (CLASSWIZ)
 ⚙ Step 1: press MENU, then 6 for Statistics.
-⚙ Step 2: choose 2 for $y = a + bx$ (linear).
+⚙ Step 2: choose 2, the linear model: $y = a + bx$
 ⚙ Step 3: enter the x column first, going down, then move to the y column and enter the y values.
 ⚙ Step 4: press OPTN, then 4 for Regression Calc.
 ⚙ Step 5: read a, b, and r from the screen and write $y = a + bx$.
 ⚙ If a frequency column appears, you can leave it (it fills in 1 for each row) or turn it off with SHIFT, SETUP, Statistics, Frequency Off.
-In the video's example the calculator gives $y = 380.99 + 3.37x$ and $r = 0.151$, which is close to 0, so there is very little correlation.
+In the video's example the calculator gives: $y = 380.99 + 3.37x$ and $r = 0.151$. That r is close to 0, so there is very little correlation.
 EASIER: The calculator is the fastest way to check a hand computation in an exam, but show the table and formulas if your teacher asks for the solution.
 
 COMMON MISTAKES
@@ -203,7 +203,7 @@ COMMON MISTAKES
 ⚙ Swapping the variables: x must be the independent variable and y the dependent one.
 ⚙ Rounding a, b, or the means too early, which changes the final answer.
 ⚙ Forgetting the square root in the denominator of r.
-⚙ Saying $r = 0$ proves there is no relationship. It only means no linear relationship.
+⚙ Saying an r of 0 proves there is no relationship. It only means no linear relationship.
 ⚙ Treating a negative r as weak. The sign gives direction; the size gives strength.
 ⚙ Using N as the number of individual values instead of the number of pairs.
 
@@ -216,13 +216,13 @@ EXAM TIPS
 ⚙ Pearson r needs interval or ratio data from a normally distributed population.
 
 SELF-TEST
-Q: In $y = a + bx$, what are a and b?
+Q: What are a and b in this line? $y = a + bx$
 ★ a is the y-intercept and b is the slope.
 Q: Using $y = 1 + 2x$, predict y when $x = 10$.
 ★ $y = 1 + 2(10) = 21$.
 Q: What does $r = -1$ mean?
 ★ A perfect negative correlation: as x increases, y decreases exactly along a straight line.
-Q: How is $r = 0.45$ interpreted using Sevilla?
+Q: How is an r of 0.45 interpreted using Sevilla?
 ★ Substantial correlation (0.40 to 0.59).
 Q: Who developed the Pearson product moment correlation coefficient, and when?
 ★ Karl Pearson, about 1900.

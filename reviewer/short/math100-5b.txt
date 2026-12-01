@@ -12,7 +12,7 @@ EASIER: Read the question as "Does x affect y?" In "Is age a factor in driving a
 ★ Positive relationship: x goes up, y goes up (line rises). Negative: x goes up, y goes down (line falls).
 
 THE REGRESSION LINE
-★ $y = a + bx$, where a is the y-intercept (y when $x = 0$) and b is the slope (change in y when x goes up by 1).
+★ $y = a + bx$. Here a is the y-intercept (y when x is 0) and b is the slope (change in y when x goes up by 1).
 ★ Least squares method: picks the line with the smallest errors between actual and predicted y.
 ★ $b = \dfrac{N(\sum xy) - (\sum x)(\sum y)}{N(\sum x^{2}) - (\sum x)^{2}}$
 ★ $a = \dfrac{(\sum y)(\sum x^{2}) - (\sum x)(\sum xy)}{N(\sum x^{2}) - (\sum x)^{2}}$
@@ -37,8 +37,8 @@ EXAMPLE: FOUR PAIRS
 
 CORRELATION (R)
 ★ r is always between −1 and 1.
-⚙ $r = 1$: perfect positive. $r = -1$: perfect negative. $r = 0$: no linear relationship.
-★ $r = 0$ does not prove there is no relationship. It could be curved.
+⚙ Perfect positive: $r = 1$. Perfect negative: $r = -1$. No linear relationship: $r = 0$.
+★ An r of 0 does not prove there is no relationship. It could be curved.
 ★ The sign of r is the direction. The size of r (ignoring the sign) is the strength. A negative r can still be strong.
 
 INTERPRETING R (SEVILLA, 1994)
@@ -53,7 +53,7 @@ EASIER: Each step is 0.20 wide: No, Slight, Substantial, Significant, Very Signi
 PEARSON R
 ★ Pearson product moment correlation coefficient, by Karl Pearson (about 1900).
 ★ Needs interval or ratio data from a normally distributed population.
-★ $r = \dfrac{N(\sum xy) - (\sum x)(\sum y)}{\sqrt{[N(\sum x^{2}) - (\sum x)^{2}]\,[N(\sum y^{2}) - (\sum y)^{2}]}}$
+★ Pearson r: $r = \dfrac{N(\sum xy) - (\sum x)(\sum y)}{\sqrt{X \cdot Y}}$. The x part: $X = N(\sum x^{2}) - (\sum x)^{2}$. The y part: $Y = N(\sum y^{2}) - (\sum y)^{2}$.
 EASIER: The top is the same as the top of b. The bottom: work out the x part and the y part, multiply them, take the square root.
 
 EXAMPLE: ALGEBRA AND CALCULUS GRADES

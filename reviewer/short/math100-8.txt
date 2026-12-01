@@ -11,9 +11,9 @@ MODULAR ARITHMETIC
 ★ A mod answer is never negative.
 
 CONGRUENCE
-★ $x ≡ y \pmod{z}$ when x − y is a multiple of z.
+★ If x − y is a multiple of z, then: $x ≡ y \pmod{z}$
 EASIER: They leave the same remainder when divided by z.
-⚙ $3 ≡ 27 \pmod{12}$, because 27 − 3 = 24 is a multiple of 12.
+⚙ $3 ≡ 27 \pmod{12}$, because $27 − 3 = 24$, a multiple of 12.
 
 CRYPTOGRAPHY TERMS
 ★ Cryptography: the study of methods for sending secret messages.
@@ -30,8 +30,8 @@ CAESAR CIPHER
 EXAMPLE: ENCRYPT HOW (SHIFT 3)
 ⚙ H O W = 7 14 22. Add 3: 10 17 25 = K R Z.
 EXAMPLE: DECRYPT WITH SHIFT 20
-⚙ Q = 16: $(16 - 20) \bmod 26 = -4 \bmod 26 = 22$ = W
-⚙ I = 8: $(8 - 20) \bmod 26 = 14$ = O
+⚙ Q is 16: $(16 - 20) \bmod 26 = -4 \bmod 26 = 22$, which is W.
+⚙ I is 8: $(8 - 20) \bmod 26 = 14$, which is O.
 ★ The full message decodes to WORK SMART NOT WORK HARD.
 
 MULTIPLICATIVE INVERSE
@@ -51,7 +51,7 @@ EXAMPLE: INVERT $C ≡ (5P - 1)$ MOD 7
 ⚙ Multiply by 3 (the inverse of 5): $p ≡ 3(c + 1) \pmod{7}$
 
 CYCLIC CODING
-★ Uses a congruence like $c ≡ (p + 5) \bmod 26$ with the table A = 1, B = 2, ... Z = 26.
+★ Uses the table that numbers A as 1 up to Z as 26, and a congruence such as: $c ≡ (p + 5) \bmod 26$
 ★ Caesar uses A = 0. Cyclic coding uses A = 1. Check which table the problem uses.
 ⚙ $c ≡ (p + 5) \bmod 26$ inverts to $p ≡ (c - 5) \bmod 26$. O = 15 becomes 10 = J.
 ⚙ $c ≡ (3p - 5) \bmod 26$ inverts to $p ≡ 9(c + 5) \bmod 26$. F = 6: 9(11) = 99, 99 mod 26 = 21 = U.
