@@ -1,0 +1,72 @@
+Module 1 Communication Process, Principles, and Ethics
+Short version for the exam
+
+LANGUAGE, DIALECT, ACCENT
+★ Language: a system of communication made of sounds, words, and grammar.
+★ Dialect: a variety of a language tied to a region, social group, or community. Differs in pronunciation, vocabulary, and grammar.
+★ Accent: a distinctive way of pronouncing a language.
+⚙ Filipino dialects: Tagalog, Cebuano, Ilokano, Ilonggo, Bicolano, Waray, Pangasinense, Kapampangan.
+★ Over 7,000 forms of language exist. Languages change over time, and all have grammatical categories.
+★ Language is arbitrary: words mean things because people agree, not because they sound like the thing.
+⚙ Longest English word: pneumonoultramicroscopicsilicovolcanoconiosis.
+
+DEFINITIONS OF COMMUNICATION
+★ John Adair: making contact with another person and being understood.
+★ Newman and Summer: an exchange of ideas, facts, opinions, or emotions.
+★ Louis Allen: a bridge of meaning.
+★ Newstrom and Davis: transfer of information, ideas, feelings, and values from one person to another.
+★ Theo Haimann: passing information and understanding from one person to another.
+★ Communication is dynamic, continuous, complex, irreversible, non-sequential, and unrepeatable.
+★ Communication is more of an art than a science.
+⚙ Five goals: give and get information, get action, persuade, change behavior, ensure understanding.
+
+ELEMENTS
+★ Context: the environment of the interaction.
+⚙ Physical (the place), Psychological (needs and values people bring), Social (relationship), Cultural (learned rules and behaviors).
+★ Sender: the source who encodes the message.
+★ Encoding: turning ideas into symbols like words or pictures.
+★ Message: the idea or information sent. The key element.
+★ Channel: how the message is sent (face to face, phone, text, email).
+★ Decoding: interpreting the message. The first stage of listening.
+★ Receiver: the one who decodes the message.
+★ Feedback: the receiver's response. It completes the process.
+⚙ Process: sender, encoding, message through a channel, decoding, receiver, feedback.
+
+NOISE
+★ Noise: any barrier to a message being sent, received, or understood.
+★ Physical: outside sounds, like traffic honking.
+★ Physiological: a body condition, like being sick or tired.
+★ Semantic: confusing words or sentence structure.
+★ Psychological: thoughts, emotions, or mental state.
+★ Technical: equipment or transmission failure.
+★ Cultural: differences in cultural knowledge, practices, or language.
+
+MODELS
+★ Linear (Shannon and Weaver, 1948): one-way, no immediate feedback. Mass media like TV and radio.
+★ Interactive (Schramm, 1955): two-way, participants take turns as sender and receiver.
+★ Transactional (Barnlund, 1970): simultaneous. Both send and receive at the same time. Elements are interdependent.
+
+THE 7 CS
+★ Completeness: include what the audience needs.
+★ Conciseness: no unnecessary words.
+★ Consideration: think of the audience's needs.
+★ Concreteness: specific details, not vague.
+★ Courtesy: be respectful.
+★ Clearness: easy to understand.
+★ Correctness: accurate information and language.
+
+ETHICS
+★ Ethics: the area of philosophy that judges right and wrong.
+★ Respect your audience. Golden Rule: treat others as you want to be treated.
+★ Weigh consequences. Golden Rule: think before you click and before you speak.
+★ Value truth. Golden Rule: respect the truth.
+★ Use information properly. Misinformation is one of the worst offenses.
+★ Don't falsify. Distorting facts and making things up are both dishonest.
+★ Big Lie Philosophy: the idea that a lie repeated often becomes truth.
+
+WATCH OUT
+⚙ Dialect is a variety. Accent is only pronunciation.
+⚙ Sender encodes, receiver decodes.
+⚙ Message is what is sent. Channel is how.
+⚙ Noise is not only loud sound.
+⚙ Linear is one-way, interactive takes turns, transactional is simultaneous.
