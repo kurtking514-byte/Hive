@@ -414,6 +414,9 @@ code.ic{font:600 .88em ui-monospace,"Cascadia Code",Menlo,Consolas,monospace;bac
   background:rgba(246,235,213,.07);border:1px solid var(--rule)}
 .mrow{display:flex;align-items:baseline;gap:0 10px}
 .mrow .tex{flex:0 1 auto}
+.mrow.stack{flex-wrap:wrap}
+.mrow.stack>.tex{flex:1 0 100%}
+.mrow.stack>.mlead,.mrow.stack>.mtail{max-width:none}
 /* the few words that go with an equation ("so", "Check:", "years") sit beside it, quieter */
 .mlead,.mtail{flex:0 1 auto;max-width:45%;font:600 15px/1.35 var(--font-body);color:var(--soft)}
 .mbox .tex .katex{font-size:1.25em}

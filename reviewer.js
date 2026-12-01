@@ -278,14 +278,14 @@ function notesHtml(text, lesson) {
     if (k === 'sp') { if (!lastSp) h += '<div class="sp"></div>'; lastSp = true; return; }
     lastSp = false;
     if (k === 'h') h += `<h3 class="n-h">${txt(t, false)}</h3>`;
-    else if (k === 'def') h += `<p class="n-def">${txt(t.replace(/^★\s*/, ''))}</p>`;
+    else if (k === 'def') h += `<p class="n-def">${txt(t.replace(/^★\s*/, ''), 'own')}</p>`;
     else if (k === 'prac') {
       /* spaces after "⚙ " are code indentation (Python blocks, nested tags), so keep them visible */
       const ind = (t.match(/^⚙ ( +)/) || ['', ''])[1].length;
-      h += `<p class="n-prac">${ind ? `<span class="ind" style="width:${ind / 2}em"></span>` : ''}${txt(t.replace(/^⚙\s*/, ''))}</p>`;
+      h += `<p class="n-prac">${ind ? `<span class="ind" style="width:${ind / 2}em"></span>` : ''}${txt(t.replace(/^⚙\s*/, ''), 'own')}</p>`;
     }
-    else if (k === 'easy') h += `<p class="n-easy"><b>Easier:</b> ${txt(t.replace(/^EASIER:\s*/i, ''))}</p>`;
-    else h += `<p>${txt(t)}</p>`;
+    else if (k === 'easy') h += `<p class="n-easy"><b>Easier:</b> ${txt(t.replace(/^EASIER:\s*/i, ''), 'own')}</p>`;
+    else h += `<p>${txt(t, 'own')}</p>`;
   });
   return `<article class="notes">${h}</article>` +
     (lesson.quiz ? `<a class="primary hand doodle btn-block" href="#/s/${encodeURIComponent(lesson.subject)}/${encodeURIComponent(lesson.id)}/quiz">Take the quiz</a>` : '');
@@ -329,7 +329,7 @@ const MATH = /\$([^\s$](?:[^$\n]*?[^\s$])?)\$(?!\d)/g;
    lined up on the = signs. Only = ≡ ≈ outside braces and \left...\right count, and short
    chains (like 11 = 10 + 1 = 11) stay on one line. */
 const REL = /^(?:=|≡|≈|\\equiv(?![a-zA-Z])|\\approx(?![a-zA-Z]))/;
-function mathSteps(src) {
+function relParts(src) {   // the pieces between the = signs that are not inside braces
   if (/\\begin|\\\\/.test(src)) return null;
   const parts = []; let depth = 0, last = 0;
   for (let i = 0; i < src.length; i++) {
@@ -344,18 +344,30 @@ function mathSteps(src) {
     else if (src[i] === '}') depth--;
   }
   parts.push(src.slice(last).trim());
-  if (parts.length < 3 || !parts[0]) return null;
+  return parts;
+}
+function mathSteps(src) {
+  const parts = relParts(src);
+  if (!parts || parts.length < 3 || !parts[0]) return null;
   const shown = src.replace(/\\[a-zA-Z]+/g, '').replace(/[{}^_\s]/g, '').length;
   if (shown < 22) return null;
   /* fractions get a little air between the steps so they don't touch */
   const gap = /\\d?frac/.test(src) ? ' \\\\[6pt] &' : ' \\\\[2pt] &';
   return `\\begin{aligned}${parts[0]} &${parts.slice(1).join(gap)}\\end{aligned}`;
 }
+/* the same equation stacked tighter, for when it is too long for a phone even at its smallest:
+   the left side on a line of its own, then each "= ..." step on the lines below it */
+function tallSteps(src) {
+  const parts = relParts(src);
+  if (!parts || parts.length < 2 || !parts[0]) return null;
+  const gap = /\\d?frac/.test(src) ? ' \\\\[6pt] &\\quad ' : ' \\\\[2pt] &\\quad ';
+  return `\\begin{aligned}&${parts[0]}${gap}${parts.slice(1).join(gap)}\\end{aligned}`;
+}
 /* An equation (it has = ≡ < ≤ and so on) is a statement of its own, so it gets its own space
-   below the words instead of sitting inside the sentence. In quizzes ('own') every equation does;
-   in notes, one that ends the line does. Plain values like $1011_{2}$ or $x^{2}$ stay in the
-   sentence like words. A quiz line holding only math ("What is the sum?\n$1011_{2} + 110_{2}$")
-   gets its own space too. Equations next to each other share one box, one per row. */
+   below the words instead of sitting inside the sentence. In notes and quizzes ('own') every
+   equation does; elsewhere only one that ends the line does. Plain values like $1011_{2}$ or
+   $x^{2}$ stay in the sentence like words. A line holding only math ("What is the sum?\n$1011_{2}
+   + 110_{2}$") gets its own space too. Equations next to each other share one box, one per row. */
 const RELATION = /[=≡≈≠<>≤≥]|\\(?:neq?|leq?|geq?|lt|gt|equiv|approx)(?![a-zA-Z])/;
 function withMath(s, fmt, stack = true) {
   s = String(s ?? '').replace(/\r\n?/g, '\n');
@@ -371,7 +383,7 @@ function withMath(s, fmt, stack = true) {
     else if (stack && (RELATION.test(src) ? own || endsLine : own && alone)) { src = '\\displaystyle ' + src; big = true; }
     /* a fraction that ends the line gets a line of its own, drawn full size */
     else if (endsLine && (stack ? /\\d?frac/ : /\\dfrac/).test(src)) { src = '\\displaystyle ' + src; big = true; }
-    parts.push(s.slice(i, m.index), { src, big }); i = end;
+    parts.push(s.slice(i, m.index), { src, big, alt: big && tallSteps(m[1]) }); i = end;
   }
   parts.push(s.slice(i));
   /* A boxed equation takes the few words around it into its row, so they don't sit alone on a
@@ -381,17 +393,22 @@ function withMath(s, fmt, stack = true) {
     const p = parts[k]; if (!p.big) continue;
     const before = parts[k - 1].replace(/[^\S\n]+$/, ''), sentence = k === 1 || parts[k - 2].big;
     const lm = before.match(/(?:^|[.!?]\s+|\n)([^.!?\n]*)$/), lead = lm && lm[1].replace(/^[\s,;:]+/, '');
-    if (lead && (lm.index > 0 || sentence) && lead.length <= 24 && lead.split(' ').length <= 4) {
+    if (lead && (lm[0] !== lm[1] || sentence) && lead.length <= 24 && lead.split(' ').length <= 4) {
       parts[k - 1] = before.slice(0, before.length - lm[1].length);
       if (!/^and$/i.test(lead)) p.lead = lead;
     }
-    const tm = parts[k + 1].match(/^[^\S\n]*,?[^\S\n]*([^.!?\n,;:]{1,24}?[.!?])(?=\s|$)/);
-    if (tm && tm[1].split(' ').length <= 3) { p.tail = tm[1].replace(/\.$/, ''); parts[k + 1] = parts[k + 1].slice(tm[0].length); }
+    const tm = parts[k + 1].match(/^[^\S\n]*[,:]?[^\S\n]*([^.!?\n,;:]{1,24}?[.!?])(?=\s|$)/);
+    if (tm && tm[1].split(' ').length <= 3) { p.tail = tm[1].replace(/\.$/, ''); parts[k + 1] = parts[k + 1].slice(tm[0].length); continue; }
+    /* or the short rest of its line, like "pixels", ", about 0.7" or ": dotted line, shade above" */
+    const em = parts[k + 1].match(/^[^\S\n]*[,:]?[^\S\n]*([^\n]*?)\.?[^\S\n]*(?=\n|$)/), t = em && em[1];
+    if (t && (k + 2 === parts.length || parts[k + 1].includes('\n')) && t.length <= 30 && t.split(' ').length <= 4 && !/[.!?;:]\s/.test(t)) {
+      p.tail = t; parts[k + 1] = parts[k + 1].slice(em[0].length);
+    }
   }
   let out = '', box = false;
   parts.forEach((p, k) => {
     if (typeof p === 'object') {
-      const tex = `<span class="tex${p.big ? ' big' : ''}">${esc(p.src)}</span>`;
+      const tex = `<span class="tex${p.big ? ' big' : ''}"${p.alt ? ` data-alt="${esc(p.alt)}"` : ''}>${esc(p.src)}</span>`;
       if (!p.big) { if (box) { out += '</span>'; box = false; } out += tex; return; }
       if (!box) { out += '<span class="mbox">'; box = true; }
       out += `<span class="mrow">${p.lead ? `<span class="mlead">${fmt(p.lead)}</span>` : ''}${tex}${
@@ -425,8 +442,8 @@ function loadKatex() {
 async function renderMath(box) {
   const els = box.querySelectorAll('.tex:not(.done)'); if (!els.length) return;
   try {
-    const k = await loadKatex();
-    els.forEach(el => { try { k.render(el.textContent, el, { throwOnError: false, strict: false }); } catch (e) {} el.classList.add('done'); });
+    const lib = await loadKatex(), draw = (el, src) => { try { lib.render(src, el, { throwOnError: false, strict: false }); } catch (e) {} };
+    els.forEach(el => { draw(el, el.textContent); el.classList.add('done'); });
     /* a formula too wide for a phone gets its own line that scrolls sideways (measured once the math fonts are in) */
     const inner = e => { const s = getComputedStyle(e); return e.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight); };
     const fit = () => {
@@ -437,11 +454,27 @@ async function renderMath(box) {
           /* a boxed equation can use the box's whole column, less the words beside it in its row
              (the box hugs its content, so the equation's own width says nothing about the room) */
           const b = getComputedStyle(mbox), row = el.parentElement;
-          const room = inner(mbox.parentElement) - parseFloat(b.paddingLeft) - parseFloat(b.paddingRight) - parseFloat(b.borderLeftWidth) * 2
-            - [...row.children].reduce((w, c) => c === el ? w : w + c.getBoundingClientRect().width + 10, 0);
-          const w = k.getBoundingClientRect().width;
-          /* shrink it a little to fit when that's enough; past that it scrolls */
-          if (w > room) el.style.fontSize = Math.max(0.72, room / w * 0.98).toFixed(3) + 'em';
+          const col = inner(mbox.parentElement) - parseFloat(b.paddingLeft) - parseFloat(b.paddingRight) - parseFloat(b.borderLeftWidth) * 2;
+          const beside = () => row.classList.contains('stack') ? 0 :
+            [...row.children].reduce((w, c) => c === el ? w : w + c.getBoundingClientRect().width + 10, 0);
+          /* shrink it a little to fit when that's enough (true when it fits) */
+          const shrink = (min = 0.72) => {
+            el.style.fontSize = '';
+            const w = el.querySelector('.katex').getBoundingClientRect().width, room = col - beside();
+            if (w > room) el.style.fontSize = Math.max(min, room / w * 0.98).toFixed(3) + 'em';
+            /* the words beside it can take back room once it shrinks, so check again */
+            for (let s = parseFloat(el.style.fontSize) || 1, i = 0; i < 3 && s > min && el.scrollWidth > el.clientWidth + 4; i++) {
+              s = Math.max(min, s * el.clientWidth / el.scrollWidth * 0.98);
+              el.style.fontSize = s.toFixed(3) + 'em';
+            }
+            return el.scrollWidth <= el.clientWidth + 4;
+          };
+          if (shrink()) return;
+          /* too long even at its smallest: break it into steps, one per line, */
+          if (el.dataset.alt) { draw(el, el.dataset.alt); delete el.dataset.alt; if (shrink()) return; }
+          /* then move the words beside it above and below it, then let it get a bit smaller (past that it scrolls) */
+          if (row.children.length > 1 && !row.classList.contains('stack')) { row.classList.add('stack'); if (shrink()) return; }
+          shrink(0.62);
           return;
         }
         /* inline math never splits across two lines, so one too long for the line gets its own */
