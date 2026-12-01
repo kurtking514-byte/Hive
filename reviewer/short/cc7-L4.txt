@@ -1,0 +1,41 @@
+Lecture 4 Human Errors
+Short version for the exam
+
+HUMAN VS COMPUTER
+★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.
+★ Computers: less than 100 years old, reliable, consistent, based on math.
+★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.
+★ Computer computation: fast, precise, not fault tolerant.
+
+THE CONCEPT OF ERROR
+★ The common computer view: the computer got information it couldn't process, so the human gets blamed.
+★ Better view: human and machine cooperate. The job is to finish the task, not assign blame.
+
+SLIPS VS MISTAKES
+★ Slips come from automatic behavior (autopilot).
+★ Mistakes come from conscious deliberation (choosing the wrong goal).
+⚙ Six slips: capture, description, data-driven, association activation, loss of activation, mode errors.
+
+THE SLIPS
+★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.
+★ Description error: the right action on the wrong object.
+★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.
+★ Loss-of-activation error: forgetting what you meant to do.
+★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.
+★ Freudian slip: a verbal or memory slip that reveals the subconscious.
+
+MISTAKES
+★ Mistake: choosing an inappropriate goal. A poor decision, misjudging a situation, or missing factors.
+⚙ Messy human thinking also brings creativity, discovery, and robust behavior.
+
+FAILURE TO DETECT PROBLEMS
+★ Users are unreliable at spotting their own errors.
+★ Relevance bias: looking for evidence that confirms what you think.
+★ Partial explanation: accepting a rough match between what you expect and what you see.
+★ Overlap of model and world: the user's mental model is only partly right.
+
+WATCH OUT
+⚙ Slip is automatic. Mistake is deliberate.
+⚙ CAPS LOCK password is a mode error.
+⚙ Same prefix phone number is a capture error.
+⚙ Forgetting to do something is loss of activation.

@@ -1,0 +1,61 @@
+Unit 1 Introduction to Human Computer Interaction
+Short version for the exam
+
+WHAT IS HCI
+★ HCI (Human Computer Interaction): a multidisciplinary field about designing computer technology and how humans and computers interact.
+★ It covers the physical, psychological, and theoretical sides of interaction.
+★ Second definition: optimizing how users and computers interact by designing interfaces that meet users' needs.
+★ Misconception: HCI is only physical interaction. Fact: it covers all interactions between humans and digital devices.
+
+HISTORY
+★ HCI emerged in the 1980s, when personal computers spread to homes and offices.
+⚙ It started with video games, word processors, and numerical units.
+⚙ Then came the internet, mobile, voice, and IoT, so computing became everywhere.
+⚙ This created a need for more human-like interaction, bringing in cognitive engineering, linguistics, and neuroscience.
+★ Today HCI designs, builds, and evaluates interfaces for better user experience. It includes UI design, user-centered design, and UX design.
+
+INTERACTION MODES
+★ Cognitive Interaction branches into five modes: Sight, Touch, Hearing, Voice, Spatial.
+⚙ Interaction I (classic): mouse, keyboard, touch screen in. Monitor, speakers, vibration out.
+⚙ Interaction II (natural): voice, body movement, gesture and face in. Speakers, sensors, screen out.
+
+WHY HCI
+★ Design errors still happen today.
+⚙ Causes: focusing only on whether it works, a concept that's too "cool", hard-to-use functions, too much security, or too much focus on looks.
+⚙ Good technology must be suitable for the task, easy to use, adaptable to the user, give feedback, show info at an understandable pace, and follow software ergonomics.
+★ Useful: does what is required.
+★ Usable: easy and natural, without danger of error.
+★ Used: attractive and engaging, so people want to use it.
+
+FOUR COMPONENTS OF HCI
+★ Human: who the HCI is for (the user or end-user).
+★ Computer: where the HCI is found.
+★ Interaction: what the HCI is.
+★ Context: how the HCI will be formed.
+EASIER: Human is who, Computer is where, Interaction is what, Context is how.
+
+THE HUMAN
+★ Humans have limited capacity to process information, which shapes design.
+⚙ Input and output channels: Visual, Auditory, Haptic, Movement.
+★ Three types of memory: Sensory, Short-term (working), Long-term.
+⚙ Info is processed through reasoning, problem solving, skill acquisition, and error. Emotion affects ability.
+⚙ Users share common abilities but are still individuals.
+
+THE COMPUTER
+★ Each part of the computer affects the user.
+⚙ Elements: input devices, output displays, virtual reality systems, physical controls, sensors, paper input and output, memory, and processing.
+
+THE INTERACTION
+★ Interaction models explain the translation between what the user wants and what the system does.
+★ Ergonomics: the physical side of the interaction and how it affects effectiveness.
+⚙ The interface style shapes the dialog. Social and organizational context affects both user and system.
+
+THE CONTEXT
+★ Context is also known as paradigms: proven strategies for building usable interactive systems.
+⚙ Paradigms moved from timesharing, to WIMP and the web, to ubiquitous and context-aware computing.
+
+WATCH OUT
+⚙ HCI is not just physical interaction.
+⚙ HCI began in the 1980s.
+⚙ Context is the same as paradigms.
+⚙ Useful, Usable, Used are three different things.

@@ -1,0 +1,35 @@
+Lecture 02 Introduction to Designing
+Short version for the exam
+
+FAILURES IN DESIGN
+★ HCI is a complex problem-solving process for creating interactive products and services.
+★ It focuses on how users will interact, and looks at planned usage, target area, resources, cost, and viability.
+⚙ Fail examples: stall doors with big gaps, PUSH signs on pull handles, a "MINIMUM FEAR" typo, a SALE sign reading SASA LELE.
+
+DONALD NORMAN
+★ Donald A. Norman: a cognitive psychologist, author, and lecturer.
+★ He is called the Father of User Experience Design for his work in interaction design and UI/UX.
+★ Norman door: any door that is confusing or hard to use.
+⚙ Test: does the door make sense as you walk up to it?
+★ His fix: six principles of interaction design, based on Human Centered Design.
+
+THE SIX PRINCIPLES
+⚙ Affordances, Signifiers, Constraints, Mappings, Feedback, Conceptual Models.
+★ Affordances: properties of an object that show how it can be used. To afford means to give a clue. A mug handle, a mouse wheel.
+★ Signifiers: signals that show the action needed, like a blinking cursor or a greyed-out button.
+EASIER: The affordance is what can be done. The signifier shows how to do it.
+★ Constraints: limits that guide you by reducing the possible actions.
+⚙ Four kinds: Physical (lock and key), Cultural (chopsticks vs fork and spoon), Semantic (windshield sticker), Logical (shape sorter toy).
+★ Mappings: the relationship between inputs (controls) and outputs (actions). Helped by spatial layout and timing.
+★ Feedback: the system tells the user it's working toward the goal or shows the result, like a loading bar.
+★ Conceptual model: a simplified explanation of how something works. A product can have several.
+
+DISCOVERABILITY
+★ Discoverability (also called visibility): how easily a first-time user can find all the features.
+★ It was added later. It is not one of the original six.
+⚙ Example: a TV remote with 43 baffling buttons.
+
+WATCH OUT
+⚙ There are six original principles. Discoverability is the later add-on.
+⚙ Affordance is the clue in the object. Signifier is the indicator of the action.
+⚙ Know the four constraint types and their examples.

@@ -1,0 +1,64 @@
+Lecture 3 The Human Being
+Short version for the exam
+
+THE HUMAN
+★ User: the central character in HCI. We need to know human capabilities and limits.
+★ The human is modelled as an information processor: input-output channels first, then memory.
+
+SENSES
+★ Perceptual system: sight, hearing, touch, taste, smell. HCI uses only sight, hearing, and touch.
+★ Visual processing: turning a complete image into meaning. Expectations affect what we see.
+⚙ Visual cues: familiarity (for size), depth perception, colour perception.
+★ Reading: perceive the word's pattern, decode it with language, then analyse syntax and meaning.
+⚙ Adults read about 250 words per minute.
+★ Words are recognised by their shape, so all caps slows reading. Avoid all caps for text.
+★ We read whole words, so scrambled middle letters can still be read.
+★ Hearing: 20 Hz to 15 kHz. Less accurate at high frequencies. Hearing can be selective.
+★ Haptic perception (touch): key for feedback. Seeing but not feeling something lowers speed and accuracy.
+
+MEMORY
+★ Three types: sensory buffers, short-term memory, long-term memory.
+⚙ Short-term store lasts 0.5 to 2 seconds. Short-term memory lasts about 20 seconds.
+★ Iconic memory: visual, the image stays briefly after it's gone.
+★ Echoic memory: sound, a brief play-back.
+★ Haptic memory: touch.
+★ Short-term memory: a scratch-pad. Fast but limited to 7 ± 2 chunks.
+EASIER: Group items into chunks so more fit.
+★ Long-term memory: everything we know. Huge capacity, slow access (1/10 second), slow forgetting.
+★ Episodic memory: events in order (what happened to me).
+★ Semantic memory: facts, concepts, and skills (what I know). It comes from episodic memory.
+★ Semantic networks: links between memories (what you think of with "cat").
+★ Frames: slots with fixed, default, or variable info. Dog: legs 4 (fixed), barks (default), size (variable).
+★ Scripts: stereotypical info. Parts: entry conditions, results, props, roles, scenes, tracks.
+★ Production rules: if-then rules. If it's raining, bring an umbrella.
+
+STORING AND FORGETTING
+★ Total time hypothesis: more time spent means more learned.
+★ Distribution of practice: spreading learning over time works best.
+★ Information must be meaningful to be stored. Concrete words are easier to remember than abstract words.
+⚙ Forgetting comes from decay and interference.
+★ Retroactive interference: new info replaces the old.
+★ Proactive inhibition: old memory blocks the new info.
+★ Recall: reproducing info from memory (blank page).
+★ Recognition: knowing you've seen it before (picking from a list).
+
+THINKING
+★ Reasoning: getting new information from what is known.
+★ Deductive: from assertions to a certain conclusion. All blondes are fun, Christy is blonde, so Christy is fun.
+★ Inductive: generalising from cases seen to cases not seen. Every elephant seen has a trunk, so all do.
+★ Abductive: forming a hypothesis to explain something.
+EASIER: Deduction proves, induction generalises, abduction proposes an explanation.
+
+PROBLEM SOLVING
+★ Problem solving: finding a solution to an unfamiliar situation.
+★ Gestalt (German for whole or form): people use past experience, have insights, and restructure the problem. The whole is greater than the sum of its parts.
+⚙ Gestalt weakness: it doesn't explain insight and restructuring.
+★ Problem space theory: problem states, with heuristics to move from the initial state to the goal state. Works best for well-structured problems.
+★ Analogy: transfer what works in a known domain to a new one.
+★ Skill acquisition: remembering bigger and bigger chunks, like chess players. Novices group by surface features, experts by concepts.
+
+WATCH OUT
+⚙ Short-term memory holds 7 ± 2 chunks.
+⚙ Retroactive is new over old. Proactive is old over new.
+⚙ Recall is not recognition.
+⚙ HCI cares about sight, hearing, and touch only.

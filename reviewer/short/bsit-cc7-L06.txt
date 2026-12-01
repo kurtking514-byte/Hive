@@ -1,0 +1,81 @@
+Lecture 6 The Computer
+Short version for the exam
+
+THE ROLE OF COMPUTERS
+★ Interaction is a process of information transfer.
+★ Designers must know devices to match the human's abilities and limits: perception, memory and processing, error, emotions.
+★ Not every user has every device.
+⚙ Parts covered: input and output devices, VR systems, biosensors, memory, processors.
+
+KEYBOARDS
+★ Keyboard: buttons (mechanical levers or electronic switches) for letters, numbers, symbols, and functions.
+★ QWERTY (Sholes keyboard): named after the first 6 letters on the top left.
+⚙ QWERTY may come from early typewriter jams or from making Morse code easier to decode.
+★ QWERTZ (Swiss keyboard): German-speaking countries.
+★ AZERTY: France and Belgium.
+★ DVORAK: ergonomic. Vowels and punctuation on the left, consonants on the right, most used letters in the middle row.
+
+MOUSE
+★ Mouse: a handheld device that controls a cursor in a GUI.
+★ Ambidextrous: fits either hand. The most common type.
+★ Left-handed: built for left-hand-dominant users.
+★ Vertical: taller than wide, held like a handshake to reduce strain.
+
+OTHER INPUT DEVICES
+★ Microphone: turns sound vibrations into electronic signals.
+★ Trackball: roll a ball by hand to move the cursor.
+★ Touchpad: slide a finger on a flat touch surface.
+★ Touchscreen: both input and output.
+★ Game controller: input for games. Can be haptic (vibration). The gamepad is the common one.
+⚙ Other controllers: paddle, steering wheel, touchscreen, motion sensor, light gun, rhythm game controllers.
+★ Scanner: uses a light beam to scan codes, text, or images.
+★ Drawing tablet: turns stylus movement into input. Used for digital art.
+★ Eye tracking: a special camera finds where a person is looking in real time.
+★ Hand tracking: sensors capture hand position, orientation, and speed.
+
+OUTPUT DEVICES
+★ Monitor: shows info as pictures or text. Modern ones use LCD.
+★ TN (Twisted Nematic): oldest, cheapest, high refresh rate, low input lag. Poor colors and viewing angles.
+★ IPS (In-Plane Switching): most accurate colors, widest viewing angles. Costs more.
+★ VA (Vertical Alignment): between TN and IPS. Best contrast. Used in TVs. Slower than TN.
+★ Speakers: make sound from the computer's sound card.
+★ Headphones: ear cups over the head. Earbuds: inside the outer ear canal.
+★ Printer: puts computer output on paper.
+★ 3D printer: a CAM (computer-aided manufacturing) device that builds 3D objects.
+
+VIRTUAL REALITY
+★ Virtual reality: a simulated experience that creates an artificial world you can look around and interact with.
+★ VR uses limited visual and auditory processing but high haptic feedback.
+⚙ VR devices: headset, motion controllers, optical tracking.
+★ VR headset (VR goggles): covers the eyes. Attached to a computer (Valve Index) or self-contained (Oculus Quest 2).
+★ Motion controllers: detect the user's motion. Hand controllers, wired glove, omnidirectional treadmill.
+★ Optical tracking: monitors the user's position with cameras and sensors, from fingers to the whole body.
+
+BIOSENSING
+★ Biosensing: detecting target molecules using principles from living systems. Precise input with little movement.
+★ Biosensor: a device that gives quantitative data using a biological recognition element.
+⚙ Biological recognition elements: enzymes, antibodies, natural receptors, cells.
+★ Brain sensors: control software and machines through brain-computer interface (BCI).
+
+MEMORY
+★ Non-volatile: keeps data when the power is off. HDD, flash memory, SSD, NVMe.
+★ Volatile: only keeps data while powered. RAM.
+★ HDD: magnetic platters. General storage, slower.
+★ Flash memory: electronic memory that can be erased and reprogrammed (USB drives, memory cards, SSDs).
+★ SSD: flash-based, much faster than an HDD.
+★ NVMe: a storage access and transport protocol for flash drives. Fastest response times.
+★ RAM: short-term memory for what the processor needs right now. Much faster than storage.
+
+PROCESSING
+★ Too slow: input is missed or buffered and feedback lags.
+★ Too fast: output flashes by before the user can read it.
+★ CPU: the main chip that executes instructions, millions per second.
+⚙ Limits on processor performance: computation, storage channel, graphics, network.
+
+WATCH OUT
+⚙ A touchscreen is both input and output.
+⚙ QWERTZ is German-speaking. AZERTY is France and Belgium.
+⚙ The ambidextrous mouse is the most common.
+⚙ TN is fastest. VA has the best contrast.
+⚙ NVMe is a protocol, not a disk.
+⚙ RAM is volatile.
