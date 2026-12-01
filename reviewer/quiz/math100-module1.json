@@ -116,7 +116,7 @@
 "Take differences until a row is constant; extend that constant row; work backward by adding; read the next term"
 ],
 "answer": 3,
-"explanation": "For 2, 57, 220, 575, 1230, 2317 the rows reach the constant row 24, 24. Extending it by one 24 and adding upward gives $132 + 24 = 156$, $432 + 156 = 588$, $1087 + 588 = 1675$, and $2317 + 1675 = 3992$. You cannot extend or add before a constant row has been found.",
+"explanation": "For 2, 57, 220, 575, 1230, 2317 the rows reach the constant row 24, 24. Extend it by one 24 and add upward:\n$132 + 24 = 156$\n$432 + 156 = 588$\n$1087 + 588 = 1675$\n$2317 + 1675 = 3992$\nYou cannot extend or add before a constant row has been found.",
 "source": "notes"
 },
 {

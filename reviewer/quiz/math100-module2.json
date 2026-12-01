@@ -308,7 +308,7 @@
 "Check each element of A against B; if all are in B, conclude A is a subset; then compare sizes to decide whether it is proper"
 ],
 "answer": 3,
-"explanation": "Check each element of A one at a time against B. If every one is in B, A is a subset, and only then does a larger B make it a proper subset. For A = {1, 2, 3} and B = {1, 2, 3, 4, 5}, all of A is in B and 5 > 3, so A is a proper subset. Size alone proves nothing: {1, 2, 6} is smaller than {1, 2, 3, 4, 5} but 6 is missing. Checking B against A tests the wrong direction, and a missing element means A is not a subset at all.",
+"explanation": "Check each element of A one at a time against B. If every one is in B, A is a subset, and only then does a larger B make it a proper subset. For A = {1, 2, 3} and B = {1, 2, 3, 4, 5}, all of A is in B and B is larger, so A is a proper subset. Size alone proves nothing: {1, 2, 6} is smaller than {1, 2, 3, 4, 5} but 6 is missing. Checking B against A tests the wrong direction, and a missing element means A is not a subset at all.",
 "source": "notes"
 },
 {
