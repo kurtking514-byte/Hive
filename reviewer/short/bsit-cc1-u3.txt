@@ -1,0 +1,65 @@
+Unit 3 Software and Operating Systems
+Short version for the exam
+
+SOFTWARE
+★ Software: programs and instructions that direct hardware and coordinate computing work.
+★ System software: runs the computer itself and gives shared services to programs (OS, drivers, firmware, utilities).
+★ Application software: helps a person do one task (word processor, browser, video editor, game).
+⚙ A video editor is application software. Its audio driver is system software.
+★ Firmware: software stored in a device that handles basic operation and startup.
+★ Device driver: lets the OS talk to one kind of hardware, like a printer driver.
+★ System utility: a tool to maintain, configure, or protect the computer (file manager, backup tool, process viewer).
+★ A web app may use remote servers, but the browser is still a local application.
+⚙ Photo editor layers: Person chooses Open, Editor requests the file, OS reads it, Storage supplies the bytes.
+
+OPERATING SYSTEM
+★ Operating system: system software that manages hardware and gives common services to programs and users.
+⚙ OS families: Windows, macOS, Linux, Android, iOS.
+⚙ Four core services in order: Processes (RUN), Memory (MEM), Files (FILE), Devices (DEV).
+★ Process: a running instance of a program with its resources and state.
+★ Program file: stored instructions. It stays after the process ends.
+EASIER: A program file is a recipe. A process is someone cooking it right now.
+★ Memory management: the OS hands out working memory.
+★ Process scheduling: the OS decides which tasks get processor time. That's how several apps seem to run at once.
+★ Device management: the OS works with hardware through drivers.
+★ File management: the OS names, organizes, stores, finds, and controls access to files.
+★ User interface: how a person talks to the system. Graphical (click what you see) or command (type commands in a shell).
+★ Kernel: the central part of the OS that manages protected resources.
+★ Apps run in user space with limits. They must ask the OS. Clicking Save asks the OS to write the file.
+★ Permission: a rule that allows or denies an action, like access to the camera or a folder.
+⚙ Opening a saved document: Click Open, App request, OS service, App view.
+⚙ Four things you can observe: Platform (OS), Application, Process, File.
+
+FILES AND FOLDERS
+★ File: a named collection of stored data.
+★ Folder: a container for files and other folders.
+★ File system: the OS method for organizing and finding files and folders.
+★ Path: the written location of a file, like CC1 / Week3 / notes / brief.txt.
+★ Filename: the item's name. Two folders can hold files with the same name.
+★ File extension: a suffix like .txt or .png. It's a clue, not proof of what's inside.
+⚙ Renaming scene.txt to scene.png doesn't make it a picture.
+★ Plain text: characters with no rich formatting.
+★ CSV (comma-separated values): a table stored as plain text. Each line is a row, commas split the columns.
+★ Metadata: data about a file (name, type, size, modified time, location).
+★ Copy makes a second item. Move changes where the one item is.
+★ Version: a state of a file at a point in the work.
+★ Unsaved changes live in working memory. Saving writes them to storage.
+
+LIVE WORKFLOW
+★ Process viewer: lists running processes (Task Manager, Activity Monitor, Linux system monitor).
+★ One app can run several processes. Process names may differ from the app title.
+★ Resource use changes, so one screenshot is just one moment.
+★ Default application: the app the OS picks for a file type.
+★ Association links an extension to an app. The format decides if the app can actually read it.
+★ Software update: a released change to fix defects, improve security, or add features.
+★ Backup: a separate copy kept for recovery.
+★ Cloud file: a remote copy kept in sync. A local copy can exist too.
+⚙ Document edit: Editor holds the edit, OS handles the save, File system updates, File manager shows it.
+⚙ Lab steps: Identify (NAME), Observe (STATE), Locate (PATH), Explain (WHY).
+
+WATCH OUT
+⚙ Closing an app ends the process, not the saved file.
+⚙ Renaming an extension doesn't convert the file.
+⚙ A .csv file stays data even when a spreadsheet opens it.
+⚙ One app isn't always one process.
+⚙ Moving doesn't make a copy.

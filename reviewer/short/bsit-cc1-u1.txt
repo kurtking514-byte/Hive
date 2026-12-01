@@ -1,0 +1,75 @@
+Unit 1 Computing as a System
+Short version for the exam
+
+COMPUTING
+★ Computing: the study and use of computational processes to represent, process, store, communicate, and act on information.
+★ Computing transforms represented data through defined processes. Devices make it possible; systems make it useful.
+★ Computing is not only programming. It also covers devices, networks, security, people, and procedures.
+★ A smartphone is a computing system: it has hardware, software, data, and people and networks outside it.
+⚙ Five recurring actions: Represent, Process, Store, Communicate, Act.
+EASIER: R-P-S-C-A. Turn it into data, work on it, keep it, send it, then do something with it.
+⚙ Tracing a transformation: Observe, Represent, Process, Interpret, Act. Feedback changes the next input.
+
+DATA VS INFORMATION
+★ Data: represented facts, observations, symbols, or measurements a system can store or process.
+★ Information: data that is organized or interpreted so it answers a question or supports an action.
+★ Context (labels, rules, purpose) turns data into information.
+⚙ 97, 92, 85, 90 is data. "Four quiz scores, average 91, mastery achieved" is information.
+
+COMPUTING SYSTEM
+★ Computing system: a set of interacting components that together perform computing functions for a purpose.
+★ The purpose decides the system. The same laptop can be part of a learning system or a banking system.
+★ A working device can still give a failed outcome if the user, rule, data, or workflow is wrong.
+
+THE SIX COMPONENTS
+★ Hardware: tangible parts that input, process, store, output, or communicate data (processor, router, cable).
+★ Software: programs and instructions that direct hardware (firmware, OS, drivers, apps, AI models).
+★ Data: symbols, values, files, records, and signals the system receives, creates, stores, or sends.
+★ People: users, developers, admins, decision-makers, and affected stakeholders. One person can have several roles.
+★ Procedures: rules, steps, and responsibilities for using and maintaining the system (login rules, backup schedules).
+★ Connectivity: links, protocols, and services that let components exchange data (Wi-Fi, USB, Internet).
+EASIER: "Hard Soft Data People Proceed to Connect."
+⚙ Router is Hardware. Password policy is Procedures. Uploaded file is Data. Web browser and ChatGPT are Software.
+
+THE SIX FUNCTIONS
+★ Components are the parts. Functions are what the parts do with data.
+★ Input: data or commands entering a system. It depends on the boundary.
+⚙ A student's file is output of the word processor but input to the LMS submission.
+★ Processing: validating, calculating, sorting, comparing, routing. Not always calculation.
+★ Output: a result delivered to another component or actor. It can be hidden, like a log entry.
+★ Storage: keeps data for later. Memory is short-term, files and databases long-term, backups the safety copy.
+★ Communication: moving data between parts. Sender and receiver must agree on format and protocol.
+★ Feedback: information about a result that changes what happens next, like an error message.
+
+LMS SUBMISSION EXAMPLE
+★ Purpose: deliver the right work to the right activity before the deadline and keep proof.
+⚙ Inputs: file, credentials, course, assignment, submit command.
+⚙ Processes in order: Authenticate, Validate, Associate, Transfer, Record.
+⚙ Outputs: success message, timestamp, receipt, error message.
+⚙ Storage: file, submission record, timestamp, audit log. Without it, nothing can be proven later.
+⚙ Communication chain: Device, Wi-Fi, Internet, LMS service, Storage service. One broken link stops it all.
+
+SYSTEM TERMS
+★ System boundary: the line between what is inside the system and what is outside. Boundaries are choices.
+★ Environment: outside things that affect the system, like electricity, regulation, ISPs, or weather.
+★ Subsystem: a part that is itself a system inside a bigger one (LMS login, grading, notifications).
+★ Interface: a point where two parts exchange data. Not only screens: file formats, protocols, connectors, APIs.
+★ Dependency: something the system needs in order to work.
+★ Constraint: something that limits how the system may work (budget, deadline, bandwidth, policy).
+★ Abstraction: a simple view that hides unneeded detail, like a Save button. The hidden details matter when things fail.
+
+LAYERS
+⚙ L1 Hardware and signals: processors, memory, storage, networks.
+⚙ L2 System software: OS, drivers, runtimes.
+⚙ L3 Applications: task-focused tools and services.
+⚙ L4 People and purpose: goals, decisions, communication.
+⚙ Common anatomy of any system: purpose, components, interactions, outputs, feedback.
+★ A system map shows hidden assumptions, missing actors, and failure points before building.
+★ Recurring concerns: security, privacy, ethics, accessibility, and impact.
+
+WATCH OUT
+⚙ Data and information are not the same.
+⚙ Six components (parts) are not the six functions (what parts do).
+⚙ Dependency is needed to work. Constraint limits how it works.
+⚙ Interfaces are not only screens. Outputs are not always visible.
+⚙ A backup schedule is a Procedure, not Hardware.

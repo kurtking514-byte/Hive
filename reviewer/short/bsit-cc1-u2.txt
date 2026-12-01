@@ -1,0 +1,95 @@
+Unit 2 Hardware and Architecture
+Short version for the exam
+
+HARDWARE
+★ Hardware: the electronic, electrical, and mechanical parts that input, process, store, output, or communicate data.
+★ Architecture: what software can see and use (instruction set, data sizes, addressing, registers).
+★ Organization: how the hardware actually builds the architecture (caches, buses, control signals).
+EASIER: Architecture is the menu. Organization is the kitchen.
+⚙ Five component groups: Input, Memory, Processor, Storage, Output. Interconnects link them.
+★ Memory holds what is active now. Storage keeps it after power is off.
+★ Motherboard: the main board that connects the major parts.
+★ SoC (system on a chip): many parts (CPU, graphics, memory controller) in one chip. Most phones use one.
+
+INSTRUCTIONS
+★ Instruction: a coded command from the processor's instruction set. It names an operation and often its data.
+★ Instructions and data are both bit patterns. What the bits mean depends on context and format.
+★ Operand: the value (or its location) an operation works on.
+
+THE INSTRUCTION CYCLE
+⚙ Fetch: get the next instruction, using the program counter.
+⚙ Decode: the control unit works out the operation and resources needed.
+⚙ Execute: carry out the operation (the ALU adds, compares, and so on).
+⚙ Store (write-back): put the result in a register, memory, or other destination.
+★ The cycle repeats while a program runs. Write-back to a register or RAM is still temporary.
+EASIER: A cook gets the recipe card, reads it, cooks it, then plates it.
+
+PROCESSOR PARTS
+★ Control unit: interprets instructions and directs timing and data movement. The conductor.
+★ ALU (arithmetic logic unit): does math, logic, comparisons, and shifts.
+★ Register: a tiny, very fast storage spot inside the processor.
+★ Program counter: holds the address of the next instruction.
+★ Instruction register: holds the current instruction being worked on.
+EASIER: Program counter is the bookmark. Instruction register is the page you're reading.
+★ Clock: a repeating timing signal, measured in hertz. A 3 GHz clock ticks about 3 billion times a second.
+★ A higher clock rate alone doesn't guarantee a faster computer. Design, memory, workload, and heat matter.
+★ Core: a physical engine that runs an instruction stream.
+★ Hardware thread: an execution context on a core. One core can have several.
+⚙ 8 cores and 16 threads means the OS sees 16 logical processors.
+
+MEMORY HIERARCHY
+⚙ Nearest to farthest: Registers, Cache, RAM, Internal storage, External or remote storage.
+★ Closer is faster and smaller. Farther is bigger and keeps data longer.
+★ Cache: small, fast memory holding copies of things likely needed again soon.
+★ Locality: programs reuse recent and nearby data, which is why cache works.
+★ RAM: main memory for active programs and data.
+★ Storage: nonvolatile, keeps the OS, apps, and files when power is off.
+★ Volatile (needs power, like RAM). Nonvolatile (keeps data, like SSD, HDD, flash).
+⚙ Registers, cache, and RAM are volatile. Storage is nonvolatile.
+★ Capacity: how much it holds. Latency: how long you wait. More capacity is not faster.
+⚙ Decimal: $1\text{ KB} = 10^{3} = 1000$ bytes.
+⚙ Binary: $1\text{ KiB} = 2^{10} = 1024$ bytes.
+EASIER: Each binary step up (KiB, MiB, GiB) multiplies by 1024.
+
+BUSES AND I/O
+★ Bus: lines and rules for moving data, addresses, and control signals between parts.
+★ Address bus: where. Data bus: what value. Control bus: how and when (read, write, timing).
+★ Controller: hardware that manages one device or subsystem (USB, storage, network, memory).
+★ Input device turns actions or signals into data. Output device turns data into something seen or used.
+★ Actuator: an output part that makes physical movement. A touchscreen is both input and output.
+★ Peripheral: a device connected for input, output, storage, or communication.
+★ Connector is the shape. Port is the access point. Interface is the meeting point. Protocol is the rules.
+★ USB Type-A is rectangular, one way in. USB Type-C is smaller and reversible.
+★ Never judge a port's speed, video, or charging from its shape. Check the specs.
+⚙ HDMI and DisplayPort: digital display interfaces. Ethernet: wired network.
+
+STORAGE
+★ HDD: magnetic, spinning platters, moving parts, high capacity, sensitive to shock.
+★ SATA SSD: flash memory, no moving parts, limited by the SATA path.
+★ NVMe SSD: uses the NVMe protocol, usually over PCIe.
+★ NVMe is a protocol, PCIe is an interconnect, M.2 is a form factor.
+⚙ Storage labels: Technology (HDD/SSD), Protocol (SATA/NVMe), Link (SATA/PCIe), Form (2.5-inch/M.2).
+⚙ An M.2 drive can be SATA or NVMe. The shape doesn't tell you.
+
+ACCELERATORS
+★ CPU: general control of varied instructions.
+★ GPU: many similar calculations in parallel (graphics, video, science, some AI).
+★ NPU: specialist for machine-learning inference (using a trained model).
+EASIER: CPU is the manager, GPU is the big team, NPU is the AI specialist.
+
+POWER, HEAT, FORM
+★ Power system: receives, converts, stores, and distributes electricity (charger, battery, regulators).
+★ Cooling: heat spreader spreads, heat sink conducts, fan moves air, firmware controls.
+★ Thermal throttling: the device slows itself down to avoid overheating.
+★ Form factors: desktop (expandable), laptop (portable), mobile (SoC), server (shared workloads).
+★ Embedded system: a computer built into a product for a few fixed jobs. Edge devices process data near where it's made.
+⚙ Safety: disconnect power, don't open batteries, control ESD (static), don't disassemble unless told.
+⚙ Sustainability: repair, reuse, recycle, and erase personal data first.
+⚙ Spec sheet groups: Process (CPU/GPU/NPU), Work (memory), Keep (storage), Connect (ports).
+
+WATCH OUT
+⚙ Core is not a hardware thread.
+⚙ Program counter is the next address. Instruction register is the current instruction.
+⚙ M.2 is a form factor, not a protocol.
+⚙ Capacity is not latency.
+⚙ Write-back is not always permanent.

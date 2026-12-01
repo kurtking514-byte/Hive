@@ -1,0 +1,105 @@
+Unit 4 Data Representation and Number Systems
+Short version for the exam
+
+DATA AND REPRESENTATION
+★ Data: recorded values a system can store, process, or send.
+★ Information: data with enough context to answer a question or support an action.
+★ Representation: the pattern of symbols chosen to stand for a value. Ten can be written 10, 1010, or A.
+★ A bit pattern gets its meaning from its data type, encoding, and context.
+⚙ 01000001 is 65 as an unsigned number and the letter A as ASCII text.
+
+BITS AND BYTES
+★ Bit: a binary digit, 0 or 1.
+★ Nibble: 4 bits. One hex digit is exactly one nibble.
+★ Byte: 8 bits.
+★ With n bits you get $2^{n}$ patterns. Each extra bit doubles them.
+⚙ 1 bit: $2^{1} = 2$ patterns.
+⚙ 4 bits: $2^{4} = 16$ patterns.
+⚙ 8 bits: $2^{8} = 256$ patterns.
+★ The largest unsigned value with n bits is $2^{n} - 1$, so 8 bits go from 0 to 255.
+
+PLACE VALUE
+★ Base: how many digit values a system uses. Decimal 10, binary 2, hex 16.
+★ Positional system: each digit is multiplied by the weight of its position.
+EASIER: The digit says how many. The position says how many of what.
+⚙ 8-bit weights: 128, 64, 32, 16, 8, 4, 2, 1. They add up to 255.
+⚙ Binary to decimal: add the weights that sit under the 1s.
+⚙ 10110110 has 1s under 128, 32, 16, 4, and 2.
+⚙ $128 + 32 + 16 + 4 + 2 = 182$
+⚙ Decimal to binary: subtract the biggest weights that fit, or divide by 2 and read the remainders bottom to top.
+⚙ 65 is 64 + 1, so 65 is 01000001.
+★ MSB: the leftmost bit, biggest weight. LSB: the rightmost bit, weight 1. If the LSB is 1, the number is odd.
+★ Leading zeros don't change the value. 101, 0101, and 00000101 are all 5.
+
+HEXADECIMAL
+★ Hex is base 16: 0 to 9, then A to F. A is 10, B 11, C 12, D 13, E 14, F 15.
+⚙ Two-digit hex to decimal: first digit times 16, plus the second digit.
+⚙ $\mathrm{2D}_{16} = 2 \times 16 + 13 = 45$
+⚙ Binary to hex: group by 4 from the right and pad the left with zeros. 00101101 is 0010 | 1101, which is 2D.
+⚙ Hex to binary: each digit becomes exactly 4 bits. C7 is 1100 0111.
+⚙ Anchors: 00001111 is 0F (15), 01000001 is 41 (65), 11111111 is FF (255).
+
+BIT AND BYTE UNITS
+★ Lowercase b is bit (speeds like Mb/s). Uppercase B is byte (sizes like MB).
+⚙ Bytes to bits: multiply by 8. Bits to bytes: divide by 8.
+⚙ 100 Mb/s is 12.5 MB per second, so a 50 MB file takes 4 seconds.
+★ KB is 1,000 bytes. KiB is 1,024 bytes.
+★ MB is 1,000,000 bytes. MiB is 1,048,576 bytes.
+⚙ A 500 GB drive shows as about 465.66 GiB. No bytes are missing, it's just a different unit.
+
+TEXT
+★ Character: a text element like a letter, digit, or symbol.
+★ Character set: the list of characters a system supports.
+★ Code point: a character's number, written U+ and hex. A is U+0041.
+★ Character encoding: the rule that turns code points into bytes.
+★ ASCII: early code for English letters, digits, and punctuation. 128 codes, 0 to 127. A is 65 (hex 41).
+★ Unicode: gives code points to characters from all writing systems.
+★ UTF-8: a variable-length encoding of Unicode, 1 to 4 bytes per character. ASCII characters still use 1 byte.
+⚙ A is 41 (1 byte). ñ is C3 B1 (2 bytes). The check mark is E2 9C 93 (3 bytes). An emoji is 4 bytes.
+⚙ mañana is 6 characters but 7 bytes.
+
+IMAGES
+★ Pixel: one color point in a raster image.
+★ Raster image: a grid of pixels.
+⚙ Pixel count: $\text{pixels} = \text{width} \times \text{height}$
+⚙ 1920 × 1080 is 2,073,600 pixels.
+★ RGB: an additive model with red, green, and blue channels, each 0 to 255 (8 bits).
+★ 24-bit RGB: 8 bits each for red, green, blue. About 16.7 million colors.
+★ Color depth: the bits used for color per pixel or channel.
+★ Alpha channel: opacity. RGBA uses 32 bits per pixel.
+★ Hex color #RRGGBB: each pair is one channel, always in the order red, green, blue.
+⚙ #FF8000 is RGB 255, 128, 0, which is orange.
+★ Palette: a table of colors that pixels point to by index. k bits give $2^{k}$ colors, so 16 colors need 4 bits.
+⚙ Uncompressed image size:
+⚙ $\text{bits} = \text{width} \times \text{height} \times \text{bits per pixel}$
+⚙ 1920 × 1080 at 24-bit is 6,220,800 bytes (about 6.2 MB). Divide the bits by 8 for bytes.
+
+FORMATS AND COMPRESSION
+★ File format: the structure that tells software how the bytes are organized (PNG, JPEG, WAV, MP3).
+★ Compression: using fewer bits to store or send data.
+★ Lossless: rebuilds the exact original (PNG, text, archives).
+★ Lossy: throws away some detail for a smaller size (JPEG, MP3).
+★ Metadata: data about data (dimensions, capture time, author).
+⚙ Same-size images can have different file sizes because of color depth, compression, content, and metadata.
+
+AUDIO
+★ Sample: one measurement of the signal at one moment.
+★ Sample rate: samples per second, in Hz. 44,100 Hz means 44,100 samples each second.
+★ Audio bit depth: bits per sample. More bits give more levels. 16-bit audio has 65,536 levels.
+★ Channel: one stream of samples. Mono is 1, stereo is 2.
+★ Codec: how media is encoded and decoded. Container: the file that holds the streams and metadata (like MP4).
+⚙ Uncompressed audio size:
+⚙ $\text{bits} = \text{rate} \times \text{depth} \times \text{channels} \times \text{seconds}$
+⚙ 10 seconds of CD stereo (44,100 Hz, 16-bit, 2 channels) is 1,764,000 bytes. Mono is half that.
+
+MEANING
+★ Errors happen when software uses the wrong type, encoding, byte order, or format.
+⚙ Opening a UTF-8 file with the wrong encoding shows ñ as two strange symbols.
+
+WATCH OUT
+⚙ Binary weights start at 1 on the right, not 2.
+⚙ Group bits from the right. Write hex 7 as 0111, not 111.
+⚙ 8 bits give 256 patterns, but the highest value is 255.
+⚙ Mb/s is bits. MB is bytes.
+⚙ Not every UTF-8 character is one byte.
+⚙ In size questions, divide the bits by 8 at the end.
