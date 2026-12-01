@@ -1,0 +1,49 @@
+4 Problem Solving
+Short version for the exam
+
+DEFINITIONS
+★ Problem solving: engaging in a task whose solution method is not known in advance (NCTM, 2000).
+★ Problem: a situation where a person seeks a goal but the way forward is not immediately clear (Marilyn Burns, 2001).
+★ Mathematical problem solving: Problem Based Learning applied to math. Problems may be non-routine, open-ended, and real-life.
+★ Exercise: tests one narrow technique. It can be hard, but the path is always clear.
+★ Problem: can't be solved right away. It's often open-ended, paradoxical, or unsolvable, and needs investigation.
+EASIER: Is the path clear right away? Yes means exercise. No means problem.
+
+POLYA'S FOUR STEPS
+★ George Polya: good problem solvers focus on the structure, not the details.
+⚙ Step 1: Understand the problem (See).
+⚙ Step 2: Devise a plan (Plan).
+⚙ Step 3: Carry out the plan (Do).
+⚙ Step 4: Look back (Check).
+★ See: What is asked? What's given? What units? Can you estimate, restate it, or draw it?
+★ Plan: the plan is called a strategy.
+★ Do: be patient and persistent. If one strategy fails, try another.
+★ Check: does it make sense? Did you answer everything? Is there an easier way?
+
+STRATEGIES
+⚙ Use a variable. Make a drawing or diagram. Look for a pattern. Construct a table.
+⚙ Experiment or identify all possibilities. Guess and check. Work backward.
+⚙ Write an open sentence. Solve a simpler or similar problem. Change your point of view or use logical reasoning.
+
+HEURISTICS
+★ Heuristics (Greek for "find" or "discover"): experience-based techniques like a rule of thumb, educated guess, intuition, or common sense.
+★ A heuristic helps but doesn't guarantee an answer.
+⚙ The 12: search for a pattern, draw a figure, formulate an equivalent problem, modify the problem, choose effective notation, exploit symmetry, divide into cases, work backward, argue by contradiction, pursue parity, consider extreme cases, generalize.
+★ Parity: whether a whole number is even or odd.
+
+LECTURE PROBLEMS
+⚙ Problem 1: 5 minutes late every meeting, 2-hour periods, 234 days.
+⚙ Total minutes late:
+⚙ $5 \cdot 234 = 1170$
+⚙ Periods missed:
+⚙ $1170 / 120 = 9.75$
+⚙ Problem 2: digits 1 to 5 in a plus shape with equal sums across and down. More than one solution (sums 9, 8, 10). The center must be odd.
+⚙ Problem 3: rectangles in a row of 7 boxes.
+⚙ $7 + 6 + 5 + 4 + 3 + 2 + 1 = 28$
+★ For n boxes the count is n(n + 1)/2.
+
+WATCH OUT
+⚙ Hard doesn't mean problem. A hard computation can be an exercise.
+⚙ Convert units: 2 hours is 120 minutes, not 60.
+⚙ Don't stop at the answer. Always do Step 4.
+⚙ Count the whole row as a rectangle too.

@@ -1,0 +1,73 @@
+Module 2 Set Theory
+Short version for the exam
+
+THE MATHEMATICIANS
+★ Georg Cantor (1845-1918): infinity. Some infinite sets are bigger than others.
+★ John Venn (1834-1923): logic and probability. Invented Venn diagrams.
+★ George Boole (1815-1864): self-taught. Boolean algebra with and, or, not.
+★ Augustus De Morgan (1806-1871): the two laws of negation. Formally stated the laws of set theory.
+⚙ Nor means neither (not A or B). Exclusive or means A or B but not both.
+
+BASICS
+★ Set: a distinct collection of elements. Nothing is counted twice.
+★ Element: an object in a set. Sets use capital letters and curly brackets, like A = {1, 3, 2, 5}.
+★ Roster (tabular) method: list the elements, like {2, 4, 6}.
+★ Rule (set-builder) form: describe them, like {x | x is an even integer between 0 and 8}.
+⚙ The bar | means "such that". "Between" leaves out the two end numbers.
+★ Universal set U: everything relevant to the problem. The rectangle in a Venn diagram.
+
+SUBSETS AND EQUALITY
+★ Subset: every element of A is also in B.
+★ Proper subset: A is a subset of B, and B has more elements.
+⚙ Every set is a subset of itself, but not a proper subset of itself.
+⚙ {1, 2, 3} is a proper subset of {1, 2, 3, 4, 5}. {1, 2, 6} is not a subset of it, because 6 is missing.
+★ Equal sets: exactly the same elements. Order and repeats don't matter.
+⚙ {1, 2, 2, 3, 4, 1} equals {1, 2, 3, 4}.
+
+CARDINALITY
+★ Cardinality |A| or n(A): the number of elements. Remove repeats first.
+⚙ {2, 2, 5, 5, 5, 7} has cardinality 3.
+★ Finite set: you can finish counting. Infinite set: counting never ends.
+★ Empty set (null set): { } has no elements, so its cardinality is 0. It is a subset of every set.
+⚙ A set holding the empty set symbol is NOT empty. It has 1 element.
+
+POWER SET
+★ Power set P(A): all subsets of A, including the empty set and A itself.
+★ A set with n elements has $2^{n}$ subsets and $2^{n} - 1$ proper subsets.
+⚙ {1, 2, 3} has 8 subsets: empty, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}.
+EASIER: Each element is either in or out, so 2 choices per element.
+
+SPECIAL SETS
+⚙ Z integers, Z+ positive integers, Z- negative integers, N natural numbers (1, 2, 3, ...), R real numbers, Q rational numbers.
+★ 0 is an integer but neither positive nor negative.
+
+VENN DIAGRAMS AND OPERATIONS
+★ Venn diagram: circles (sets) inside a rectangle (U). Overlap means shared elements.
+★ Disjoint sets: no elements in common, so the circles don't touch.
+★ Complement A': everything in U that is not in A.
+★ Union (A union B): everything in A or B, listed once.
+★ Intersection (A intersect B): only what is in both.
+⚙ A = {1, 2, 3, 4, 5}, B = {1, 3, 5, 7, 9}. Union is {1, 2, 3, 4, 5, 7, 9}. Intersection is {1, 3, 5}.
+EASIER: Union is "or". Intersection is "and". Complement is "not".
+
+COUNTING FORMULA
+⚙ Formula:
+⚙ $n(A \cup B) = n(A) + n(B) - n(A \cap B)$
+EASIER: Adding both groups counts the overlap twice, so subtract it once.
+⚙ Neither is U minus the union. A only is A minus the overlap.
+⚙ Cat and dog survey: 100 people, 52 cat, 36 dog, 24 neither. Union is 76, both is 12, cat only 40, dog only 24.
+⚙ 100 students, 54 math, 69 history, 35 both. Union is 88, so 12 took neither.
+⚙ Probability is the outcomes in the event divided by the total outcomes.
+
+DE MORGAN'S LAWS
+★ First law: (S union T)' = S' intersect T'.
+★ Second law: (S intersect T)' = S' union T'.
+EASIER: Move the prime inside, prime each set, and flip the symbol.
+⚙ Shading A' union B' is everything except the overlap, the same as (A intersect B)'.
+
+WATCH OUT
+⚙ 1 is an element of {1, 2}. {1} is a subset of it.
+⚙ The empty set has 0 elements. A set holding the empty set has 1.
+⚙ It's $2^{n}$ subsets, not 2n.
+⚙ De Morgan flips union and intersection.
+⚙ You need U before you can find a complement.

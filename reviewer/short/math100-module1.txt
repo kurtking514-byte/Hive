@@ -1,0 +1,88 @@
+Module 1 Patterns and Sequences
+Short version for the exam
+
+SEQUENCES
+★ Number sequence: an ordered list of numbers. Each number is a term.
+★ $a_{n}$ means the nth term, where n is its position.
+★ Arithmetic sequence: add the same number each time. That number is the common difference d.
+★ Geometric sequence: multiply by the same number each time. That number is the common ratio r.
+⚙ Find d by subtracting:
+⚙ $d = a_{2} - a_{1}$
+⚙ Find r by dividing:
+⚙ $r = a_{2} / a_{1}$
+EASIER: Difference goes with subtracting. Ratio goes with dividing.
+⚙ 20, 17, 14, 11 is arithmetic, with d of -3.
+⚙ 81, 27, 9, 3 is geometric, with r of 1/3.
+
+EXPLICIT FORMULAS
+★ Explicit formula: gives any term straight from its position n, without listing the others.
+⚙ Arithmetic: $a_{n} = a_{1} + d(n - 1)$
+⚙ Geometric: $a_{n} = a_{1} \cdot r^{n-1}$
+EASIER: It's n - 1 because the first term takes zero steps.
+
+EXAMPLE: ARITHMETIC
+⚙ 15, 32, 49, 66 has first term 15 and d of 17.
+⚙ $a_{n} = 15 + 17(n - 1) = 17n - 2$
+⚙ The 10th term:
+⚙ $a_{10} = 17(10) - 2 = 168$
+
+EXAMPLE: GEOMETRIC
+⚙ 3, 18, 108, 648 has first term 3 and r of 6.
+⚙ $a_{n} = 3 \cdot 6^{n-1}$
+⚙ The 8th term:
+⚙ $a_{8} = 3 \cdot 6^{7} = 839808$
+
+QUADRATIC SEQUENCES
+★ Quadratic sequence: the first differences change, but the second differences are constant.
+⚙ Form: $a_{n} = an^{2} + bn + c$
+★ The number a is half the second difference.
+⚙ Steps: find the second difference, halve it for a, subtract $an^{2}$ from each term, then use the leftover.
+⚙ 4, 13, 28 has first differences 9 and 15, and second difference 6, so a is 3.
+⚙ Subtracting $3n^{2}$ leaves 1 every time:
+⚙ $a_{n} = 3n^{2} + 1$
+⚙ The next terms are 49, 76, 109.
+
+SUCCESSIVE DIFFERENCES
+★ Method of successive differences: subtract neighbors again and again until a row is constant, then add back up to get the next term.
+⚙ For 2, 57, 220, 575, 1230, 2317 the 4th row of differences is constant at 24. The next term is 3992.
+★ It doesn't work for Fibonacci. The rows never become constant.
+
+FIGURATE NUMBERS
+★ Figurate numbers: counts of dots that form regular shapes.
+⚙ Triangular: 1, 3, 6, 10, 15. Square: 1, 4, 9, 16, 25. Pentagonal: 1, 5, 12, 22, 35.
+⚙ Triangular: $T(n) = \dfrac{n(n + 1)}{2}$
+⚙ Square: $S(n) = n^{2}$
+⚙ Pentagonal: $P(n) = \dfrac{n(3n - 1)}{2}$
+⚙ Hexagonal: $H(n) = \dfrac{n(4n - 2)}{2}$
+⚙ Heptagonal: $Hp(n) = \dfrac{n(5n - 3)}{2}$
+⚙ Octagonal: $O(n) = \dfrac{n(6n - 4)}{2}$
+⚙ Nonagonal: $No(n) = \dfrac{n(7n - 5)}{2}$
+★ General N-agonal number, with N sides and term n:
+⚙ $\dfrac{n[(N - 2)n - (N - 4)]}{2}$
+EASIER: The second difference of an N-agonal sequence is N - 2.
+⚙ The 4th pentagonal number:
+⚙ $P(4) = \dfrac{4(11)}{2} = 22$
+
+PASCAL'S TRIANGLE
+★ Named after Blaise Pascal, a French mathematician and philosopher.
+★ Each number is the sum of the two numbers above it. The edges are all 1.
+⚙ Row 4: 1, 4, 6, 4, 1. Row 5: 1, 5, 10, 10, 5, 1. Row 6: 1, 6, 15, 20, 15, 6, 1.
+★ Coloring the odd and even numbers makes a Sierpinski gasket pattern.
+⚙ Row n adds up to $2^{n}$. Each row reads the same both ways. Shallow diagonals add up to Fibonacci numbers.
+
+FIBONACCI AND THE GOLDEN RATIO
+★ Fibonacci: each term is the sum of the two before it. 1, 1, 2, 3, 5, 8, 13, 21, 34.
+⚙ It comes from the story of rabbit pairs breeding each month.
+★ Golden ratio $\varphi$: about 1.618034. It's irrational, like pi and e.
+★ Dividing each Fibonacci number by the one before it gets closer and closer to $\varphi$.
+⚙ Exact value:
+⚙ $\varphi = \dfrac{1 + \sqrt{5}}{2}$
+⚙ Also called the golden mean, golden section, or divine proportion.
+⚙ Seen in the golden spiral, nautilus shells, and cabbage leaves (approximately).
+
+WATCH OUT
+⚙ Use n - 1, not n, in both formulas.
+⚙ The exponent goes on r only, not on the first term.
+⚙ Find d by subtracting and r by dividing.
+⚙ Halve the second difference to get a.
+⚙ Pascal numbers are sums, not products.

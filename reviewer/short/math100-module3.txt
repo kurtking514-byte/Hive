@@ -1,0 +1,67 @@
+1.0 Logic
+Short version for the exam
+
+PROPOSITIONS
+★ Propositional logic: the logic of compound statements built with Boolean connectives.
+★ Proposition: a declarative sentence that is either true (T) or false (F). Never both, never neither.
+★ Compound proposition: built from simpler propositions using connectives.
+⚙ Propositions: "It is raining." "1 + 2 = 3." "1 + 2 = 5" (false, but still a proposition).
+⚙ Not propositions: questions, commands ("Just do it!"), meaningless or vague words, and expressions like 1 + 2.
+⚙ Pictured thinkers: George Boole (1815-1864) and Chrysippus of Soli (ca. 281 to 205 B.C.).
+
+THE SIX OPERATORS
+★ NOT (negation): flips the truth value. The only unary one.
+★ AND (conjunction): true only if both are true.
+★ OR (disjunction): true if at least one is true. Also called inclusive or.
+★ XOR (exclusive or): true if exactly one is true, not both.
+★ IMPLIES (p -> q): false only when p is true and q is false.
+★ IFF (p <-> q): true when p and q have the same value. It is NOT (p XOR q).
+⚙ NOT with AND is universal. NOT with OR is universal. NOT with XOR is not universal.
+⚙ n propositions give 2^n rows in a truth table.
+
+TRUTH TABLE (ROWS TT, TF, FT, FF)
+⚙ AND: T, F, F, F
+⚙ OR: T, T, T, F
+⚙ XOR: F, T, T, F
+⚙ p -> q: T, F, T, T
+⚙ p <-> q: T, F, F, T
+EASIER: OR and XOR differ only in the row where both are true.
+
+IMPLICATION
+★ In p -> q, p is the antecedent and q is the consequent.
+★ It doesn't mean p causes q. If p is false, the implication is automatically true.
+⚙ "If 1 = 0, then pigs can fly" is true because the antecedent is false.
+⚙ "If Tuesday is a day of the week, then I am a penguin" is false (T then F).
+★ Converse: q -> p.
+★ Inverse: NOT p -> NOT q.
+★ Contrapositive: NOT q -> NOT p. The only one equivalent to p -> q.
+EASIER: Converse swaps. Inverse negates. Contrapositive swaps and negates.
+
+DE MORGAN'S LAWS
+★ NOT (A AND B) is NOT A OR NOT B.
+★ NOT (A OR B) is NOT A AND NOT B.
+EASIER: Push the NOT inside and swap AND with OR.
+⚙ "I am rich and happy" is false if I am not rich or not happy.
+
+NESTING AND NOTATION
+★ Use parentheses to show which connective goes with which piece.
+⚙ "I saw my old friend, and either he's grown or I've shrunk" is f AND (g OR s).
+⚙ Boolean algebra: NOT p is p with a bar, AND is pq, OR is p + q.
+⚙ C, C++, Java: ! is NOT, && is AND, || is OR, != is XOR, == is iff. Bitwise: ~ & | ^.
+
+LOGICAL EQUIVALENCE
+★ Tautology: true in every row.
+★ Contradiction: false in every row, like p AND NOT p.
+★ Logically equivalent (p <=> q): same truth values in every row, so p <-> q is a tautology.
+⚙ To prove it, compare the final columns row by row. One different row disproves it.
+⚙ p -> q is equivalent to NOT p OR q.
+⚙ (NOT P AND Q) OR (P AND NOT Q) gives F, T, T, F, which is P XOR Q.
+⚙ (P OR Q) -> R gives T, F, T, F, T, F, T, T over 8 rows.
+
+WATCH OUT
+⚙ 1 + 2 is an expression, not a proposition.
+⚙ OR is true when both are true. Only XOR excludes both.
+⚙ p -> q is true whenever p is false.
+⚙ The converse and inverse are not equivalent to the original.
+⚙ It's 2^n rows, not 2n.
+⚙ <-> builds a proposition. <=> claims two are equivalent.
