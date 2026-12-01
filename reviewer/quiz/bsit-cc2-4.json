@@ -351,7 +351,7 @@
 "3"
 ],
 "answer": 0,
-"explanation": "A for loop over a string visits every character, including spaces and the period. I (1) + space (1) + love (4) + space (1) + programming (11) + period (1) = 19. 16 counts only letters, 18 omits one character, and 3 counts words.",
+"explanation": "A for loop over a string visits every character, including spaces and the period:\n$1 + 1 + 4 + 1 + 11 + 1 = 19$\nThat is I, space, love, space, programming and the period. 16 counts only letters, 18 omits one character, and 3 counts words.",
 "source": "notes"
 },
 {

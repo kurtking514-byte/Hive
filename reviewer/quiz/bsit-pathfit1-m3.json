@@ -320,7 +320,7 @@
 "Multiply 220 by 0.50 and 0.70, then subtract 20 from each result"
 ],
 "answer": 2,
-"explanation": "Max HR = 220 − age = 200, and the moderate zone is 50 to 70 percent of Max HR: 200 × 0.50 = 100 and 200 × 0.70 = 140. Using 0.70 and 0.85 gives the vigorous zone, and adding 20 or multiplying before subtracting uses the wrong operation or order.",
+"explanation": "The moderate zone is 50 to 70 percent of Max HR:\n$\\text{Max HR} = 220 - \\text{age} = 200$\n$200 × 0.50 = 100$\n$200 × 0.70 = 140$\nUsing 0.70 and 0.85 gives the vigorous zone, and adding 20 or multiplying before subtracting uses the wrong operation or order.",
 "source": "notes"
 },
 {
@@ -356,7 +356,7 @@
 "The total is 150 minutes, which meets the 150 to 300 minute weekly target"
 ],
 "answer": 1,
-"explanation": "25 × 3 = 75 minutes, which equals the minimum of the 75 to 150 minute vigorous target. The 150 to 300 minute target applies to moderate intensity, and the total is not 150 minutes.",
+"explanation": "Total minutes:\n$25 × 3 = 75$\nThat equals the minimum of the 75 to 150 minute vigorous target. The 150 to 300 minute target applies to moderate intensity, and the total is not 150 minutes.",
 "source": "notes"
 }
 ]

@@ -62,13 +62,13 @@
 {
 "q": "A procedure takes a positive integer n and repeatedly subtracts 2 until the value equals 0, then stops. For which input does it fail an algorithm characteristic, and which one?",
 "options": [
-"n = 8, because it never terminates and so is not finite",
-"n = 8, because its steps are ambiguous and so it is not well-defined",
-"n = 7, because its steps are too complex and so it lacks effectiveness",
-"n = 7, because it never terminates and so is not finite"
+"n is 8, because it never terminates and so is not finite",
+"n is 8, because its steps are ambiguous and so it is not well-defined",
+"n is 7, because its steps are too complex and so it lacks effectiveness",
+"n is 7, because it never terminates and so is not finite"
 ],
 "answer": 3,
-"explanation": "For n = 8 the values are 6, 4, 2, 0 and it stops. For n = 7 the values are 5, 3, 1, -1, ... and never equal 0, so the procedure never ends. Each step is simple and precise, so only finiteness fails.",
+"explanation": "When n is 8 the values are 6, 4, 2, 0 and it stops. When n is 7 the values are 5, 3, 1, -1, ... and never equal 0, so the procedure never ends. Each step is simple and precise, so only finiteness fails.",
 "source": "notes"
 },
 {
