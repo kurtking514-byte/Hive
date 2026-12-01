@@ -9,12 +9,12 @@ KEY TERMS
 ★ The six main character codes: ASCII, ISO, JIS, EBCDIC, Unicode, and EUC.
 ★ Character corruption (garbled characters): when two computers exchange data using different character codes, the receiving side shows characters that are different from the original data.
 EASIER: A character code is a shared dictionary of number-to-character pairs. If the sender and receiver use different dictionaries, the message turns into nonsense.
-The grade-school secret code ($\mathrm{A} = 1$, $\mathrm{B} = 2$, $\mathrm{C} = 3$) is the right idea, but it is too simple for computers. It has no lowercase letters, digits, or punctuation.
+The grade-school secret code, where A is 1, B is 2 and C is 3, is the right idea, but it is too simple for computers. It has no lowercase letters, digits, or punctuation.
 
 ASCII
 ★ ASCII: American Standard Code for Information Interchange. It is pronounced "ass-key".
 ★ ASCII was set by the American standards body now called ANSI (American National Standards Institute). It was first published in 1963 by that body, then named the American Standards Association, after work that started around 1960 to 1962.
-★ ASCII codes use 7 code bits, which give $2^{7} = 128$ characters (codes 0 to 127).
+★ ASCII codes use 7 code bits, for codes 0 to 127: $2^{7} = 128$ characters
 ★ When stored in one 8-bit byte, ASCII uses 7 code bits for the character plus 1 parity bit that detects errors.
 ★ Parity bit: an extra bit added so that errors in the other bits can be detected.
 EASIER: The parity bit is a quick checksum. If one bit flips during sending, the count of 1s comes out wrong and the receiver knows something broke.
@@ -63,8 +63,8 @@ Added example:
 
 EXAMPLE: ADDING AN EVEN PARITY BIT
 Added example: with even parity, the parity bit is chosen so the total number of 1s in all 8 bits is even.
-⚙ $\mathrm{A} = 1000001$ has two 1s, which is already even, so the parity bit is 0. Stored byte: 01000001.
-⚙ $\mathrm{C} = 1000011$ has three 1s, which is odd, so the parity bit is 1. Stored byte: 11000011.
+⚙ A is 1000001. It has two 1s, which is already even, so the parity bit is 0. Stored byte: 01000001.
+⚙ C is 1000011. It has three 1s, which is odd, so the parity bit is 1. Stored byte: 11000011.
 ⚙ If C arrives as 11000111, it has five 1s (odd), so the receiver knows an error happened.
 
 ISO CODE

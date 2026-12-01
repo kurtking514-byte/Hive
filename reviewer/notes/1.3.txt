@@ -46,10 +46,10 @@ POWERS OF TWO AND LOGARITHMS
 ⚙ Added example: 5 bits: 2 × 2 × 2 × 2 × 2 = 32 possibilities.
 ★ To distinguish k possibilities you need $og_2 k$ bits.
 EASIER: $og_2 k$ answers the question "2 to what power gives k?"
-⚙ For the die, $\log_2 6$ ≈ 2.58, because $2^{2} = 4$ is too small and $2^{3} = 8$ is too big.
+⚙ For the die: $\log_2 6 ≈ 2.58$. Too small: $2^{2} = 4$. Too big: $2^{3} = 8$.
 Since you can't ask 0.58 of a question, you round up to 3 questions for a single roll.
-⚙ Added example: 100 values. $\log_2 100$ ≈ 6.64, so you need 7 questions, because $2^{6} = 64$ is too small and $2^{7} = 128$ is enough.
-⚙ Added example: 10 values. $\log_2 10$ ≈ 3.32, so you need 4 questions, because $2^{3} = 8$ is too small and $2^{4} = 16$ is enough.
+⚙ Added example: 100 values need 7 questions. $\log_2 100 ≈ 6.64$. Too small: $2^{6} = 64$. Enough: $2^{7} = 128$.
+⚙ Added example: 10 values need 4 questions. $\log_2 10 ≈ 3.32$. Too small: $2^{3} = 8$. Enough: $2^{4} = 16$.
 ★ Bits vs. questions: the die roll contains about 2.58 bits of information, which is the theoretical minimum.
 For a single roll, the best strategy averages 2⅔ (about 2.67) questions, and the worst case is 3.
 You can only approach 2.58 on average by asking about many rolls together.
@@ -72,7 +72,7 @@ To handle 16 numbers instead of 8, add one more question at the top ("Is it ≥ 
 ⚙ Added example: for the number 6, the answers are Yes (at least 4), Yes (at least 6), No (not odd). That reads 110, which is 6.
 
 UNITS OF INFORMATION
-★ 1 byte = 8 bits, which can distinguish $2^{8} = 256$ values.
+★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.
 Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.
 Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is "approximately one million".
 Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes.

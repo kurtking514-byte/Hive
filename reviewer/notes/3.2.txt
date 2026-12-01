@@ -61,14 +61,14 @@ EXAMPLE: 567 + 243 (WITH CARRIES)
 ⚙ Column 2: 5 + 2 + 1 (carry) = 8. 8 = 1×8 + 0, so write 0, carry 1
 ⚙ Column 3: only the carry 1 is left, write 1
 ⚙ Answer: $567 + 243 = 1032_{8}$
-⚙ Check: $567_{8} = 375$, $243_{8} = 163$, 375 + 163 = 538, and $1032_{8} = 512 + 24 + 2 = 538$ ✓
+⚙ Check: $567_{8} = 375$, $243_{8} = 163$, $375 + 163 = 538$, and $1032_{8} = 512 + 24 + 2 = 538$ ✓
 EXAMPLE: PRACTICE 1776 + 345 (BASE 8) ANSWERED
 ⚙ Column 0: 6 + 5 = 11. 11 = 1×8 + 3, so write 3, carry 1
 ⚙ Column 1: 7 + 4 + 1 (carry) = 12. 12 = 1×8 + 4, so write 4, carry 1
 ⚙ Column 2: 7 + 3 + 1 (carry) = 11. 11 = 1×8 + 3, so write 3, carry 1
 ⚙ Column 3: 1 + 1 (carry) = 2, write 2
 ⚙ Answer: $1776 + 345 = 2343_{8}$
-⚙ Check: $1776_{8} = 1022$, $345_{8} = 229$, 1022 + 229 = 1251, and $2343_{8} = 1024 + 192 + 32 + 3 = 1251$ ✓
+⚙ Check: $1776_{8} = 1022$, $345_{8} = 229$, $1022 + 229 = 1251$, and $2343_{8} = 1024 + 192 + 32 + 3 = 1251$ ✓
 
 HEXADECIMAL ADDITION
 ★ Hexadecimal uses base 16. Digits are 0-9 and letters A-F.
@@ -83,13 +83,13 @@ EXAMPLE: 5689 + 4574 (NO CARRIES)
 ⚙ Column 2: 6 + 5 = 11, which is B
 ⚙ Column 3: 5 + 4 = 9
 ⚙ Answer: $5689 + 4574 = \mathrm{9BFD}_{16}$. This example has no carries, because no column reached 16.
-⚙ Check: $5689_{16} = 22153$, $4574_{16} = 17780$, and the sum is $39933 = \mathrm{9BFD}_{16}$ ✓
+⚙ Check: $5689_{16} = 22153$ and $4574_{16} = 17780$. Sum: $22153 + 17780 = 39933 = \mathrm{9BFD}_{16}$ ✓
 EXAMPLE: $\mathrm{DA} + \mathrm{DA}$ (WITH CARRIES)
 ⚙ Column 0: $\mathrm{A} + \mathrm{A} = 10 + 10 = 20$. 20 = 1×16 + 4, so write 4, carry 1
 ⚙ Column 1: $\mathrm{D} + \mathrm{D} + 1$ (carry) = 13 + 13 + 1 = 27. 27 = 1×16 + 11, so write B, carry 1
 ⚙ Column 2: only the carry 1 is left, write 1
 ⚙ Answer: $\mathrm{DA} + \mathrm{DA} = \mathrm{1B4}_{16}$
-⚙ Check: $\mathrm{DA} = 218$, 218 + 218 = 436, and $\mathrm{1B4} = 256 + 176 + 4 = 436$ ✓
+⚙ Check: $\mathrm{DA} = 218$, $218 + 218 = 436$, and $\mathrm{1B4} = 256 + 176 + 4 = 436$ ✓
 EXAMPLE: PRACTICE 89 + 189 ANSWERED
 ⚙ Column 0: 9 + 9 = 18. 18 = 1×16 + 2, so write 2, carry 1
 ⚙ Column 1: 8 + 8 + 1 (carry) = 17. 17 = 1×16 + 1, so write 1, carry 1
@@ -157,7 +157,7 @@ EXAMPLE: 743 − 564 (BASE 8)
 ⚙ Column 1: now 3 − 6 is not possible. Borrow from column 2, which has 7 and becomes 6. Column 1 becomes 3 + 8 = 11. Then 11 − 6 = 5
 ⚙ Column 2: now 6 − 5 = 1
 ⚙ Answer: $743 − 564 = 157_{8}$
-⚙ Check: $743_{8} = 483$, $564_{8} = 372$, 483 − 372 = 111, and $157_{8} = 64 + 40 + 7 = 111$ ✓
+⚙ Check: $743_{8} = 483$, $564_{8} = 372$, $483 − 372 = 111$, and $157_{8} = 64 + 40 + 7 = 111$ ✓
 EXAMPLE: A SECOND OCTAL SUBTRACTION WITH RESULT 337
 The notes give only the result of this example, $337_{8}$, and do not show the numbers that were subtracted.
 ⚙ Added example: one subtraction with this result is $1000 − 441_{8}$. It also shows borrowing across a zero.
@@ -197,12 +197,12 @@ EXAMPLE: $\mathrm{7B} − \mathrm{3A}$ (NO BORROWING)
 ⚙ Answer: $\mathrm{7B} − \mathrm{3A} = 41_{16}$
 ⚙ Check: 123 − 58 = 65, and $41_{16} = 64 + 1 = 65$ ✓
 EXAMPLE: $\mathrm{B2} − \mathrm{4C}$ (WITH BORROWING)
-⚙ Added example: Column 0: $2 − \mathrm{C}$ is not possible, because $\mathrm{C} = 12$. Borrow from column 1, which has B and becomes A. Column 0 becomes 2 + 16 = 18. Then 18 − 12 = 6
+⚙ Added example: in column 0, 2 − C is not possible, since C is 12. Borrow from column 1, which has B and becomes A. Column 0 becomes $2 + 16 = 18$. Then $18 − 12 = 6$.
 ⚙ Column 1: now $\mathrm{A} − 4 = 10 − 4 = 6$
 ⚙ Answer: $\mathrm{B2} − \mathrm{4C} = 66_{16}$
 ⚙ Check: 178 − 76 = 102, and $66_{16} = 96 + 6 = 102$ ✓
 EXAMPLE: $\mathrm{3C2} − \mathrm{1AF}$ (WITH BORROWING AND LETTERS)
-⚙ Added example: Column 0: $2 − \mathrm{F}$ is not possible, because $\mathrm{F} = 15$. Borrow from column 1, which has C and becomes B. Column 0 becomes 2 + 16 = 18. Then 18 − 15 = 3
+⚙ Added example: in column 0, 2 − F is not possible, since F is 15. Borrow from column 1, which has C and becomes B. Column 0 becomes $2 + 16 = 18$. Then $18 − 15 = 3$.
 ⚙ Column 1: now $\mathrm{B} − \mathrm{A} = 11 − 10 = 1$
 ⚙ Column 2: 3 − 1 = 2
 ⚙ Answer: $\mathrm{3C2} − \mathrm{1AF} = 213_{16}$
@@ -325,8 +325,8 @@ EXAMPLE: PRACTICE 818 × 21 ANSWERED
 ⚙ Check: 2072 × 33 = 68376, and $\mathrm{10B18} = 65536 + 0 + 2816 + 16 + 8 = 68376$ ✓
 EXAMPLE: PRACTICE $\mathrm{DF} × 54$ ANSWERED
 ⚙ Row 1, multiply DF by 4: 4 × 15 = 60 = 3×16 + 12, write C, carry 3. 4 × 13 = 52, plus carry 3 = 55 = 3×16 + 7, write 7, carry 3. Write the carry 3. Row $1 = \mathrm{37C}$
-⚙ Row 2, multiply DF by 5: 5 × 15 = 75 = 4×16 + 11, write B, carry 4. 5 × 13 = 65, plus carry 4 = 69 = 4×16 + 5, write 5, carry 4. Write the carry 4. Row $2 = \mathrm{45B}$, shifted: 45B0
-⚙ Add $\mathrm{37C} + \mathrm{45B0}$: column 0: $\mathrm{C} + 0 = \mathrm{C}$. Column 1: $7 + \mathrm{B} = 7 + 11 = 18 = 1×16 + 2$, write 2, carry 1. Column 2: 3 + 5 + 1 = 9. Column 3: 4.
+⚙ Row 2, multiply DF by 5. First $5 × 15 = 75 = 4×16 + 11$. Write B, carry 4. Then $5 × 13 + 4 = 69 = 4×16 + 5$. Write 5, carry 4. Write the last carry 4. Row 2 is 45B, shifted to 45B0.
+⚙ Add 37C and 45B0 column by column. Column 0: $\mathrm{C} + 0 = \mathrm{C}$. Column 1: $7 + \mathrm{B} = 7 + 11 = 18 = 1×16 + 2$. Write 2, carry 1. Column 2: $3 + 5 + 1 = 9$. Column 3 is just 4.
 ⚙ Answer: $\mathrm{DF} × 54 = \mathrm{492C}_{16}$
 ⚙ Check: 223 × 84 = 18732, and $\mathrm{492C} = 16384 + 2304 + 32 + 12 = 18732$ ✓
 
@@ -386,11 +386,11 @@ Fractional octal division involves decimal points (octal points).
 ⚙ Step 2: Perform standard octal long division.
 ⚙ Step 3: Re-insert the decimal point based on the original positions. Adjust the quotient afterward.
 EASIER: For fractional values, remove decimal points first, then restore them afterward.
-⚙ Added example: $12.4 ÷ 2_{8}$. Remove the point: 124 ÷ 2. 12 ÷ 2 = 5 (since $12_{8} = 10$ and 10 ÷ 2 = 5), remainder 0. Bring down 4: 4 ÷ 2 = 2. Quotient 52.
+⚙ Added example: $12.4_{8} ÷ 2_{8}$. Remove the point to get 124 ÷ 2. First 12 ÷ 2 gives 5, remainder 0. In decimal: $12_{8} = 10$ and $10 ÷ 2 = 5$. Bring down 4: $4 ÷ 2 = 2$. The quotient is 52.
 ⚙ Re-insert the point where it was in the dividend, one digit from the right: $5.2_{8}$.
-⚙ Check: $12.4_{8} = 10.5$, 10.5 ÷ 2 = 5.25, and $5.2_{8} = 5 + 2/8 = 5.25$ ✓
-⚙ Added example: when both numbers have points, shift both by the same amount. $1.6 ÷ 0.2_{8}$ becomes $16 ÷ 2 = 7_{8}$, since $16_{8} = 14$ and 14 ÷ 2 = 7. The quotient stays 7.
-⚙ Check: $1.6_{8} = 1.75$, $0.2_{8} = 0.25$, and 1.75 ÷ 0.25 = 7 ✓
+⚙ Check: $12.4_{8} = 10.5$, $10.5 ÷ 2 = 5.25$, and $5.2_{8} = 5 + 2/8 = 5.25$ ✓
+⚙ Added example: when both numbers have points, shift both by the same amount, so $1.6_{8} ÷ 0.2_{8}$ becomes $16_{8} ÷ 2_{8}$. In decimal: $16_{8} = 14$ and $14 ÷ 2 = 7$. The quotient stays 7.
+⚙ Check: $1.6_{8} = 1.75$, $0.2_{8} = 0.25$, and $1.75 ÷ 0.25 = 7$ ✓
 
 HEXADECIMAL DIVISION
 EXAMPLE: B41F (BASE $16) ÷ \mathrm{A}$ (BASE 16)
@@ -399,9 +399,9 @@ EXAMPLE: B41F (BASE $16) ÷ \mathrm{A}$ (BASE 16)
 ⚙ Step 2: Bring down 4 to work with $14_{16}$, which is $20_{10}$. A goes into 20 exactly twice. The quotient digit is 2 and the remainder is 0.
 ⚙ Step 3: Bring down 1 to work with 01, which is 1. A does not go into 1, so the quotient digit is 0 and the remainder is 1.
 ⚙ Step 4: Bring down F to work with $\mathrm{1F}_{16}$, which is $31_{10}$. A goes into 31 three times (30), so the quotient digit is 3 and the remainder is 1.
-⚙ Convert values such as $\mathrm{1F}_{16} = 31_{10}$ to complete the calculation.
+⚙ Convert values to decimal to complete the calculation. For example: $\mathrm{1F}_{16} = 31_{10}$
 ⚙ Final result: 1203 with a remainder of 1 in base 16.
-⚙ Check: $\mathrm{B41F}_{16} = 46111$, and 46111 ÷ 10 = 4611 remainder 1. $1203_{16} = 4096 + 512 + 3 = 4611$ ✓
+⚙ Check: $\mathrm{B41F}_{16} = 46111$ and $46111 ÷ 10 = 4611$, remainder 1. Also $1203_{16} = 4096 + 512 + 3 = 4611$ ✓
 EXAMPLE: A FRACTIONAL HEX QUOTIENT
 ⚙ Added example: $1 ÷ 2_{16}$. 2 does not go into 1, so the whole part is 0, remainder 1.
 ⚙ Multiply the remainder by the base: 1 × 16 = 16, which is $10_{16}$. Now 16 ÷ 2 = 8, remainder 0.

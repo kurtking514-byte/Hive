@@ -276,14 +276,14 @@ Packing and unpacking uses logical shifts. AND operations are used for masking. 
 ⚙ Unpack: Red = (color >> 16) & 0xFF. Shift the wanted channel down to the right end, then mask off everything else with AND.
 EXAMPLE: PACK AND UNPACK AN ORANGE COLOUR
 ⚙ Added example: Alpha = 255 (FF), Red = 255 (FF), Green = 128 (80), Blue = 0 (00).
-⚙ Alpha << $24 = \mathrm{FF000000}$
-⚙ Red << $16 = \mathrm{00FF0000}$
+⚙ Alpha << 24 = FF000000
+⚙ Red << 16 = 00FF0000
 ⚙ Green << 8 = 00008000
 ⚙ Blue = 00000000
 ⚙ OR them together: FFFF8000
-⚙ Unpack Red: FFFF8000 >> $16 = \mathrm{FFFF}$, then & $\mathrm{FF} = \mathrm{FF} = 255$ ✓
-⚙ Unpack Green: FFFF8000 >> $8 = \mathrm{FFFF80}$, then & $\mathrm{FF} = 80 = 128$ ✓
-⚙ Unpack Blue: FFFF8000 & $\mathrm{FF} = 00 = 0$ ✓
+⚙ Unpack Red: FFFF8000 >> 16 = FFFF, then & FF = FF = 255 ✓
+⚙ Unpack Green: FFFF8000 >> 8 = FFFF80, then & FF = 80 = 128 ✓
+⚙ Unpack Blue: FFFF8000 & FF = 00 = 0 ✓
 Visual Basic.NET demonstrates manually manipulating channels to create a specific color.
 JavaScript can convert separate RGB values into a single hexadecimal color code.
 ⚙ Added example: (255 << 16) | (128 << 8) | 0 = 16744448, which is FF8000 in hex, so the CSS colour is #FF8000.

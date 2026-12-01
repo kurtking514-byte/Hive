@@ -24,7 +24,7 @@ EXAMPLE: 35 (BASE 8)
 ⚙ $3×8^{1} + 5×8^{0} = 24 + 5 = 29$
 EXAMPLE: 472 (BASE 8)
 ⚙ $4×8^{2} + 7×8^{1} + 2×8^{0} = 4×64 + 7×8 + 2×1 = 256 + 56 + 2 = 314$
-Be careful: $8^{2} = 64$, so $4×8^{2} = 4×64 = 256$. A common slip is writing $4×8^{2} = 64$, which gives a wrong answer such as 122. The correct answer is 314.
+Be careful: $8^{2} = 64$, so $4×8^{2} = 4×64 = 256$. A common slip is $4×8^{2} = 64$. It gives a wrong answer such as 122. The correct answer is 314.
 
 HEXADECIMAL TO DECIMAL
 Same method, using powers of 16.
@@ -66,7 +66,7 @@ EASIER: Octal counting skips 8 and 9. After 7 comes $10_{8}$, which is decimal 8
 ⚙ Decimal-to-octal table: decimal 8 = 10, decimal 16 = 20, decimal 24 = 30, decimal 32 = 40 (all in base 8).
 
 BINARY AND OCTAL
-★ Why it works: $8 = 2^{3}$, so 1 octal digit = exactly 3 binary digits.
+★ Why it works: $8 = 2^{3}$. So 1 octal digit is exactly 3 binary digits.
 The weights in each 3-bit group, left to right, are 4, 2, 1.
 ⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011
 ⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111
@@ -103,21 +103,21 @@ To convert from octal to binary, convert each octal digit (not each hexadecimal 
 EXAMPLE: 56 (BASE 8)
 ⚙ 5 = 4 + 1 → 101, and 6 = 4 + 2 → 110
 ⚙ Answer: $101110_{2}$
-⚙ Check: $56_{8} = 5×8 + 6 = 46$, and 101110 = 32 + 8 + 4 + 2 = 46 ✓
+⚙ Check: $56_{8} = 5×8 + 6 = 46$ and $101110_{2} = 32 + 8 + 4 + 2 = 46$ ✓
 EXAMPLE: 35 (BASE 8)
 ⚙ 3 → 011, and 5 → 101, giving 011101
 ⚙ Remove the leading zero: $11101_{2}$
-⚙ Check: $35_{8} = 29$, and 11101 = 16 + 8 + 4 + 1 = 29 ✓
+⚙ Check: $35_{8} = 29$ and $11101_{2} = 16 + 8 + 4 + 1 = 29$ ✓
 EXAMPLE: 643 (BASE 8)
 ⚙ 6 → 110, 4 → 100, 3 → 011
 ⚙ Answer: $110100011_{2}$
-⚙ Check: $643_{8} = 384 + 32 + 3 = 419$, and 110100011 = 256 + 128 + 32 + 2 + 1 = 419 ✓
+⚙ Check: $643_{8} = 384 + 32 + 3 = 419$ and $110100011_{2} = 256 + 128 + 32 + 2 + 1 = 419$ ✓
 EXAMPLE: 120475 (BASE 8), FROM THE IMAGE
 ⚙ 1 → 001, 2 → 010, 0 → 000, 4 → 100, 7 → 111, 5 → 101
 ⚙ Answer: $001010000100111101_{2}$
 
 BINARY AND HEXADECIMAL
-★ Why it works: $16 = 2^{4}$, so 1 hex digit = exactly 4 binary digits.
+★ Why it works: $16 = 2^{4}$. So 1 hex digit is exactly 4 binary digits.
 The weights in each 4-bit group are 8, 4, 2, 1.
 ⚙ Hex digit to 4 bits: 0 = 0000, 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 6 = 0110, 7 = 0111
 ⚙ Hex digit to 4 bits: 8 = 1000, 9 = 1001, $\mathrm{A} = 1010$, $\mathrm{B} = 1011$, $\mathrm{C} = 1100$, $\mathrm{D} = 1101$, $\mathrm{E} = 1110$, $\mathrm{F} = 1111$
@@ -136,7 +136,7 @@ EXAMPLE: 1010 0001 0011 1101 (BASE 2), FROM THE IMAGE
 EXAMPLE: ADDED EXAMPLE WITH PADDING
 ⚙ Added example: $1110110111_{2}$. Groups from the right: 11 | 1011 | 0111
 ⚙ The leftover 11 is padded to 0011.
-⚙ 0011 = 3, $1011 = 11 = \mathrm{B}$, 0111 = 7
+⚙ $0011 = 3$, $1011 = 11 = \mathrm{B}$, $0111 = 7$
 ⚙ Answer: $\mathrm{3B7}_{16}$, which matches the example below ✓
 
 HEXADECIMAL TO BINARY
@@ -145,7 +145,7 @@ HEXADECIMAL TO BINARY
 EXAMPLE: A9 (BASE 16)
 ⚙ A → 1010, and 9 → 1001
 ⚙ Answer: $10101001_{2}$
-⚙ Check: $\mathrm{A9} = 10×16 + 9 = 169$, and 10101001 = 128 + 32 + 8 + 1 = 169 ✓
+⚙ Check: $\mathrm{A9} = 10×16 + 9 = 169$ and $10101001_{2} = 128 + 32 + 8 + 1 = 169$ ✓
 EXAMPLE: 3B7 (BASE 16)
 ⚙ 3 → 0011, B → 1011, 7 → 0111
 ⚙ Answer: $001110110111_{2}$, or 1110110111 without the leading zeros
@@ -189,5 +189,5 @@ Q: Convert $101110011_{2}$ to octal.
 ⚙ Groups: 101 | 110 | 011 = 5, 6, 3
 ★ Answer: $563_{8}$
 Q: Convert $11010111_{2}$ to hexadecimal.
-⚙ Groups: 1101 | $0111 = \mathrm{D}$, 7
+⚙ Groups: 1101 | 0111 = D, 7
 ★ Answer: $\mathrm{D7}_{16}$

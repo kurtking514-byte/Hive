@@ -16,7 +16,7 @@ WHO MADE WHAT
 ⚙ EUC: AT&T, for UNIX.
 
 ASCII
-★ 7 code bits: $2^{7} = 128$ characters (0 to 127). In a byte, the 8th bit is a parity bit for error checking.
+★ 7 code bits, codes 0 to 127: $2^{7} = 128$ characters. In a byte, the 8th bit is a parity bit for error checking.
 ★ Codes 0 to 31 and 127 are control codes. 32 is space. 33 to 126 are printable.
 ★ Anchors: digit 0 = 48, A = 65, a = 97. Lowercase = capital + 32.
 ⚙ Find a code: anchor + position. H is 7 after A, so H = 72 (Hex 48, Binary 1001000).

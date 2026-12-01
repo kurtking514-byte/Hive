@@ -26,10 +26,10 @@ EASIER: A bit is like a light switch: off is 0 and on is 1.
 Examples: 0, 11, 1010, and 01000001 are bit patterns of different lengths.
 ★ Pattern count rule: with n bits, a system can form $2^{n}$ distinct patterns.
 EASIER: Every extra bit doubles the number of patterns, because each old pattern can now end in 0 or in 1.
-⚙ 1 bit: $2^{1} = 2$ patterns, 0 through 1.
-⚙ 2 bits: $2^{2} = 4$ patterns: 00, 01, 10, and 11.
-⚙ 4 bits: $2^{4} = 16$ patterns, 0000 through 1111.
-⚙ 8 bits: $2^{8} = 256$ patterns, 00000000 through 11111111.
+⚙ 1 bit is 0 or 1: $2^{1} = 2$ patterns
+⚙ 2 bits make 00, 01, 10, and 11: $2^{2} = 4$ patterns
+⚙ 4 bits run from 0000 to 1111: $2^{4} = 16$ patterns
+⚙ 8 bits run from 00000000 to 11111111: $2^{8} = 256$ patterns
 ★ Byte: a group of eight bits treated as one unit.
 Example: 01000001 contains eight bit positions, so it occupies one byte as a stored code unit.
 ★ Nibble: a group of four bits.
@@ -113,7 +113,7 @@ EASIER: Hex needs sixteen single symbols, but there are only ten number digits, 
 ⚙ $2D_{16} = (2 \times 16) + (13 \times 1) = 32 + 13 = 45$
 That is 2 sixteens plus 13 ones, which equals decimal 45.
 ⚙ Two-digit hex to decimal: first digit times 16, plus the second digit.
-Added example: decimal to hex by division: $199 \div 16 = 12$ r 7, and 12 is C, so 199 = hex C7.
+Added example: decimal to hex by division. $199 \div 16 = 12$, remainder 7. 12 is C, so 199 is hex C7.
 
 FOUR BITS AND ONE HEX DIGIT
 A binary nibble, 0000 through 1111, gives sixteen possible patterns. Hex digits 0 through F give sixteen matching symbols. So one hex digit stands for exactly one nibble.
@@ -174,9 +174,9 @@ BIT AND BYTE SYMBOLS
 ★ Lowercase b: often used for bit, especially in transmission rates such as Mb/s (megabits per second).
 ★ Uppercase B: used for byte, especially in file and storage sizes such as MB.
 ⚙ To change bytes to bits, multiply by 8. To change bits to bytes, divide by 8.
-Added example: a 100 Mb/s connection moves $100 \div 8 = 12.5$ MB per second.
-Added example: a 50 MB file is $50 \times 8 = 400$ Mb, so at 100 Mb/s it needs $400 \div 100 = 4$ seconds, ignoring overhead.
-⚙ Check: 50 MB at 12.5 MB per second also takes $50 \div 12.5 = 4$ seconds.
+Added example: a 100 Mb/s connection moves this many megabytes per second: $100 \div 8 = 12.5$
+Added example: a 50 MB file at 100 Mb/s, ignoring overhead. In megabits: $50 \times 8 = 400$ Mb. Time: $400 \div 100 = 4$ seconds.
+⚙ Check: 50 MB at 12.5 MB per second also takes 4 seconds: $50 \div 12.5 = 4$
 Common mistake: reading Mb/s as MB/s. The lowercase b means the number is 8 times smaller when counted in bytes.
 
 COMMON SIZE PREFIXES
@@ -185,8 +185,8 @@ COMMON SIZE PREFIXES
 ★ MB (megabyte): decimal prefix, 1,000,000 bytes.
 ★ MiB (mebibyte): binary prefix, 1,048,576 bytes, which is $2^{20} = 1024 \times 1024$.
 EASIER: The "bi" prefixes (kibi, mebi) mean binary, so they use powers of 2. The plain prefixes (kilo, mega) use powers of 10.
-⚙ Example: 2 KB = 2,000 bytes, but 2 KiB = $2 \times 1024 = 2048$ bytes.
-Added example: GB (gigabyte) is 1,000,000,000 bytes and GiB (gibibyte) is $2^{30} = 1{,}073{,}741{,}824$ bytes.
+⚙ Example: 2 KB is 2,000 bytes, but 2 KiB is more: $2 \times 1024 = 2048$ bytes.
+Added example: GB (gigabyte) is 1,000,000,000 bytes. GiB (gibibyte) is bigger: $2^{30} = 1{,}073{,}741{,}824$ bytes.
 
 WHY DISPLAYED CAPACITIES DIFFER
 A storage vendor may report capacity using decimal prefixes.
@@ -198,7 +198,7 @@ Added example:
 ⚙ The label says 500 GB, which is 500,000,000,000 bytes.
 ⚙ Divide by the binary unit: $500{,}000{,}000{,}000 \div 1{,}073{,}741{,}824 \approx 465.66$
 ⚙ The system may show about 465.66 GiB, sometimes labeled "465 GB".
-⚙ Check: $465.66 \times 1{,}073{,}741{,}824 \approx 499{,}998{,}600{,}000$, which is about 500,000,000,000 bytes.
+⚙ Check: $465.66 \times 1{,}073{,}741{,}824 \approx 499{,}998{,}600{,}000$. That is about 500,000,000,000 bytes.
 
 ONE PATTERN, MANY MEANINGS
 01000001 can represent both 65 and the letter A. As an unsigned binary number it is 65. Read with the ASCII text code, code 65 is the letter A.
@@ -216,7 +216,7 @@ Unicode writes a code point as U+ followed by hex digits. U+0041 identifies the 
 ★ Character encoding: a rule that maps characters or code points to stored or transmitted code units.
 Example: UTF-8 maps a Unicode code point to one or more bytes.
 EASIER: The character set is the list of allowed characters. The code point is each character's ID number. The encoding is how that ID number is packed into bytes.
-⚙ U+0041 is hex 41, which is $(4 \times 16) + 1 = 65$ in decimal.
+⚙ U+0041 is hex 41. In decimal: $(4 \times 16) + 1 = 65$
 
 ASCII
 ★ ASCII: an early character code that assigns numeric values to English letters, digits, punctuation, and control characters.
@@ -272,7 +272,7 @@ EXAMPLE: PIXELS IN A 1920 BY 1080 IMAGE
 ⚙ $1920 \times 1080 = 2{,}073{,}600$ pixel positions
 ⚙ Working: $1920 \times 1000 = 1{,}920{,}000$ and $1920 \times 80 = 153{,}600$
 ⚙ $1{,}920{,}000 + 153{,}600 = 2{,}073{,}600$
-⚙ Check another way: $1080 \times 2000 = 2{,}160{,}000$, minus $1080 \times 80 = 86{,}400$, gives $2{,}073{,}600$.
+⚙ Check another way: $1080 \times 2000 = 2{,}160{,}000$, minus $1080 \times 80 = 86{,}400$, gives $2{,}160{,}000 - 86{,}400 = 2{,}073{,}600$.
 
 COLOR REPRESENTATION
 ★ Color channel: one component of a color representation.
@@ -281,14 +281,14 @@ In RGB, separate red, green, and blue channel values combine to describe a color
 Many digital displays and image formats store or process RGB-related channel values.
 EASIER: Additive means the color is made by adding light. Full red, green, and blue light together make white; no light at all makes black.
 ⚙ Per channel: eight bits give values from 0 through 255 for one component.
-★ 24-bit RGB: a common representation that uses eight bits each for red, green, and blue, so $3 \times 8 = 24$ bits per pixel.
-Added example: 24-bit RGB can form $2^{24} = 256 \times 256 \times 256 = 16{,}777{,}216$ colors.
+★ 24-bit RGB: a common representation that uses eight bits each for red, green, and blue. Per pixel: $3 \times 8 = 24$ bits
+Added example: the number of colors 24-bit RGB can form: $2^{24} = 256 \times 256 \times 256 = 16{,}777{,}216$
 ★ Color depth: the number of bits used to represent color information for a pixel or channel.
 Greater color depth provides more possible patterns, although display and format behavior also matter.
-Added example: 1 bit per pixel gives $2^{1} = 2$ colors, such as black and white. 8 bits per pixel gives $2^{8} = 256$ colors.
+Added example: more bits per pixel give more colors. Black and white: $2^{1} = 2$ colors (1 bit). With 8 bits: $2^{8} = 256$ colors.
 ★ Alpha channel: a channel that describes opacity or coverage in image compositing.
 A fully opaque pixel blocks what is behind it. A transparent value allows background content to show.
-Added example: RGBA with 8 bits per channel uses $4 \times 8 = 32$ bits per pixel.
+Added example: RGBA has 4 channels of 8 bits each. Per pixel: $4 \times 8 = 32$ bits.
 
 HEX COLOR NOTATION
 ★ Hex color notation: a compact way to write RGB channel values using two hexadecimal digits per channel.
@@ -329,9 +329,9 @@ Added example: a 100 by 100 image.
 
 EXAMPLE: AN EIGHT-ROW BIT IMAGE
 Added example: an 8 by 8 bitmap where 1 means a dark pixel and 0 means a light pixel.
-⚙ Size: $8 \times 8 = 64$ pixels at 1 bit each is 64 bits, which is $64 \div 8 = 8$ bytes, one byte per row.
+⚙ Size: $8 \times 8 = 64$ pixels. At 1 bit each that is 64 bits. In bytes: $64 \div 8 = 8$. That is one byte per row.
 ⚙ The row 00111100 has dark pixels in the middle four positions.
-⚙ As a number: $32 + 16 + 8 + 4 = 60$, which is hex 3C.
+⚙ As a number: $32 + 16 + 8 + 4 = 60$. In hex that is 3C.
 ⚙ Check: $3C_{16} = (3 \times 16) + 12 = 60$.
 
 FILE FORMATS, COMPRESSION, AND METADATA
@@ -363,7 +363,7 @@ EASIER: Count the pixels, multiply by the bits each pixel uses, then divide by 8
 ⚙ $1920 \times 1080 = 2{,}073{,}600$ pixels
 ⚙ $2{,}073{,}600 \times 24 = 49{,}766{,}400$ bits
 ⚙ $49{,}766{,}400 \div 8 = 6{,}220{,}800$ bytes, about 6.2 MB
-⚙ Check another way: 24 bits is 3 bytes per pixel, and $2{,}073{,}600 \times 3 = 6{,}220{,}800$ bytes.
+⚙ Check another way: 24 bits is 3 bytes per pixel. $2{,}073{,}600 \times 3 = 6{,}220{,}800$ bytes.
 
 AUDIO REPRESENTATION
 Digital audio records a sequence of measured signal values over time.
@@ -373,7 +373,7 @@ A sequence of samples approximates how an audio signal changes over time.
 ★ Hertz (Hz): events per second. A sample rate label states samples per second, so 44,100 Hz means 44,100 samples each second.
 ★ Audio bit depth: the number of bits used to represent one sample value for one channel.
 More bits provide more possible numeric levels for each sample.
-Added example: 16-bit audio gives $2^{16} = 65{,}536$ possible levels per sample, while 8-bit audio gives only $2^{8} = 256$.
+Added example: levels per sample. 16-bit audio: $2^{16} = 65{,}536$ levels. 8-bit audio: $2^{8} = 256$ levels.
 ★ Audio channel: a separate stream of audio samples within a recording or playback format.
 Mono uses one channel. Stereo normally uses two channels.
 EASIER: Sampling is like taking many snapshots of a moving wave every second. Sample rate is how many snapshots per second; bit depth is how precise each snapshot is.
@@ -391,17 +391,17 @@ FACTORS THAT SHAPE AUDIO SIZE
 ⚙ Depth: the bit depth, the bits for each sample value.
 ⚙ Channels: the channel count, the parallel sample streams.
 ⚙ Time: the duration, the number of recorded seconds.
-★ Uncompressed audio size: $\text{bits} = \text{sample rate} \times \text{bit depth} \times \text{channels} \times \text{seconds}$
+★ Uncompressed audio size: $\begin{aligned}\text{bits} = {}&\text{sample rate} \\ &\times \text{bit depth} \\ &\times \text{channels} \\ &\times \text{seconds}\end{aligned}$
 EASIER: Multiply how often, how precisely, how many streams, and how long. Divide the result by 8 to get bytes.
 Stereo normally needs more uncompressed data than mono for the same duration and settings, because it stores two streams of samples instead of one, which doubles the data.
 
 EXAMPLE: 10 SECONDS OF CD-QUALITY STEREO
 Added example: 44,100 Hz, 16-bit, 2 channels, 10 seconds, uncompressed.
-⚙ $44{,}100 \times 16 = 705{,}600$ bits per second for one channel
-⚙ $705{,}600 \times 2 = 1{,}411{,}200$ bits per second for stereo
+⚙ One channel: $44{,}100 \times 16 = 705{,}600$ bits per second
+⚙ Stereo: $705{,}600 \times 2 = 1{,}411{,}200$ bits per second
 ⚙ $1{,}411{,}200 \times 10 = 14{,}112{,}000$ bits
 ⚙ $14{,}112{,}000 \div 8 = 1{,}764{,}000$ bytes, about 1.76 MB
-⚙ Check another way: 16 bits is 2 bytes, so $44{,}100 \times 2 \times 2 = 176{,}400$ bytes per second, and $176{,}400 \times 10 = 1{,}764{,}000$ bytes.
+⚙ Check another way: 16 bits is 2 bytes. Per second: $44{,}100 \times 2 \times 2 = 176{,}400$ bytes. For 10 seconds: $176{,}400 \times 10 = 1{,}764{,}000$ bytes.
 ⚙ The same recording in mono is half as large: 882,000 bytes.
 
 FROM INFORMATION TO MEANING

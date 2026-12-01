@@ -160,7 +160,7 @@ Capacity units scale by powers.
 ★ KB / KiB: thousands of bytes; the decimal and binary conventions may differ.
 ★ MB / MiB: millions of bytes; common for files and memory regions.
 ★ GB / GiB: billions of bytes; common for RAM and storage specifications.
-Added example: in the decimal convention $1\text{ KB} = 10^{3} = 1000$ bytes, while in the binary convention $1\text{ KiB} = 2^{10} = 1024$ bytes.
+Added example: the two conventions give different sizes. Decimal: $1\text{ KB} = 10^{3} = 1000$ bytes. Binary: $1\text{ KiB} = 2^{10} = 1024$ bytes.
 EASIER: KB counts bytes in thousands, while KiB counts them in groups of 1024, so a KiB is slightly bigger than a KB.
 Added example: $1\text{ MiB} = 2^{20}$ bytes and $1\text{ GiB} = 2^{30}$ bytes.
 EASIER: Each binary step up (KiB to MiB to GiB) multiplies by 1024.

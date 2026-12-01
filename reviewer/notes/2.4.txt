@@ -25,14 +25,14 @@ EASIER: Once the ten digits run out, use letters in order: $\mathrm{A} = 10$, $\
 
 THE SAME PLACE-VALUE IDEA WORKS IN EVERY BASE
 ★ Value of a number = the sum of (digit × base raised to its position), with positions counted from the right starting at 0.
-⚙ Added example: $243_{5} = 2×5^{2} + 4×5^{1} + 3×5^{0} = 2×25 + 4×5 + 3×1 = 50 + 20 + 3 = 73$ (decimal)
+⚙ Added example: $243_{5} = 2×5^{2} + 4×5^{1} + 3×5^{0} = 2×25 + 4×5 + 3×1 = 50 + 20 + 3 = 73_{10}$
 
 RADIX CONVERSION
 ⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.
 EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.
 ⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.
 EASIER: A matching intermediary radix can reduce the amount of conversion work needed.
-EASIER: Base 2, base 8, and base 16 match each other, because $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10.
+EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10.
 
 STEPS FOR CONVERTING ANY BASE TO ANY BASE VIA DECIMAL
 ⚙ Step 1: Convert the starting number to decimal by multiplying each digit by its place value and adding.
@@ -42,7 +42,7 @@ STEPS FOR CONVERTING ANY BASE TO ANY BASE VIA DECIMAL
 
 EXAMPLE: BASE 2 TO BASE 8 THROUGH BASE 10
 ⚙ Added example: convert $101101_{2}$ to base 8.
-⚙ Step 1: $101101_{2} = 32 + 0 + 8 + 4 + 0 + 1 = 45$ (decimal)
+⚙ Step 1: $101101_{2} = 32 + 0 + 8 + 4 + 0 + 1 = 45_{10}$
 ⚙ Step 2: 45 ÷ 8 = 5, remainder 5
 ⚙ Step 3: 5 ÷ 8 = 0, remainder 5
 ⚙ Step 4: read upward: $55_{8}$

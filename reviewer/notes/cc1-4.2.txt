@@ -110,7 +110,7 @@ Added example: these are the standard steps behind the stepped waveform and PCM.
 Difference: sampling chops the signal in time (when we measure). Quantization chops it in value (which level we round to).
 
 EXAMPLE: DIGITIZE FIVE SAMPLES WITH 3 BITS
-Added example: levels are 0 V to 7 V in steps of 1 V. With 3 bits there are $2^{3} = 8$ levels, numbered 0 to 7.
+Added example: levels are 0 V to 7 V in steps of 1 V, numbered 0 to 7. With 3 bits: $2^{3} = 8$ levels.
 ⚙ Samples taken every 1 ms: 0.4 V, 1.7 V, 2.6 V, 3.2 V, 4.8 V.
 ⚙ Round each to the nearest level: 0.4 to 0, 1.7 to 2, 2.6 to 3, 3.2 to 3, 4.8 to 5.
 ⚙ Encode in 3-bit binary: 0 = 000, 2 = 010, 3 = 011, 3 = 011, 5 = 101.

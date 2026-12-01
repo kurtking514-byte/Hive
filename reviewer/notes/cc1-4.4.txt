@@ -33,7 +33,7 @@ EXAMPLE: THE LECTURE'S SAMPLED WAVE
 ⚙ Step 3, encoding with 4 bits: 5 = 0101, 8 = 1000, 7 = 0111, 4 = 0100, 6 = 0110, 2 = 0010.
 ⚙ Answer: 0101 1000 0111 0100 0110 0010.
 ⚙ Added example, quantization error of each sample: 0.5, 0.2, 0.0, 0.2, 0.4, 0.3 (the gap between the sample and its rounded value).
-⚙ Check: 4 bits can hold $2^{4} = 16$ levels (0 to 15), so the largest value, 8, fits.
+⚙ Check: 4 bits hold $2^{4} = 16$ levels. They run from 0 to 15, so the largest value, 8, fits.
 
 HOW TO FIND THE BITS PER SECOND OF PCM SOUND
 ⚙ Step 1: Sampling frequency = highest frequency x 2 (the Nyquist minimum).
@@ -104,7 +104,7 @@ EXAMPLE: TURQUOISE IN BINARY AND HEX
 ⚙ Turquoise in decimal: Red 64, Green 224, Blue 208.
 ⚙ Red 64 = 01000000. Green 224 = 128 + 64 + 32 = 11100000. Blue 208 = 128 + 64 + 16 = 11010000.
 ⚙ That is 24 binary digits for one pixel.
-⚙ In hex: 0100 0000 = 40, $1110 0000 = \mathrm{E0}$, $1101 0000 = \mathrm{D0}$. So turquoise is 40 E0 D0.
+⚙ In hex: $0100\,0000 = 40$, $1110\,0000 = \mathrm{E0}$, $1101\,0000 = \mathrm{D0}$. So turquoise is 40 E0 D0.
 ⚙ Check: $\mathrm{E0} = 14 × 16 = 224$ and $\mathrm{D0} = 13 × 16 = 208$.
 
 EXAMPLE: MAKING AN IMAGE DARKER
