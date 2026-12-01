@@ -12,7 +12,7 @@ PMBOK
 ★ 10 knowledge areas (below).
 ⚙ Benefits: works for any size or industry (consistency). Its certification, PMP, boosts credibility.
 
-ISO 21500
+ISO 21500 STANDARD
 ★ International standard by ISO. Close to PMBOK.
 ★ Main emphasis: aligning projects with organizational strategy.
 ⚙ Principles: alignment with organizational goals, standardization and adaptability, project life cycle.
