@@ -26,9 +26,14 @@ const ICON_UP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5h-.
 const ICON_BOOK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5c-2-1.6-4.6-2.2-8-2v13.2c3.4-.2 6 .4 8 2"/><path d="M12 6.5c2-1.6 4.6-2.2 8-2v13.2c-3.4-.2-6 .4-8 2V6.5Z"/></svg>';
 
 /* ---------------- data ---------------- */
+/* A lesson with "until": "YYYY-MM-DD" (like a short-lived exam pointers reviewer) is hidden after that day */
+function today() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
 async function lessons() {
   if (LESSONS) return LESSONS;
-  try { LESSONS = await (await fetch('./reviewer/lessons.json')).json(); }
+  try { LESSONS = (await (await fetch('./reviewer/lessons.json')).json()).filter(l => !l.until || l.until >= today()); }
   catch (e) { LESSONS = []; }
   return LESSONS;
 }
