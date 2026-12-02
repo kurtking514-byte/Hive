@@ -22,6 +22,17 @@
   "until": "2026-12-05"
  },
  {
+  "id": "cc7-pointers",
+  "subject": "CC7",
+  "tab": "Exam Pointers",
+  "title": "Finals Pointers: Lectures 7 to 9",
+  "notes": true,
+  "quiz": 30,
+  "course": "BSCS",
+  "exam": "Finals",
+  "until": "2026-12-05"
+ },
+ {
   "id": "1",
   "subject": "CC2",
   "tab": "Lesson 1",

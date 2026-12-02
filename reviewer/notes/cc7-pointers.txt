@@ -1,0 +1,107 @@
+Finals Pointers: Lectures 7 to 9
+Temporary reviewer for the CC7 finals. Hidden after December 5.
+
+WHAT THE EXAM HAS
+⚙ Coverage: Lecture 7 (Context), Lecture 8 (Measuring UX), Lecture 9 (Quality Testing).
+⚙ 15 points multiple choice, 15 points identification, 30 points essay.
+⚙ Identification means writing the exact term, so learn the spelling of every term below.
+
+LECTURE 7: CONTEXT
+★ Context: also known as paradigm; how the human-computer interaction will be formed. It looks for strategies to build interactive, usable systems.
+★ User Interface (UI): the look, feel, presentation, and interactivity of the system. Goal: intuitive use. Closely tied to graphic design.
+★ User Experience (UX): how the user interacts with the system (getting to pages, moving between pages, using it without help). Goal: a pleasant experience.
+★ UI is a part of UX. UI is graphic design; UX is system analysis.
+★ Graphic design: the art, science, and profession of presenting information using visual elements.
+⚙ Elements of graphic design: color and texture; line, shape, and form; space and size; typography.
+⚙ Factors of graphic design: balance; proximity and alignment; contrast; repetition and movement; white space.
+
+THE THREE DESIGN PRINCIPLES
+⚙ Learnability: predictability, synthesizability, familiarity, generalizability, consistency.
+⚙ Flexibility: multithreading, task migratability, task substitutivity, customizability.
+⚙ Robustness: observability, recoverability, responsiveness.
+★ Learnability: how easily new users can begin effective interaction and reach maximal performance. It favors recognition over recall.
+★ Predictability: the user can foresee what operations can be done next. Also called operation visibility. Example: dots on an image slider.
+★ Synthesizability: the user can assess the effect of past operations on the current state.
+★ Immediate honesty: the system shows the change right away (pasted files are highlighted). Eventual honesty: the user must discover the change alone (Command Prompt).
+★ Familiarity: prior knowledge from the real world applies to the new system. Example: the floppy disk save icon.
+★ Guessability: matching the user's expectations with how real-world objects work. Metaphor: another way to understand the system. Affordance: the look of an object suggests how to use it.
+★ Generalizability: knowledge of one application carries over to a similar one. Example: Enter opens chat in most online games; Photoshop and Illustrator share tools.
+★ Consistency: sameness in terminology, formatting, and input and output behavior. Example: Facebook's navigation on mobile and desktop.
+★ Flexibility: the many ways a user and the system exchange information.
+★ Multithreading: supporting more than one task at a time. Interleaved: many tasks open, one worked on at a time (many Word documents). Concurrent: many tasks at the same time (Discord call while gaming).
+★ Task migratability: passing tasks between the user and the system. Example: a spell checker suggests but does not auto-correct.
+★ Task substitutivity: equivalent input and output can replace each other. Example: typing line coordinates or drawing the line.
+★ Customizability: adaptability (the user changes it) and adaptivity (the system changes it). Example: themes, wallpaper, font size.
+★ Robustness: the level of support given so users can reach their goals on their own.
+★ Observability: the user can understand the system's internal state from what is shown. Example: progress bars, spinners, error codes (3xx more action needed, 4xx client error like 404, 5xx server error like 500).
+★ Recoverability: reaching the goal after recognizing an error. Forward recovery (negotiation): continue from the current state (the username is kept after a wrong password). Backward recovery (undo): return to a previous state (undo button, Word document recovery).
+★ Responsiveness: the rate of communication between user and system; quick response is better. Example: touch animations, VR screens following head movement.
+
+LECTURE 8: MEASURING UX
+★ Usability: how well a specific user in a specific context can use a product to achieve a defined goal. Measured throughout development.
+★ Metrics: the measurements or criteria used during testing to decide success.
+★ Testing: procedures to make sure the system works based on requirements, and is easy and intuitive for the target user.
+⚙ Usability elements (5 Es): effectiveness, efficiency, engagement, error tolerance, ease of learning.
+★ Performance metrics: show how big an issue is and how many people will meet it.
+⚙ Task success (finished or not), time on task (also task completion time), errors (incorrect user actions), efficiency (cognitive and physical effort), learnability (time and effort to become proficient).
+★ Issue-based metrics: identify what is and is not an issue.
+⚙ Bias sources: participant, task, method, artifact (hardware and software), environment (room, noise), moderator (rapport, comfort).
+★ Self-reported metrics: the user's own view of the system. Collected with a Likert scale, pairs of opposite (bipolar) adjectives, and open-ended questions.
+★ Likert scale: a statement answered by level of agreement (very unsatisfied to very satisfied).
+★ Selection bias: participants are not truly random. Reporting bias: hiding or selectively revealing information. Social desirability bias: giving nicer answers in person or on the phone.
+★ Observer-expectancy effect: the data collector subconsciously influences participants. Avoid it by having someone other than the test monitor collect data, and make surveys anonymous.
+★ Quantitative data: numbers you can average (focus on the top 2 and bottom 2 responses). Qualitative data: words grouped into themes through apriori coding.
+★ Verbal behaviors: what users say. Non-verbal behaviors: emotions seen in face, eye tracking, scan paths, skin conductance, posture, pressure, brain signals, motion.
+★ Usability testing steps: planning, set user tasks, recruit testers, facilitate (moderate). Methods: in-person, remote, guerrilla.
+★ System Usability Scale (SUS): a survey with 10 questions, each answered from 1 (strongly disagree) to 5 (strongly agree).
+
+LECTURE 9: QUALITY TESTING
+★ Quality testing: evaluating software to make sure it meets requirements and works as intended. In HCI it focuses on user experience, usability, and accessibility.
+★ Functional testing: each feature works as intended.
+★ Usability testing: how easy and intuitive the interface is for users, in controlled spaces with moderators.
+★ Performance testing: how the software performs under load and stress; finds bottlenecks.
+★ Accessibility testing: usable by people with disabilities; checks standards like WCAG (Web Content Accessibility Guidelines).
+★ Regression testing: new changes do not break existing features. Full testing checks everything; partial testing checks only what changed.
+⚙ Why test: ensures quality, enhances user experience, cost-effectiveness (early fixes are cheaper), reduces risk.
+★ Software refactoring: restructuring code without changing its external behavior.
+⚙ Benefits: readability, less complexity, maintainability. Techniques: renaming variables or methods, breaking long methods into smaller ones, removing duplicate code, introducing design patterns, simplifying conditions.
+★ Software maintenance: modifying software after release to fix faults, improve performance, or adapt to change.
+★ Corrective: fixes reported bugs (reactive). Perfective: enhances features from user feedback. Adaptive: adjusts to new environments or technology. Preventive: prevents future problems (refactoring, updating documentation).
+⚙ Maintenance challenges: complexity of existing code, evolving requirements, resource allocation, technical debt.
+★ Technical debt: the future cost of shortcuts taken in code now.
+★ Quality management: a structured approach so every part of a project meets quality standards.
+★ Quality Assurance (QA): focuses on the process; prevents defects. Quality Control (QC): tests and inspects the product; finds defects (reactive).
+★ ISO 9001:2015: the international standard for a quality management system (QMS).
+★ Total Quality Management (TQM): improving quality in the whole organization through continuous improvement and all employees.
+⚙ 8 TQM elements: customer focus, total employee involvement, process-centered, integrated system, continuous improvement, fact-based decision making, leadership commitment, communications.
+★ Six Sigma: a data-driven method to reduce defects and variation. Failure rate of only 0.00034% (3.4 defects per million).
+⚙ DMAIC: Define, Measure, Analyze, Improve, Control.
+
+HOW TO WRITE THE ESSAY
+⚙ Start with the definition in the lecture's words.
+⚙ Explain the parts or types, one short paragraph each.
+⚙ Give a real example for each (an app you use works best).
+⚙ End with one or two sentences on why it matters to users.
+EASIER: Define, explain, give examples, conclude. Examples earn the most points.
+
+LIKELY ESSAY TOPICS
+⚙ UI vs UX: define both, say UI is part of UX, then use one app (a bottom navigation bar or a signup form) to show a UI decision and a UX decision.
+⚙ Learnability, flexibility, robustness: define each, name its factors, give one example per factor (slider dots, floppy icon, spell checker, progress bar, undo).
+⚙ How to measure an app's UX: performance metrics (task success, time on task, errors), self-reports (Likert scale, SUS), behavior (eye tracking), and how to avoid bias (anonymous surveys, separate data collector).
+⚙ Types of testing: define functional, usability, performance, accessibility, and regression testing, then explain why testing matters (quality, user experience, cost, risk).
+⚙ Types of maintenance: define corrective, perfective, adaptive, and preventive, each with an example (fixing a crash, adding dark mode, updating for a new Android version, cleaning old code).
+⚙ QA vs QC, TQM, or Six Sigma: define, compare, and walk through DMAIC with a simple problem (slow app login).
+
+SELF-TEST
+Q: Which is part of the other, UI or UX?
+★ UI is part of UX.
+Q: What is predictability also called?
+★ Operation visibility.
+Q: Keeping the username after a wrong password is which kind of recovery?
+★ Forward recovery.
+Q: How many questions does the SUS have?
+★ 10, each with 5 responses.
+Q: Restructuring code without changing what it does is called?
+★ Software refactoring.
+Q: What does DMAIC stand for?
+★ Define, Measure, Analyze, Improve, Control.
