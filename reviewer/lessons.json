@@ -1,5 +1,16 @@
 [
  {
+  "id": "eng100-pointers",
+  "subject": "ENG100",
+  "tab": "Exam Pointers",
+  "title": "Finals Pointers: Letters, Varieties of English, and Speech",
+  "notes": true,
+  "quiz": 35,
+  "course": "BSCS",
+  "exam": "Finals",
+  "until": "2026-12-05"
+ },
+ {
   "id": "1",
   "subject": "CC2",
   "tab": "Lesson 1",
