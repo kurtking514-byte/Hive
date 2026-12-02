@@ -11,6 +11,17 @@
   "until": "2026-12-05"
  },
  {
+  "id": "hist100-pointers",
+  "subject": "HIST100",
+  "tab": "Quiz 3-4 Pointers",
+  "title": "Quiz 3 and 4 Pointers: Constitution, Taxation, Agrarian Reform, and Other Issues",
+  "notes": true,
+  "quiz": 42,
+  "course": "BSCS",
+  "exam": "Finals",
+  "until": "2026-12-05"
+ },
+ {
   "id": "1",
   "subject": "CC2",
   "tab": "Lesson 1",
