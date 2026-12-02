@@ -82,7 +82,9 @@ function remember(mode) { if (st.mode !== mode) { st.mode = mode; save(); } }
 window.addEventListener('hashchange', async () => { await route(); window.scrollTo(0, 0); });
 
 /* ---------------- review: subjects ---------------- */
-const EXAM_ORDER = ['Prelim', 'Midterm', 'Finals'];
+const EXAM_ORDER = ['Prelim', 'Midterm', 'Finals', 'Pointers'];
+/* Short-lived tabs (like exam Pointers): shown only while they have lessons, with only those subjects */
+const TEMP_EXAMS = ['Pointers'];
 const examLabel = e => ({ Prelim: 'Prelims', Midterm: 'Midterms', Finals: 'Finals' }[e] || e);
 /* The exam the school is in now: set on the admin page, saved by the upload page. */
 function currentExam() {
@@ -99,7 +101,8 @@ const lessonFits = (l, sc, ex) => l.exam === ex && (sc === 'all' || !l.course ||
 async function renderReview() {
   const L = await lessons(), sc = scope(), now = currentExam();
   /* tabs: exams that have notes, plus the current one (even when it's still empty) */
-  const exams = EXAM_ORDER.filter(e => e === now || L.some(l => l.exam === e));
+  const exams = EXAM_ORDER.filter(e => e === now ||
+    (TEMP_EXAMS.includes(e) ? L.some(l => lessonFits(l, sc, e)) : L.some(l => l.exam === e)));
   if (!exams.includes(examSel)) examSel = now;
 
   paintCoursePick(sc);
@@ -109,7 +112,8 @@ async function renderReview() {
   const ids = [...new Set([...SUBJECTS.map(s => s.id), ...L.map(l => l.subject)])];
   const visible = ids.map(subjectInfo)
     .filter(s => sc === 'all' || isShared(s) || s.courses.includes(sc))
-    .filter(s => !s.exams || s.exams.includes(examSel));   // e.g. NSTP1 has no Midterm exam
+    .filter(s => !s.exams || s.exams.includes(examSel))   // e.g. NSTP1 has no Midterm exam
+    .filter(s => !TEMP_EXAMS.includes(examSel) || L.some(l => l.subject === s.id && lessonFits(l, sc, examSel)));
   /* Subjects are cells in a hive: rows nest into each other's gaps, and the shape is
      mirror-symmetric (same rule as the course picker). Subjects with notes come first;
      ones with nothing yet are empty dashed cells that lead to Upload. */
