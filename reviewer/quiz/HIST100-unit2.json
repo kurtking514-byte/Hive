@@ -9,7 +9,8 @@
 ],
 "answer": 0,
 "explanation": "Origin asks who made the source, when and where, and how they were connected to the event. Audience and later influence belong to Purpose and Value.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["O-C-P-V-L","★ Origin: who made it, when, where.","★ Content: what it says or shows.","★ Purpose: why and for whom.","★ Value: what we learn from it.","★ Limitation: what it can't answer or whose view is missing."],"notes":["ARGUMENT AND EVIDENCE","★ Historical importance comes from helping answer a meaningful question, not simply from age or fame.","★ Corroboration compares independent evidence to find agreement, conflict, and gaps.","⚙ Compare creators, dates, places, source types, and perspectives before making broad claims.","★ One source cannot stand for an entire society, region, class, or period.","EASIER: Corroboration is checking more than one witness before making a big conclusion."]}
 },
 {
 "q": "A secondary source is generally",
@@ -21,7 +22,8 @@
 ],
 "answer": 1,
 "explanation": "Secondary sources interpret, explain, compare, or synthesize past evidence.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WRITING ANALYSIS","⚙ Order: claim, evidence, reasoning, context, qualification."],"notes":["SOURCE TYPES AND CONTEXT","★ A primary source was created during the period studied or by someone closely connected to the event; examples include documents, speeches, photographs, paintings, cartoons, objects, maps, films, and interviews.","★ A secondary source later interprets, explains, compares, or synthesizes past evidence.","★ Classification depends on the research question: a modern documentary is secondary about earlier events but primary evidence of modern memory.","★ Eyewitness and primary do not mean neutral, accurate, complete, or representative.","⚙ Content analysis examines words, images, claims, symbols, tone, and direct or implied meaning."]}
 },
 {
 "q": "Presentism means",
@@ -33,7 +35,8 @@
 ],
 "answer": 2,
 "explanation": "Presentism ignores historical conditions and applies current assumptions to the past.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY TERMS","★ Content analysis: what the source says. Contextual analysis: the world around it.","★ Presentism: judging the past only by today's values. Avoid it.","★ Bias doesn't make a source useless.","★ Corroboration: comparing independent sources before a big conclusion."],"notes":["SOURCE TYPES AND CONTEXT","★ Eyewitness and primary do not mean neutral, accurate, complete, or representative.","⚙ Content analysis examines words, images, claims, symbols, tone, and direct or implied meaning.","⚙ Contextual analysis examines creator background, period, audience, institutions, conflicts, and power relations.","★ Historical perspective reconstructs past conditions and choices; presentism judges the past only through current assumptions.","★ Point of view is the creator's position; bias is a tendency to select, emphasize, label, or omit perspectives. Bias does not make a source useless."]}
 },
 {
 "q": "A source's main argument is",
@@ -45,7 +48,8 @@
 ],
 "answer": 0,
 "explanation": "The main argument is the central message the creator wants the audience to accept. It is not every detail in the source, and not a historian's later judgment.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition.","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness.","⚙ The flag was sewn in Hong Kong by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan."],"notes":["ARGUMENT AND EVIDENCE","★ Main argument is the central message the creator wants the audience to accept.","⚙ Find repeated claims, reasons, examples, emotional or legal language, tone, and what the audience is meant to believe, feel, or do.","⚙ Separate direct evidence from opinion or interpretation.","★ Historical importance comes from helping answer a meaningful question, not simply from age or fame.","★ Corroboration compares independent evidence to find agreement, conflict, and gaps."]}
 },
 {
 "q": "Corroboration is",
@@ -57,7 +61,8 @@
 ],
 "answer": 1,
 "explanation": "Corroboration compares independent evidence to find where sources agree, conflict, or leave gaps. It does not mean throwing out biased sources.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY TERMS","★ Content analysis: what the source says. Contextual analysis: the world around it.","★ Presentism: judging the past only by today's values. Avoid it.","★ Bias doesn't make a source useless.","★ Corroboration: comparing independent sources before a big conclusion."],"notes":["ARGUMENT AND EVIDENCE","⚙ Separate direct evidence from opinion or interpretation.","★ Historical importance comes from helping answer a meaningful question, not simply from age or fame.","★ Corroboration compares independent evidence to find agreement, conflict, and gaps.","⚙ Compare creators, dates, places, source types, and perspectives before making broad claims.","★ One source cannot stand for an entire society, region, class, or period."]}
 },
 {
 "q": "Customs of the Tagalogs is a",
@@ -69,7 +74,8 @@
 ],
 "answer": 3,
 "explanation": "Juan de Plasencia's Customs of the Tagalogs is a late-sixteenth-century chronicle and colonial ethnographic account by a Spanish Franciscan missionary. It is a primary source, not a later compilation.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Juan de Plasencia, Customs of the Tagalogs (late 1500s): Spanish Franciscan account of barangays, datus, social classes, laws.","★ Antonio Pigafetta, First Voyage Around the World (1519-1522): eyewitness of Magellan's expedition.","★ Emilio Jacinto, Kartilya ng Katipunan (1890s): moral rules for members.","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition."],"notes":["SELECTED PHILIPPINE SOURCES","★ Juan de Plasencia's late-sixteenth-century Customs of the Tagalogs is a chronicle and colonial ethnographic account by a Spanish Franciscan missionary.","★ Plasencia describes barangays, datus, social classes, marriage, dowry, inheritance, laws, justice, debt, and religious beliefs, showing organized Tagalog political, legal, social, and religious systems.","★ His missionary-colonial lens, Christian categories, Spanish-language assumptions, Tagalog focus, and Spanish contact limit generalization.","⚙ Use specific evidence, make cautious inferences, and corroborate Plasencia with early accounts, archaeology, material culture, indigenous terms, later ethnography, and evidence from other regions.","★ Antonio Pigafetta's 1519-1522 First Voyage Around the World is an eyewitness travel account from Magellan's expedition."]}
 },
 {
 "q": "Who prepared the 1898 Declaration of Independence?",
@@ -81,7 +87,8 @@
 ],
 "answer": 2,
 "explanation": "Ambrosio Rianzares Bautista prepared the Act of the Declaration of Philippine Independence, proclaimed June 12, 1898. Emilio Jacinto wrote the Kartilya, and Pigafetta wrote about Magellan's voyage.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Antonio Pigafetta, First Voyage Around the World (1519-1522): eyewitness of Magellan's expedition.","★ Emilio Jacinto, Kartilya ng Katipunan (1890s): moral rules for members.","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition.","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness."],"notes":["SELECTED PHILIPPINE SOURCES","★ Emilio Jacinto's 1890s Kartilya ng Katipunan presents membership as moral commitment: discipline, honor, reason, integrity, equality, respect, service, patriotism, and duty.","★ The Kartilya connects honorable individuals, respectful communities, and collective freedom.","★ Ambrosio Rianzares Bautista prepared the Act of the Declaration of Philippine Independence, proclaimed June 12, 1898.","★ The Declaration argues colonial abuses justified separation from Spain and claims sovereignty; it addresses local and foreign audiences during the Spanish-American War.","★ Its praise of American protection amid U.S. nonrecognition, revolutionary leadership perspective, and unequal representation of social and regional views require context and comparison."]}
 },
 {
 "q": "Spoliarium is",
@@ -93,7 +100,8 @@
 ],
 "answer": 3,
 "explanation": "Juan Luna's Spoliarium (1884) shows defeated gladiators, and its nationalist meaning came from later interpretation. It is a painting, not a photograph, and the 1955 flag painting is Amorsolo's.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Emilio Jacinto, Kartilya ng Katipunan (1890s): moral rules for members.","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition.","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness.","⚙ The flag was sewn in Hong Kong by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad."],"notes":["SELECTED PHILIPPINE SOURCES","★ The Declaration argues colonial abuses justified separation from Spain and claims sovereignty; it addresses local and foreign audiences during the Spanish-American War.","★ Its praise of American protection amid U.S. nonrecognition, revolutionary leadership perspective, and unequal representation of social and regional views require context and comparison.","★ Juan Luna's Spoliarium (1884) depicts defeated gladiators and won a gold medal at the Madrid Exposition.","★ Its bodies, workers, grieving figures, darkness, and lighting support interpretations of suffering, violence, spectacle, defeat, and grief; its colonial-nationalist meaning is later interpretation, not a photograph of a Philippine event.","★ Fernando Amorsolo painted The Making of the Philippine Flag in 1955, retrospectively depicting the flag sewn in Hong Kong in 1898 by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad."]}
 },
 {
 "q": "Amorsolo painted The Making of the Philippine Flag in",
@@ -105,7 +113,8 @@
 ],
 "answer": 0,
 "explanation": "Amorsolo painted it in 1955, looking back on the flag sewn in 1898. That makes it evidence of later national memory, not an eyewitness picture of 1898.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition.","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness.","⚙ The flag was sewn in Hong Kong by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan."],"notes":["SELECTED PHILIPPINE SOURCES","★ Juan Luna's Spoliarium (1884) depicts defeated gladiators and won a gold medal at the Madrid Exposition.","★ Its bodies, workers, grieving figures, darkness, and lighting support interpretations of suffering, violence, spectacle, defeat, and grief; its colonial-nationalist meaning is later interpretation, not a photograph of a Philippine event.","★ Fernando Amorsolo painted The Making of the Philippine Flag in 1955, retrospectively depicting the flag sewn in Hong Kong in 1898 by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ Amorsolo's painting is evidence of later national memory, not eyewitness visual evidence of 1898.","⚙ For paintings, describe visible features first, then interpret composition, color, light, gesture, scale, and symbols in context."]}
 },
 {
 "q": "Which distinction is correct?",
@@ -117,7 +126,8 @@
 ],
 "answer": 1,
 "explanation": "The individual cartoons (1900-1941) are primary because they come from the period. The 1985 McCoy-Roces book is secondary because it collects them later.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness.","⚙ The flag was sewn in Hong Kong by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan.","★ Corazon Aquino: spoke to the US Congress, September 18, 1986.","★ Ethos is credibility, pathos is emotion, logos is reasoning."],"notes":["SELECTED PHILIPPINE SOURCES","★ Amorsolo's painting is evidence of later national memory, not eyewitness visual evidence of 1898.","⚙ For paintings, describe visible features first, then interpret composition, color, light, gesture, scale, and symbols in context.","★ Individual American-era cartoons from 1900-1941 are primary sources; the 1985 McCoy-Roces book is a secondary compilation.","⚙ Decode a cartoon by identifying characters and symbols, examining exaggeration, reading caption, finding irony or criticism, and connecting it to context.","★ “Wherever You Go, We Will Follow” (1917) uses Uncle Sam and Little Juan to criticize the contradiction between promoting freedom abroad and withholding independence."]}
 },
 {
 "q": "Ethos refers to appeal through",
@@ -129,7 +139,8 @@
 ],
 "answer": 1,
 "explanation": "Ethos appeals through credibility. Pathos appeals through emotion, and logos appeals through reasoning.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan.","★ Corazon Aquino: spoke to the US Congress, September 18, 1986.","★ Ethos is credibility, pathos is emotion, logos is reasoning.","★ Jones Act (1916): promised eventual independence.","★ Leonard Wood: Governor-General. His rule led to the 1923 Cabinet Crisis."],"notes":["SELECTED PHILIPPINE SOURCES","⚙ For film, distinguish historical evidence from narration, editing, reenactments, music, visuals, labels, maps, and expert selection.","★ Corazon C. Aquino addressed the U.S. Congress on September 18, 1986, after People Power and constitutional restoration; she argued democracy needed support while the Philippines rebuilt.","★ Ethos appeals to credibility, pathos to emotion, and logos to reasoning.","★ Filipino grievances against Governor-General Leonard Wood concern autonomy, executive power, and Filipino institutions.","★ The 1916 Jones Act expanded elected Filipino institutions and promised eventual independence once stable government was established."]}
 },
 {
 "q": "The Conley dispute helped trigger the",
@@ -141,7 +152,8 @@
 ],
 "answer": 2,
 "explanation": "Governor-General Wood's strong executive control and the Conley dispute helped trigger the 1923 Cabinet Crisis. The Declaration was in 1898 and Aquino's speech was in 1986.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan.","★ Corazon Aquino: spoke to the US Congress, September 18, 1986.","★ Ethos is credibility, pathos is emotion, logos is reasoning.","★ Jones Act (1916): promised eventual independence.","★ Leonard Wood: Governor-General. His rule led to the 1923 Cabinet Crisis."],"notes":["SELECTED PHILIPPINE SOURCES","★ Ethos appeals to credibility, pathos to emotion, and logos to reasoning.","★ Filipino grievances against Governor-General Leonard Wood concern autonomy, executive power, and Filipino institutions.","★ The 1916 Jones Act expanded elected Filipino institutions and promised eventual independence once stable government was established.","★ Wood's stronger executive supervision and the Conley dispute helped trigger the 1923 Cabinet Crisis; a 1926 protest accused him of arbitrary acts and usurpations.","★ The Wood grievance preserves elite constitutional arguments but does not represent every group or Filipino view."]}
 },
 {
 "q": "Which O-C-P-V-L element asks what a source cannot answer?",
@@ -153,7 +165,8 @@
 ],
 "answer": 3,
 "explanation": "Limitation identifies silences and questions not answerable by the source alone.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["O-C-P-V-L","★ Origin: who made it, when, where.","★ Content: what it says or shows.","★ Purpose: why and for whom.","★ Value: what we learn from it.","★ Limitation: what it can't answer or whose view is missing."],"notes":["MODULE PURPOSE","⚙ Content: words, images, symbols, claims, actions, and details present.","⚙ Purpose: why it was created and for whom.","⚙ Value: what historians can learn from it.","⚙ Limitation: what it cannot answer, whose perspective is missing, and how creator's position shapes it.","EASIER: Use O-C-P-V-L as a checklist: who, what, why, what useful, and what missing?"]}
 },
 {
 "q": "A primary source is evidence",
@@ -165,7 +178,8 @@
 ],
 "answer": 0,
 "explanation": "A primary source was created during the period or by someone closely connected to the event. Being primary does not make it unbiased or more reliable than a secondary work.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WRITING ANALYSIS","⚙ Order: claim, evidence, reasoning, context, qualification."],"notes":["SOURCE TYPES AND CONTEXT","★ A primary source was created during the period studied or by someone closely connected to the event; examples include documents, speeches, photographs, paintings, cartoons, objects, maps, films, and interviews.","★ A secondary source later interprets, explains, compares, or synthesizes past evidence.","★ Classification depends on the research question: a modern documentary is secondary about earlier events but primary evidence of modern memory.","★ Eyewitness and primary do not mean neutral, accurate, complete, or representative.","⚙ Content analysis examines words, images, claims, symbols, tone, and direct or implied meaning."]}
 },
 {
 "q": "Point of view means",
@@ -177,7 +191,8 @@
 ],
 "answer": 1,
 "explanation": "Point of view is the creator's position: where they stand when they see and explain an event. It is not the date or a list of facts.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["O-C-P-V-L","★ Origin: who made it, when, where.","★ Content: what it says or shows.","★ Purpose: why and for whom.","★ Value: what we learn from it.","★ Limitation: what it can't answer or whose view is missing."],"notes":["SOURCE TYPES AND CONTEXT","★ Eyewitness and primary do not mean neutral, accurate, complete, or representative.","⚙ Content analysis examines words, images, claims, symbols, tone, and direct or implied meaning.","⚙ Contextual analysis examines creator background, period, audience, institutions, conflicts, and power relations.","★ Historical perspective reconstructs past conditions and choices; presentism judges the past only through current assumptions.","★ Point of view is the creator's position; bias is a tendency to select, emphasize, label, or omit perspectives. Bias does not make a source useless."]}
 },
 {
 "q": "Which is a limitation of Plasencia?",
@@ -189,7 +204,8 @@
 ],
 "answer": 2,
 "explanation": "Plasencia wrote as a Spanish missionary using Christian categories and focused on Tagalog areas, so his account cannot speak for all communities. It does contain rich social content.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Juan de Plasencia, Customs of the Tagalogs (late 1500s): Spanish Franciscan account of barangays, datus, social classes, laws.","★ Antonio Pigafetta, First Voyage Around the World (1519-1522): eyewitness of Magellan's expedition.","★ Emilio Jacinto, Kartilya ng Katipunan (1890s): moral rules for members.","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition."],"notes":["SELECTED PHILIPPINE SOURCES","★ Juan de Plasencia's late-sixteenth-century Customs of the Tagalogs is a chronicle and colonial ethnographic account by a Spanish Franciscan missionary.","★ Plasencia describes barangays, datus, social classes, marriage, dowry, inheritance, laws, justice, debt, and religious beliefs, showing organized Tagalog political, legal, social, and religious systems.","★ His missionary-colonial lens, Christian categories, Spanish-language assumptions, Tagalog focus, and Spanish contact limit generalization.","⚙ Use specific evidence, make cautious inferences, and corroborate Plasencia with early accounts, archaeology, material culture, indigenous terms, later ethnography, and evidence from other regions.","★ Antonio Pigafetta's 1519-1522 First Voyage Around the World is an eyewitness travel account from Magellan's expedition."]}
 },
 {
 "q": "Which limits Pigafetta's account?",
@@ -201,7 +217,8 @@
 ],
 "answer": 3,
 "explanation": "Pigafetta faced translation barriers and used European labels and expedition viewpoints, so he may have misunderstood what he saw. He did record trade and Visayan encounters.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Juan de Plasencia, Customs of the Tagalogs (late 1500s): Spanish Franciscan account of barangays, datus, social classes, laws.","★ Antonio Pigafetta, First Voyage Around the World (1519-1522): eyewitness of Magellan's expedition.","★ Emilio Jacinto, Kartilya ng Katipunan (1890s): moral rules for members.","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition."],"notes":["SELECTED PHILIPPINE SOURCES","★ Pigafetta records routes, islands, names, food, rituals, rulers, trade, ceremonies, and conflict during early European contact with Visayan communities.","★ His Cebu account records ships, banners, artillery, interpreters, negotiation, tribute, and trade; local protocols and trade existed before European arrival.","★ Translation barriers, possible misunderstanding, European labels, and expedition perspective limit Pigafetta's account.","⚙ Separate observation from cultural interpretation, compare local evidence, notice power, and avoid projecting later nationalism onto 1521.","★ Emilio Jacinto's 1890s Kartilya ng Katipunan presents membership as moral commitment: discipline, honor, reason, integrity, equality, respect, service, patriotism, and duty."]}
 },
 {
 "q": "The Declaration argues that",
@@ -213,7 +230,8 @@
 ],
 "answer": 0,
 "explanation": "The Declaration argues that Spanish colonial abuses justified separation from Spain and a claim to sovereignty. The U.S. did not recognize this independence in 1898.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Antonio Pigafetta, First Voyage Around the World (1519-1522): eyewitness of Magellan's expedition.","★ Emilio Jacinto, Kartilya ng Katipunan (1890s): moral rules for members.","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition.","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness."],"notes":["SELECTED PHILIPPINE SOURCES","★ The Kartilya connects honorable individuals, respectful communities, and collective freedom.","★ Ambrosio Rianzares Bautista prepared the Act of the Declaration of Philippine Independence, proclaimed June 12, 1898.","★ The Declaration argues colonial abuses justified separation from Spain and claims sovereignty; it addresses local and foreign audiences during the Spanish-American War.","★ Its praise of American protection amid U.S. nonrecognition, revolutionary leadership perspective, and unequal representation of social and regional views require context and comparison.","★ Juan Luna's Spoliarium (1884) depicts defeated gladiators and won a gold medal at the Madrid Exposition."]}
 },
 {
 "q": "Who sewed the Philippine flag in Hong Kong in 1898?",
@@ -225,7 +243,8 @@
 ],
 "answer": 2,
 "explanation": "Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad sewed the flag in Hong Kong in 1898. Amorsolo only painted the scene later, in 1955.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition.","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness.","⚙ The flag was sewn in Hong Kong by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan.","★ Corazon Aquino: spoke to the US Congress, September 18, 1986."],"notes":["SELECTED PHILIPPINE SOURCES","★ Juan Luna's Spoliarium (1884) depicts defeated gladiators and won a gold medal at the Madrid Exposition.","★ Its bodies, workers, grieving figures, darkness, and lighting support interpretations of suffering, violence, spectacle, defeat, and grief; its colonial-nationalist meaning is later interpretation, not a photograph of a Philippine event.","★ Fernando Amorsolo painted The Making of the Philippine Flag in 1955, retrospectively depicting the flag sewn in Hong Kong in 1898 by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ Amorsolo's painting is evidence of later national memory, not eyewitness visual evidence of 1898.","⚙ For paintings, describe visible features first, then interpret composition, color, light, gesture, scale, and symbols in context."]}
 },
 {
 "q": "The Jones Act of 1916",
@@ -237,7 +256,8 @@
 ],
 "answer": 0,
 "explanation": "It expanded elected institutions and promised eventual independence once stable government was established.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan.","★ Corazon Aquino: spoke to the US Congress, September 18, 1986.","★ Ethos is credibility, pathos is emotion, logos is reasoning.","★ Jones Act (1916): promised eventual independence.","★ Leonard Wood: Governor-General. His rule led to the 1923 Cabinet Crisis."],"notes":["SELECTED PHILIPPINE SOURCES","★ Ethos appeals to credibility, pathos to emotion, and logos to reasoning.","★ Filipino grievances against Governor-General Leonard Wood concern autonomy, executive power, and Filipino institutions.","★ The 1916 Jones Act expanded elected Filipino institutions and promised eventual independence once stable government was established.","★ Wood's stronger executive supervision and the Conley dispute helped trigger the 1923 Cabinet Crisis; a 1926 protest accused him of arbitrary acts and usurpations.","★ The Wood grievance preserves elite constitutional arguments but does not represent every group or Filipino view."]}
 },
 {
 "q": "The five-part source-analysis paragraph order is",
@@ -249,7 +269,8 @@
 ],
 "answer": 2,
 "explanation": "A source-analysis paragraph goes claim, evidence, reasoning, context, qualification. Origin, purpose, content, value, limitation is the O-C-P-V-L checklist, not the paragraph order.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WRITING ANALYSIS","⚙ Order: claim, evidence, reasoning, context, qualification."],"notes":["WRITING ANALYSIS","★ A source-analysis paragraph makes a claim supported by evidence and reasoning, not summary alone.","⚙ Use this order: claim, evidence, reasoning, context, qualification.","⚙ State what the source explains, provide a specific detail, show how it supports the claim, connect historical context, and name a perspective or limitation.","★ Avoid summary without a claim, calling biased sources useless, presentism, treating art as photograph, confusing compilation with original, and treating one source as whole history.","⚙ Build analysis from claim, evidence, context, perspective, and corroboration."]}
 },
 {
 "q": "A student calls a biased source useless. Best response?",
@@ -261,7 +282,8 @@
 ],
 "answer": 3,
 "explanation": "A biased source is still useful: explain how the creator's viewpoint shapes it and what it can still reveal, such as loyalties, interests, and audience. Bias does not make every claim false.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY TERMS","★ Content analysis: what the source says. Contextual analysis: the world around it.","★ Presentism: judging the past only by today's values. Avoid it.","★ Bias doesn't make a source useless.","★ Corroboration: comparing independent sources before a big conclusion."],"notes":["MODULE PURPOSE","⚙ Content: words, images, symbols, claims, actions, and details present.","⚙ Purpose: why it was created and for whom.","⚙ Value: what historians can learn from it.","⚙ Limitation: what it cannot answer, whose perspective is missing, and how creator's position shapes it.","EASIER: Use O-C-P-V-L as a checklist: who, what, why, what useful, and what missing?"]}
 },
 {
 "q": "A 2008 documentary studied as evidence of 2000s memory is",
@@ -273,7 +295,8 @@
 ],
 "answer": 0,
 "explanation": "Source type depends on the question. The 2008 film is primary evidence of how people in the 2000s remembered the past, but secondary for the earlier raiding it shows.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WRITING ANALYSIS","⚙ Order: claim, evidence, reasoning, context, qualification."],"notes":["SOURCE TYPES AND CONTEXT","★ A primary source was created during the period studied or by someone closely connected to the event; examples include documents, speeches, photographs, paintings, cartoons, objects, maps, films, and interviews.","★ A secondary source later interprets, explains, compares, or synthesizes past evidence.","★ Classification depends on the research question: a modern documentary is secondary about earlier events but primary evidence of modern memory.","★ Eyewitness and primary do not mean neutral, accurate, complete, or representative.","⚙ Content analysis examines words, images, claims, symbols, tone, and direct or implied meaning."]}
 },
 {
 "q": "How should a painting close reading begin?",
@@ -285,7 +308,8 @@
 ],
 "answer": 2,
 "explanation": "First describe what is visible, then interpret composition, color, light, gesture, and symbols in context. A painting should not be treated like a photograph.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY TERMS","★ Content analysis: what the source says. Contextual analysis: the world around it.","★ Presentism: judging the past only by today's values. Avoid it.","★ Bias doesn't make a source useless.","★ Corroboration: comparing independent sources before a big conclusion."],"notes":["SELECTED PHILIPPINE SOURCES","★ Fernando Amorsolo painted The Making of the Philippine Flag in 1955, retrospectively depicting the flag sewn in Hong Kong in 1898 by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ Amorsolo's painting is evidence of later national memory, not eyewitness visual evidence of 1898.","⚙ For paintings, describe visible features first, then interpret composition, color, light, gesture, scale, and symbols in context.","★ Individual American-era cartoons from 1900-1941 are primary sources; the 1985 McCoy-Roces book is a secondary compilation.","⚙ Decode a cartoon by identifying characters and symbols, examining exaggeration, reading caption, finding irony or criticism, and connecting it to context."]}
 },
 {
 "q": "Which statement about eyewitness evidence is NOT true?",
@@ -297,7 +321,8 @@
 ],
 "answer": 0,
 "explanation": "Being an eyewitness does NOT make a source neutral or complete. Eyewitnesses give close detail, but they can be selective, so their claims still need checking.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WRITING ANALYSIS","⚙ Order: claim, evidence, reasoning, context, qualification."],"notes":["SOURCE TYPES AND CONTEXT","★ A secondary source later interprets, explains, compares, or synthesizes past evidence.","★ Classification depends on the research question: a modern documentary is secondary about earlier events but primary evidence of modern memory.","★ Eyewitness and primary do not mean neutral, accurate, complete, or representative.","⚙ Content analysis examines words, images, claims, symbols, tone, and direct or implied meaning.","⚙ Contextual analysis examines creator background, period, audience, institutions, conflicts, and power relations."]}
 },
 {
 "q": "Which pair is mismatched?",
@@ -309,7 +334,8 @@
 ],
 "answer": 1,
 "explanation": "Ethos is credibility, not logical reasoning. Logical reasoning is logos, and emotion is pathos.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan.","★ Corazon Aquino: spoke to the US Congress, September 18, 1986.","★ Ethos is credibility, pathos is emotion, logos is reasoning.","★ Jones Act (1916): promised eventual independence.","★ Leonard Wood: Governor-General. His rule led to the 1923 Cabinet Crisis."],"notes":["SELECTED PHILIPPINE SOURCES","⚙ For film, distinguish historical evidence from narration, editing, reenactments, music, visuals, labels, maps, and expert selection.","★ Corazon C. Aquino addressed the U.S. Congress on September 18, 1986, after People Power and constitutional restoration; she argued democracy needed support while the Philippines rebuilt.","★ Ethos appeals to credibility, pathos to emotion, and logos to reasoning.","★ Filipino grievances against Governor-General Leonard Wood concern autonomy, executive power, and Filipino institutions.","★ The 1916 Jones Act expanded elected Filipino institutions and promised eventual independence once stable government was established."]}
 },
 {
 "q": "Which claim about the 1917 cartoons is NOT supported?",
@@ -321,7 +347,8 @@
 ],
 "answer": 1,
 "explanation": "One cartoon cannot stand for every Filipino's opinion, so that claim is NOT supported. The cartoons do show political criticism, such as the one on selective justice.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness.","⚙ The flag was sewn in Hong Kong by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan.","★ Corazon Aquino: spoke to the US Congress, September 18, 1986.","★ Ethos is credibility, pathos is emotion, logos is reasoning."],"notes":["SELECTED PHILIPPINE SOURCES","★ Individual American-era cartoons from 1900-1941 are primary sources; the 1985 McCoy-Roces book is a secondary compilation.","⚙ Decode a cartoon by identifying characters and symbols, examining exaggeration, reading caption, finding irony or criticism, and connecting it to context.","★ “Wherever You Go, We Will Follow” (1917) uses Uncle Sam and Little Juan to criticize the contradiction between promoting freedom abroad and withholding independence.","★ A 1917 cartoon contrasts punishment of a poor child over a chicken with powerful “big thieves,” criticizing selective justice; exaggeration needs corroboration.","★ Cartoons reveal public opinion, colonial tensions, elite power, inequality, anxiety, and criticism absent from formal documents, but one cartoon cannot represent every view."]}
 },
 {
 "q": "Which pair is mismatched?",
@@ -333,7 +360,8 @@
 ],
 "answer": 3,
 "explanation": "The Kartilya was written by Emilio Jacinto, not Bautista. Bautista prepared the 1898 Declaration of Independence.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition.","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness.","⚙ The flag was sewn in Hong Kong by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan."],"notes":["SELECTED PHILIPPINE SOURCES","★ Juan Luna's Spoliarium (1884) depicts defeated gladiators and won a gold medal at the Madrid Exposition.","★ Its bodies, workers, grieving figures, darkness, and lighting support interpretations of suffering, violence, spectacle, defeat, and grief; its colonial-nationalist meaning is later interpretation, not a photograph of a Philippine event.","★ Fernando Amorsolo painted The Making of the Philippine Flag in 1955, retrospectively depicting the flag sewn in Hong Kong in 1898 by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ Amorsolo's painting is evidence of later national memory, not eyewitness visual evidence of 1898.","⚙ For paintings, describe visible features first, then interpret composition, color, light, gesture, scale, and symbols in context."]}
 },
 {
 "q": "Which statement about historical importance is NOT true?",
@@ -345,7 +373,8 @@
 ],
 "answer": 1,
 "explanation": "A source is NOT important just because it is old or famous. Its importance comes from the meaningful questions it helps answer.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition.","★ Fernando Amorsolo, The Making of the Philippine Flag (1955): painted long after 1898. It's later memory, not eyewitness.","⚙ The flag was sewn in Hong Kong by Marcela Agoncillo, Lorenza Agoncillo, and Delfina Herbosa de Natividad.","★ American-era cartoons (1900-1941): criticized US rule. Uncle Sam and Little Juan."],"notes":["ARGUMENT AND EVIDENCE","⚙ Find repeated claims, reasons, examples, emotional or legal language, tone, and what the audience is meant to believe, feel, or do.","⚙ Separate direct evidence from opinion or interpretation.","★ Historical importance comes from helping answer a meaningful question, not simply from age or fame.","★ Corroboration compares independent evidence to find agreement, conflict, and gaps.","⚙ Compare creators, dates, places, source types, and perspectives before making broad claims."]}
 },
 {
 "q": "Plasencia's details about datus and barangays best support which inference?",
@@ -357,6 +386,7 @@
 ],
 "answer": 3,
 "explanation": "The account supports organized Tagalog institutions but cannot represent all communities; Spanish contact had begun.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEY SOURCES","★ Juan de Plasencia, Customs of the Tagalogs (late 1500s): Spanish Franciscan account of barangays, datus, social classes, laws.","★ Antonio Pigafetta, First Voyage Around the World (1519-1522): eyewitness of Magellan's expedition.","★ Emilio Jacinto, Kartilya ng Katipunan (1890s): moral rules for members.","★ Ambrosio Rianzares Bautista: wrote the Declaration of Independence, June 12, 1898.","★ Juan Luna, Spoliarium (1884): gold medal at the Madrid Exposition."],"notes":["SELECTED PHILIPPINE SOURCES","★ Juan de Plasencia's late-sixteenth-century Customs of the Tagalogs is a chronicle and colonial ethnographic account by a Spanish Franciscan missionary.","★ Plasencia describes barangays, datus, social classes, marriage, dowry, inheritance, laws, justice, debt, and religious beliefs, showing organized Tagalog political, legal, social, and religious systems.","★ His missionary-colonial lens, Christian categories, Spanish-language assumptions, Tagalog focus, and Spanish contact limit generalization.","⚙ Use specific evidence, make cautious inferences, and corroborate Plasencia with early accounts, archaeology, material culture, indigenous terms, later ethnography, and evidence from other regions.","★ Antonio Pigafetta's 1519-1522 First Voyage Around the World is an eyewitness travel account from Magellan's expedition."]}
 }
 ]

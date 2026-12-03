@@ -9,7 +9,8 @@
 ],
 "answer": 0,
 "explanation": "History is an evidence-based interpretation of the past, built from surviving traces like documents, photos, and artifacts. Dates only put events in order, and no record copies the whole past.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORY","★ History: an evidence-based interpretation of the past, built from surviving traces.","★ Dates give order, sources give evidence, analysis explains meaning.","★ Event: one specific happening. Process: long-term change, like colonization.","⚙ The W's: Who, What, When, Where, Why, How."],"notes":["MEANING AND IMPORTANCE","★ History is an evidence-based interpretation of the past, built by studying surviving traces such as documents, photographs, laws, maps, artifacts, oral testimony, buildings, and digital records.","★ Dates establish sequence; sources provide evidence; analysis explains relationships, causes, significance, perspectives, and limitations.","★ History helps explain identity, society, power, communities, and institutions, and develops evidence-based thinking.","EASIER: Dates order the clues, sources provide clues, and analysis explains what the clues may mean."]}
 },
 {
 "q": "Origin and preservation history is",
@@ -21,7 +22,8 @@
 ],
 "answer": 1,
 "explanation": "Provenance is a source's origin and preservation history: who made it, when and where, and how it reached us. Authenticity asks if it is genuine, and credibility asks if it can be trusted.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THREE SOURCE TESTS","★ Provenance: where is it from? Its origin and history.","★ Authenticity: is it genuine?","★ Credibility: can its claims be trusted for this question?","★ A real source can still be biased or wrong."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Provenance is origin and preservation history: creator, date/place, audience, preservation, and path to the present. Unclear creator, date, archive, or transmission calls for caution.","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”"]}
 },
 {
 "q": "Authenticity asks whether a source is",
@@ -33,7 +35,8 @@
 ],
 "answer": 2,
 "explanation": "Authenticity asks whether a source is genuine or accurately reproduced. Being genuine does not make a source reliable or useful for every claim; that is a separate credibility question.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THREE SOURCE TESTS","★ Provenance: where is it from? Its origin and history.","★ Authenticity: is it genuine?","★ Credibility: can its claims be trusted for this question?","★ A real source can still be biased or wrong."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Provenance is origin and preservation history: creator, date/place, audience, preservation, and path to the present. Unclear creator, date, archive, or transmission calls for caution.","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”"]}
 },
 {
 "q": "Dates primarily establish",
@@ -45,7 +48,8 @@
 ],
 "answer": 1,
 "explanation": "Dates establish sequence, or chronology, so events are not mixed up. Purpose and bias are found by analyzing the source, not by its date.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ Primary does not mean accurate.","⚙ Authentic does not mean credible.","⚙ One photo can't prove a whole event."],"notes":["MEANING AND IMPORTANCE","★ History is an evidence-based interpretation of the past, built by studying surviving traces such as documents, photographs, laws, maps, artifacts, oral testimony, buildings, and digital records.","★ Dates establish sequence; sources provide evidence; analysis explains relationships, causes, significance, perspectives, and limitations.","★ History helps explain identity, society, power, communities, and institutions, and develops evidence-based thinking.","EASIER: Dates order the clues, sources provide clues, and analysis explains what the clues may mean."]}
 },
 {
 "q": "Trustworthiness for a specific historical question is",
@@ -57,7 +61,8 @@
 ],
 "answer": 1,
 "explanation": "Credibility asks whether a source's claims are trustworthy for a specific question. Provenance is about where it came from, and authenticity is about whether it is genuine.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THREE SOURCE TESTS","★ Provenance: where is it from? Its origin and history.","★ Authenticity: is it genuine?","★ Credibility: can its claims be trusted for this question?","★ A real source can still be biased or wrong."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”","EASIER: A real source can still be mistaken or biased."]}
 },
 {
 "q": "WHO asks about",
@@ -69,7 +74,8 @@
 ],
 "answer": 3,
 "explanation": "WHO identifies the participants, including visible and missing voices. Causes are WHY, time is WHEN, and place is WHERE.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THEORY LENSES","★ Linear / Progress: history moves forward.","★ Materialist / Marxist: economy, class, labor, conflict.","★ Annales / Social History: everyday life of ordinary people.","★ Postcolonial / Filipino-centered: Filipino voices and resistance.","★ A lens should explain evidence, not replace it."],"notes":["THE W’S OF HISTORY","★ Who identifies participants and visible or missing voices. What identifies the event or process. When establishes chronology. Where supplies geographical and local context. Why asks causes and significance. How asks change, continuity, and supporting evidence.","★ An event is a specific happening at a time and place; a process is long-term change such as colonization or migration.","★ Before-event sources may show background; during-event sources may show immediate experience; later sources may reflect consequences or memory. Chronology prevents events from being mixed.","★ Historical narratives may preserve leaders and elites more visibly than women, Indigenous peoples, workers, and ordinary citizens.","EASIER: Ask who, what, when, where, why, and how."]}
 },
 {
 "q": "Long-term change unfolding over time is a",
@@ -81,7 +87,8 @@
 ],
 "answer": 3,
 "explanation": "A process is long-term change over time, such as colonization or migration. An event is one specific happening at a set time and place.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORY","★ History: an evidence-based interpretation of the past, built from surviving traces.","★ Dates give order, sources give evidence, analysis explains meaning.","★ Event: one specific happening. Process: long-term change, like colonization.","⚙ The W's: Who, What, When, Where, Why, How."],"notes":["THE W’S OF HISTORY","★ Who identifies participants and visible or missing voices. What identifies the event or process. When establishes chronology. Where supplies geographical and local context. Why asks causes and significance. How asks change, continuity, and supporting evidence.","★ An event is a specific happening at a time and place; a process is long-term change such as colonization or migration.","★ Before-event sources may show background; during-event sources may show immediate experience; later sources may reflect consequences or memory. Chronology prevents events from being mixed.","★ Historical narratives may preserve leaders and elites more visibly than women, Indigenous peoples, workers, and ordinary citizens.","EASIER: Ask who, what, when, where, why, and how."]}
 },
 {
 "q": "Which skill asks what other sources say?",
@@ -93,7 +100,8 @@
 ],
 "answer": 1,
 "explanation": "Corroborating means comparing a source with what other sources say. Sourcing asks who made it and why, and close reading looks at what the source itself says.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORICAL CRITICISM","★ External criticism: checks origin and authenticity (author, date, place, condition).","★ Internal criticism: checks content (wording, purpose, bias, silences).","⚙ Four skills: sourcing, contextualizing, close reading, corroborating."],"notes":["HISTORICAL CRITICISM AND THINKING SKILLS","★ Historical criticism judges authenticity, meaning, accuracy, and reliability.","★ External criticism checks origin/authenticity: authorship, date, place, form (original/copy/translation), condition (altered/damaged/edited), provenance.","★ Internal criticism checks what it says: wording, purpose, audience, bias, plausibility, and silences. A genuine source can be inaccurate or misleading.","★ Sourcing asks who made it and why; contextualizing asks what was happening; close reading asks what it says/shows; corroborating asks what other sources say.","⚙ Source it, contextualize it, read it closely, and compare it with other evidence."]}
 },
 {
 "q": "Which lens emphasizes extraordinary individuals?",
@@ -105,7 +113,8 @@
 ],
 "answer": 2,
 "explanation": "The Great Man, or hero-centered, lens focuses on individuals and their decisions. Annales looks at everyday life, and Materialist looks at economy and class.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THEORY LENSES","★ Great Man: focuses on leaders and individuals.","★ Cyclical: rise, peak, crisis, renewal, repeating.","★ Linear / Progress: history moves forward.","★ Materialist / Marxist: economy, class, labor, conflict.","★ Annales / Social History: everyday life of ordinary people."],"notes":["THEORY LENSES","★ Great Man / Hero-centered: individuals and decisions; useful for leadership and biography, may overlook broader conditions.","★ Cyclical: recurring rise, growth, peak, crisis, breakdown, renewal; change may not repeat neatly.","★ Linear / Progress: forward development; useful for reforms, technology, institutions, may assume later is always better.","★ Materialist / Marxist: economy, class, ownership, labor, conflict; reveals inequality, may underplay culture, religion, choice.","★ Annales / Social History: everyday life and ordinary people, including work, food, belief, communities."]}
 },
 {
 "q": "A law is a",
@@ -117,7 +126,8 @@
 ],
 "answer": 3,
 "explanation": "A law is a written source, like letters and newspapers, because it gives statements and rules in text. Oral sources are interviews and testimonies.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOURCES","★ Primary: from the period itself (diaries, letters, laws, photos). Not automatically accurate.","★ Secondary: interprets primary sources (history books, documentaries).","★ Tertiary: summarizes (encyclopedias, timelines).","⚙ Types: written, visual, oral, material, digital."],"notes":["HISTORICAL SOURCES","★ Written sources (letters, laws, newspapers) offer statements, rules, arguments, accounts. Visual sources (photos, maps, posters) offer visual or spatial evidence.","★ Oral sources (interviews, testimonies) offer memory and spoken perspectives. Material sources (artifacts, buildings, clothing) offer physical clues about life, technology, culture, environment.","★ Digital sources (posts, videos, metadata) require checks of origin and alteration history.","★ Primary sources are from the period or directly connected to it: diaries, letters, photos, maps, laws, speeches, artifacts. They are not automatically accurate.","★ Secondary sources interpret primary sources: history books, journal articles, documentaries. Tertiary sources summarize: encyclopedias, timelines, glossaries."]}
 },
 {
 "q": "Annales / Social History centers",
@@ -129,7 +139,8 @@
 ],
 "answer": 0,
 "explanation": "Annales, or Social History, studies everyday life and ordinary people: their work, food, beliefs, and communities. It is the opposite of focusing on leaders only.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THEORY LENSES","★ Linear / Progress: history moves forward.","★ Materialist / Marxist: economy, class, labor, conflict.","★ Annales / Social History: everyday life of ordinary people.","★ Postcolonial / Filipino-centered: Filipino voices and resistance.","★ A lens should explain evidence, not replace it."],"notes":["THEORY LENSES","★ Linear / Progress: forward development; useful for reforms, technology, institutions, may assume later is always better.","★ Materialist / Marxist: economy, class, ownership, labor, conflict; reveals inequality, may underplay culture, religion, choice.","★ Annales / Social History: everyday life and ordinary people, including work, food, belief, communities.","★ Postcolonial / Filipino-centered: colonial power, Filipino voices, bias, local meaning, resistance, agency, silenced views.","★ A theory lens emphasizes parts of an event; it should explain evidence, not replace it."]}
 },
 {
 "q": "Metadata and upload history are clues for",
@@ -141,7 +152,8 @@
 ],
 "answer": 1,
 "explanation": "Metadata, upload history, and file origin help check whether a digital source is genuine. Material sources are physical objects, checked through clues like paper and ink.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOURCES","★ Primary: from the period itself (diaries, letters, laws, photos). Not automatically accurate.","★ Secondary: interprets primary sources (history books, documentaries).","★ Tertiary: summarizes (encyclopedias, timelines).","⚙ Types: written, visual, oral, material, digital."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Provenance is origin and preservation history: creator, date/place, audience, preservation, and path to the present. Unclear creator, date, archive, or transmission calls for caution.","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”"]}
 },
 {
 "q": "An encyclopedia is generally",
@@ -153,7 +165,8 @@
 ],
 "answer": 2,
 "explanation": "An encyclopedia is tertiary because it summarizes information that others have already studied. Primary sources come from the period itself, and secondary sources interpret them.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOURCES","★ Primary: from the period itself (diaries, letters, laws, photos). Not automatically accurate.","★ Secondary: interprets primary sources (history books, documentaries).","★ Tertiary: summarizes (encyclopedias, timelines).","⚙ Types: written, visual, oral, material, digital."],"notes":["HISTORICAL SOURCES","★ Digital sources (posts, videos, metadata) require checks of origin and alteration history.","★ Primary sources are from the period or directly connected to it: diaries, letters, photos, maps, laws, speeches, artifacts. They are not automatically accurate.","★ Secondary sources interpret primary sources: history books, journal articles, documentaries. Tertiary sources summarize: encyclopedias, timelines, glossaries.","★ Type depends on the research question. Philippine examples: Kartilya ng Katipunan (revolutionary ideals); 1898 Declaration (political claims); Rizal writings (nationalist thought); 1987 Constitution (legal-political framework); old photos/maps (visual-spatial evidence); oral testimony (memory and lived experience).","★ Fame, official status, and age do not remove the need to check authorship, context, purpose, provenance, and limitations. Match claims to what evidence can establish."]}
 },
 {
 "q": "Materialist theory emphasizes",
@@ -165,7 +178,8 @@
 ],
 "answer": 3,
 "explanation": "Materialist, or Marxist, theory focuses on economy, class, ownership, labor, and conflict. Heroic individuals belong to Great Man theory, colonial power to the postcolonial lens, and forward progress to the linear lens.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THEORY LENSES","★ Cyclical: rise, peak, crisis, renewal, repeating.","★ Linear / Progress: history moves forward.","★ Materialist / Marxist: economy, class, labor, conflict.","★ Annales / Social History: everyday life of ordinary people.","★ Postcolonial / Filipino-centered: Filipino voices and resistance."],"notes":["THEORY LENSES","★ Cyclical: recurring rise, growth, peak, crisis, breakdown, renewal; change may not repeat neatly.","★ Linear / Progress: forward development; useful for reforms, technology, institutions, may assume later is always better.","★ Materialist / Marxist: economy, class, ownership, labor, conflict; reveals inequality, may underplay culture, religion, choice.","★ Annales / Social History: everyday life and ordinary people, including work, food, belief, communities.","★ Postcolonial / Filipino-centered: colonial power, Filipino voices, bias, local meaning, resistance, agency, silenced views."]}
 },
 {
 "q": "Which claim is NOT true of primary sources?",
@@ -177,7 +191,8 @@
 ],
 "answer": 0,
 "explanation": "Primary sources are NOT automatically accurate; they can be biased, mistaken, or altered. The other statements are true, since primary sources come from or are closely tied to the period.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOURCES","★ Primary: from the period itself (diaries, letters, laws, photos). Not automatically accurate.","★ Secondary: interprets primary sources (history books, documentaries).","★ Tertiary: summarizes (encyclopedias, timelines).","⚙ Types: written, visual, oral, material, digital."],"notes":["HISTORICAL SOURCES","★ Oral sources (interviews, testimonies) offer memory and spoken perspectives. Material sources (artifacts, buildings, clothing) offer physical clues about life, technology, culture, environment.","★ Digital sources (posts, videos, metadata) require checks of origin and alteration history.","★ Primary sources are from the period or directly connected to it: diaries, letters, photos, maps, laws, speeches, artifacts. They are not automatically accurate.","★ Secondary sources interpret primary sources: history books, journal articles, documentaries. Tertiary sources summarize: encyclopedias, timelines, glossaries.","★ Type depends on the research question. Philippine examples: Kartilya ng Katipunan (revolutionary ideals); 1898 Declaration (political claims); Rizal writings (nationalist thought); 1987 Constitution (legal-political framework); old photos/maps (visual-spatial evidence); oral testimony (memory and lived experience)."]}
 },
 {
 "q": "Which pair is mismatched?",
@@ -189,7 +204,8 @@
 ],
 "answer": 1,
 "explanation": "Metadata belongs to digital sources, not material ones. Material sources are physical objects like artifacts, buildings, and clothing.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOURCES","★ Primary: from the period itself (diaries, letters, laws, photos). Not automatically accurate.","★ Secondary: interprets primary sources (history books, documentaries).","★ Tertiary: summarizes (encyclopedias, timelines).","⚙ Types: written, visual, oral, material, digital."],"notes":["HISTORICAL SOURCES","★ Written sources (letters, laws, newspapers) offer statements, rules, arguments, accounts. Visual sources (photos, maps, posters) offer visual or spatial evidence.","★ Oral sources (interviews, testimonies) offer memory and spoken perspectives. Material sources (artifacts, buildings, clothing) offer physical clues about life, technology, culture, environment.","★ Digital sources (posts, videos, metadata) require checks of origin and alteration history.","★ Primary sources are from the period or directly connected to it: diaries, letters, photos, maps, laws, speeches, artifacts. They are not automatically accurate.","★ Secondary sources interpret primary sources: history books, journal articles, documentaries. Tertiary sources summarize: encyclopedias, timelines, glossaries."]}
 },
 {
 "q": "Source type classification",
@@ -201,7 +217,8 @@
 ],
 "answer": 2,
 "explanation": "Whether a source counts as primary, secondary, or tertiary depends on the research question. Age or fame alone does not decide it.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOURCES","★ Primary: from the period itself (diaries, letters, laws, photos). Not automatically accurate.","★ Secondary: interprets primary sources (history books, documentaries).","★ Tertiary: summarizes (encyclopedias, timelines).","⚙ Types: written, visual, oral, material, digital."],"notes":["HISTORICAL SOURCES","★ Digital sources (posts, videos, metadata) require checks of origin and alteration history.","★ Primary sources are from the period or directly connected to it: diaries, letters, photos, maps, laws, speeches, artifacts. They are not automatically accurate.","★ Secondary sources interpret primary sources: history books, journal articles, documentaries. Tertiary sources summarize: encyclopedias, timelines, glossaries.","★ Type depends on the research question. Philippine examples: Kartilya ng Katipunan (revolutionary ideals); 1898 Declaration (political claims); Rizal writings (nationalist thought); 1987 Constitution (legal-political framework); old photos/maps (visual-spatial evidence); oral testimony (memory and lived experience).","★ Fame, official status, and age do not remove the need to check authorship, context, purpose, provenance, and limitations. Match claims to what evidence can establish."]}
 },
 {
 "q": "Paper, ink, and seals are",
@@ -213,7 +230,8 @@
 ],
 "answer": 0,
 "explanation": "Paper, ink, seals, and signatures are physical clues for checking authenticity. Digital clues are things like metadata and upload history.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORICAL CRITICISM","★ External criticism: checks origin and authenticity (author, date, place, condition).","★ Internal criticism: checks content (wording, purpose, bias, silences).","⚙ Four skills: sourcing, contextualizing, close reading, corroborating."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Provenance is origin and preservation history: creator, date/place, audience, preservation, and path to the present. Unclear creator, date, archive, or transmission calls for caution.","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”"]}
 },
 {
 "q": "Which pair is mismatched?",
@@ -225,7 +243,8 @@
 ],
 "answer": 2,
 "explanation": "Checking whether claims are plausible is internal criticism, which looks at what the source says. External criticism checks origin: authorship, date, place, and form.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORICAL CRITICISM","★ External criticism: checks origin and authenticity (author, date, place, condition).","★ Internal criticism: checks content (wording, purpose, bias, silences).","⚙ Four skills: sourcing, contextualizing, close reading, corroborating."],"notes":["HISTORICAL CRITICISM AND THINKING SKILLS","★ Historical criticism judges authenticity, meaning, accuracy, and reliability.","★ External criticism checks origin/authenticity: authorship, date, place, form (original/copy/translation), condition (altered/damaged/edited), provenance.","★ Internal criticism checks what it says: wording, purpose, audience, bias, plausibility, and silences. A genuine source can be inaccurate or misleading.","★ Sourcing asks who made it and why; contextualizing asks what was happening; close reading asks what it says/shows; corroborating asks what other sources say.","⚙ Source it, contextualize it, read it closely, and compare it with other evidence."]}
 },
 {
 "q": "Which matrix statement is NOT true?",
@@ -237,7 +256,8 @@
 ],
 "answer": 3,
 "explanation": "Provenance, authenticity, and credibility are rated separately, so clear origin does NOT guarantee trustworthy claims. A source can have high provenance but only moderate credibility.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THREE SOURCE TESTS","★ Provenance: where is it from? Its origin and history.","★ Authenticity: is it genuine?","★ Credibility: can its claims be trusted for this question?","★ A real source can still be biased or wrong."],"notes":["SOURCE EVALUATION MATRIX","★ Rate provenance, authenticity, credibility separately as High/Medium/Low; usefulness as Strong/Limited. A source may have clear provenance but moderate credibility, or limited usefulness for a broad claim.","⚙ Evaluate each criterion separately and explain support and limitations."]}
 },
 {
 "q": "Which is a provenance question?",
@@ -249,7 +269,8 @@
 ],
 "answer": 0,
 "explanation": "\"How did it reach us?\" is about preservation and transmission, which is provenance. Questions about wording and viewpoint belong to internal criticism.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THREE SOURCE TESTS","★ Provenance: where is it from? Its origin and history.","★ Authenticity: is it genuine?","★ Credibility: can its claims be trusted for this question?","★ A real source can still be biased or wrong."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Provenance is origin and preservation history: creator, date/place, audience, preservation, and path to the present. Unclear creator, date, archive, or transmission calls for caution.","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”"]}
 },
 {
 "q": "Internal criticism asks",
@@ -261,7 +282,8 @@
 ],
 "answer": 2,
 "explanation": "Internal criticism checks what a source says, including its viewpoint, bias, purpose, and audience. Whether it is a copy, where it was made, and how it was preserved are external questions.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORICAL CRITICISM","★ External criticism: checks origin and authenticity (author, date, place, condition).","★ Internal criticism: checks content (wording, purpose, bias, silences).","⚙ Four skills: sourcing, contextualizing, close reading, corroborating."],"notes":["HISTORICAL CRITICISM AND THINKING SKILLS","★ Historical criticism judges authenticity, meaning, accuracy, and reliability.","★ External criticism checks origin/authenticity: authorship, date, place, form (original/copy/translation), condition (altered/damaged/edited), provenance.","★ Internal criticism checks what it says: wording, purpose, audience, bias, plausibility, and silences. A genuine source can be inaccurate or misleading.","★ Sourcing asks who made it and why; contextualizing asks what was happening; close reading asks what it says/shows; corroborating asks what other sources say.","⚙ Source it, contextualize it, read it closely, and compare it with other evidence."]}
 },
 {
 "q": "Which provenance question checks audience?",
@@ -273,7 +295,8 @@
 ],
 "answer": 3,
 "explanation": "\"For whom was it made?\" asks about the intended audience, which is part of a source's provenance. The other choices ask about place of origin and preservation.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THREE SOURCE TESTS","★ Provenance: where is it from? Its origin and history.","★ Authenticity: is it genuine?","★ Credibility: can its claims be trusted for this question?","★ A real source can still be biased or wrong."],"notes":["HISTORICAL CRITICISM AND THINKING SKILLS","★ Historical criticism judges authenticity, meaning, accuracy, and reliability.","★ External criticism checks origin/authenticity: authorship, date, place, form (original/copy/translation), condition (altered/damaged/edited), provenance.","★ Internal criticism checks what it says: wording, purpose, audience, bias, plausibility, and silences. A genuine source can be inaccurate or misleading.","★ Sourcing asks who made it and why; contextualizing asks what was happening; close reading asks what it says/shows; corroborating asks what other sources say.","⚙ Source it, contextualize it, read it closely, and compare it with other evidence."]}
 },
 {
 "q": "Creator and purpose, then historical setting, means",
@@ -285,7 +308,8 @@
 ],
 "answer": 0,
 "explanation": "Sourcing asks who made it and why, and contextualizing then asks what was happening at the time. Close reading and corroborating come after that.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORICAL CRITICISM","★ External criticism: checks origin and authenticity (author, date, place, condition).","★ Internal criticism: checks content (wording, purpose, bias, silences).","⚙ Four skills: sourcing, contextualizing, close reading, corroborating."],"notes":["HISTORICAL CRITICISM AND THINKING SKILLS","★ Historical criticism judges authenticity, meaning, accuracy, and reliability.","★ External criticism checks origin/authenticity: authorship, date, place, form (original/copy/translation), condition (altered/damaged/edited), provenance.","★ Internal criticism checks what it says: wording, purpose, audience, bias, plausibility, and silences. A genuine source can be inaccurate or misleading.","★ Sourcing asks who made it and why; contextualizing asks what was happening; close reading asks what it says/shows; corroborating asks what other sources say.","⚙ Source it, contextualize it, read it closely, and compare it with other evidence."]}
 },
 {
 "q": "Best evaluation sequence is",
@@ -297,7 +321,8 @@
 ],
 "answer": 1,
 "explanation": "Start with the research question, then assess the source, then explain its limits. Accepting a source or choosing a conclusion before checking skips the evidence.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORY","★ History: an evidence-based interpretation of the past, built from surviving traces.","★ Dates give order, sources give evidence, analysis explains meaning.","★ Event: one specific happening. Process: long-term change, like colonization.","⚙ The W's: Who, What, When, Where, Why, How."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”","EASIER: A real source can still be mistaken or biased."]}
 },
 {
 "q": "A photo alone proves an entire event. Best correction?",
@@ -309,7 +334,8 @@
 ],
 "answer": 0,
 "explanation": "A photo shows one angle and one moment, so it supports only a limited claim about what is inside the frame. Other written or oral sources are needed to explain the whole event.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ Primary does not mean accurate.","⚙ Authentic does not mean credible.","⚙ One photo can't prove a whole event."],"notes":["EXAMPLE: HISTORICAL PHOTOGRAPH","⚙ Claim: “This photo proves the whole event.” Ask who took it, when and where, whether staged/cropped/captioned later, what is outside the frame, and whether written/oral sources corroborate it.","⚙ Match conclusion to evidence. One photo may support a limited claim about its frame but may not explain an entire event.","EASIER: A photo captures one angle and moment; check beyond the frame."]}
 },
 {
 "q": "An anonymous repost has unclear origin. Best assessment?",
@@ -321,7 +347,8 @@
 ],
 "answer": 2,
 "explanation": "If you cannot tell who made it or where it came from, its provenance is unclear, so it must be used with caution. Unclear origin makes credibility less certain, not more.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THREE SOURCE TESTS","★ Provenance: where is it from? Its origin and history.","★ Authenticity: is it genuine?","★ Credibility: can its claims be trusted for this question?","★ A real source can still be biased or wrong."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Provenance is origin and preservation history: creator, date/place, audience, preservation, and path to the present. Unclear creator, date, archive, or transmission calls for caution.","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”"]}
 },
 {
 "q": "A genuine persuasive source may be",
@@ -333,7 +360,8 @@
 ],
 "answer": 3,
 "explanation": "A source can be genuine (authentic) but still biased, so its credibility is limited. Authenticity and credibility are separate tests.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THREE SOURCE TESTS","★ Provenance: where is it from? Its origin and history.","★ Authenticity: is it genuine?","★ Credibility: can its claims be trusted for this question?","★ A real source can still be biased or wrong."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Provenance is origin and preservation history: creator, date/place, audience, preservation, and path to the present. Unclear creator, date, archive, or transmission calls for caution.","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”"]}
 },
 {
 "q": "Which is NOT true of theory lenses?",
@@ -345,7 +373,8 @@
 ],
 "answer": 1,
 "explanation": "Theory lenses do NOT guarantee one interpretation; each one only emphasizes certain parts of an event. They help interpret the past but should not replace evidence.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THEORY LENSES","★ Linear / Progress: history moves forward.","★ Materialist / Marxist: economy, class, labor, conflict.","★ Annales / Social History: everyday life of ordinary people.","★ Postcolonial / Filipino-centered: Filipino voices and resistance.","★ A lens should explain evidence, not replace it."],"notes":["THEORY LENSES","★ Materialist / Marxist: economy, class, ownership, labor, conflict; reveals inequality, may underplay culture, religion, choice.","★ Annales / Social History: everyday life and ordinary people, including work, food, belief, communities.","★ Postcolonial / Filipino-centered: colonial power, Filipino voices, bias, local meaning, resistance, agency, silenced views.","★ A theory lens emphasizes parts of an event; it should explain evidence, not replace it.","EASIER: Lenses focus attention differently; keep checking the evidence."]}
 },
 {
 "q": "Archive catalogs and period-fitting language are",
@@ -357,6 +386,7 @@
 ],
 "answer": 0,
 "explanation": "Archive records and catalogs are expert clues, and language or names that fit the period are content clues. Physical clues are paper and ink, and digital clues are metadata.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["HISTORICAL CRITICISM","★ External criticism: checks origin and authenticity (author, date, place, condition).","★ Internal criticism: checks content (wording, purpose, bias, silences).","⚙ Four skills: sourcing, contextualizing, close reading, corroborating."],"notes":["PROVENANCE, AUTHENTICITY, CREDIBILITY","★ Provenance is origin and preservation history: creator, date/place, audience, preservation, and path to the present. Unclear creator, date, archive, or transmission calls for caution.","★ Authenticity asks if a source is genuine or accurately reproduced. Physical clues: paper, ink, seal, signature. Digital: metadata, upload history, file origin. Content: language, dates, names. Expert: archive records and catalogs.","★ Appearance alone does not prove authenticity; an authentic source can still be biased, inaccurate, or limited.","★ Credibility asks whether claims are trustworthy for a specific question. Assess author knowledge/access/perspective, purpose (inform, persuade, justify, explain), and corroboration from other sources.","★ Provenance asks where from; authenticity asks genuine; credibility asks trustworthy for this question. Explain source limits, not just “reliable/unreliable.”"]}
 }
 ]

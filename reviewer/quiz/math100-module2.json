@@ -9,7 +9,8 @@
 ],
 "answer": 2,
 "explanation": "The universal set is the set of all things relevant to the discussion, written U, and every other set in the problem is a subset of it. The empty set has no elements, the complement of A contains only the elements of U that are not in A, and a proper subset is a subset that is not equal to the larger set.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["BASICS","★ Element: an object in a set. Sets use capital letters and curly brackets, like A = {1, 3, 2, 5}.","★ Roster (tabular) method: list the elements, like {2, 4, 6}.","★ Rule (set-builder) form: describe them, like {x | x is an even integer between 0 and 8}.","⚙ The bar | means \"such that\". \"Between\" leaves out the two end numbers.","★ Universal set U: everything relevant to the problem. The rectangle in a Venn diagram."],"notes":["UNIVERSAL SET","★ The universal set is the set of all things pertinent (relevant) to a given discussion. It is designated by the symbol U.","EASIER: The universal set is the whole world of the problem. Every other set in the problem lives inside it. In a Venn diagram it is the big rectangle.","Playing cards example: the universal set is a deck of ordinary playing cards, and each card is an element of the universal set.","Some subsets of the deck are face cards, numbered cards, suits, and poker hands.","Students example: U = {all students at UC}."]}
 },
 {
 "q": "Set A is a subset of Set B, and B contains at least one element that is not in A. Which term correctly describes A?",
@@ -21,7 +22,8 @@
 ],
 "answer": 0,
 "explanation": "A proper subset is a subset in which the larger set has more elements, so the two sets are not equal. A is not equal to B because B has an extra element. A is not disjoint from B because every element of A is also in B. A is not the complement of B because it is contained in B.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SUBSETS AND EQUALITY","★ Subset: every element of A is also in B.","★ Proper subset: A is a subset of B, and B has more elements.","⚙ Every set is a subset of itself, but not a proper subset of itself.","⚙ {1, 2, 3} is a proper subset of {1, 2, 3, 4, 5}. {1, 2, 6} is not a subset of it, because 6 is missing.","★ Equal sets: exactly the same elements. Order and repeats don't matter."],"notes":["SUBSETS","★ Subset: Set A is a subset of Set B if every element of A is also contained in B.","★ Proper subset: Set A is a proper subset of Set B if A is a subset of B and B has more elements than A, so A and B are not equal.","EASIER: All BSCrim students form a subset of all students at UC. Every BSCrim student is a UC student, but not every UC student is in BSCrim, so it is a proper subset.","Notation: the sideways-U symbol with a line under it means \"is a subset of\". The sideways-U symbol without the line means \"is a proper subset of\". Either symbol with a slash through it means \"is not a subset of\".","When A is a proper subset of B we can also say B contains A, and B is a superset of A."]}
 },
 {
 "q": "The set of all subsets that can be formed from a given set (including the empty set and the set itself) is called the",
@@ -33,7 +35,8 @@
 ],
 "answer": 3,
 "explanation": "The power set P(A) is the set of all subsets of A. For A = {a, b, c} it has 8 members. The universal set is the whole context of a problem, the complement contains elements outside A, and the empty set has no elements.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["POWER SET","★ Power set P(A): all subsets of A, including the empty set and A itself.","★ A set with n elements has $2^{n}$ subsets and $2^{n} - 1$ proper subsets.","⚙ {1, 2, 3} has 8 subsets: empty, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}.","EASIER: Each element is either in or out, so 2 choices per element."],"notes":["THE POWER SET","★ The power set of A, written P(A), is the set of all subsets that can be created from A. It includes the empty set and A itself.","★ If |A| = n, then |P(A)| = $2^{n}$. The cardinality of the power set is 2 to the power of the cardinality of the set.","EASIER: To build a subset, go through each element and decide \"in\" or \"out\". That is 2 choices per element. With n elements the choices multiply: $2 × 2 × \\dots × 2$ (n times) $= 2^{n}$.","⚙ Rule: the number of proper subsets of a set with n elements is $2^{n} - 1$, because we leave out the set itself.","⚙ Rule: always list the empty set and the whole set when you list all subsets."]}
 },
 {
 "q": "Two sets A and B are called disjoint when",
@@ -45,7 +48,8 @@
 ],
 "answer": 1,
 "explanation": "Disjoint sets share no elements, so their intersection is the empty set. Every element of A being in B describes a subset. A union B equal to U describes sets that cover the universe. Containing exactly the same elements describes equal sets.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ 1 is an element of {1, 2}. {1} is a subset of it.","⚙ The empty set has 0 elements. A set holding the empty set has 1.","⚙ It's $2^{n}$ subsets, not 2n.","⚙ De Morgan flips union and intersection.","⚙ You need U before you can find a complement."],"notes":["COMPLEMENT, UNION, INTERSECTION, AND DISJOINT SETS","★ The union of A and B, written A union B, is the set that consists of all elements of A and all elements of B. Elements are listed only once.","★ The intersection of A and B, written A intersect B, is the set of all elements that are in both A and B.","★ Sets A and B are disjoint when A intersect B = the empty set, which means they have no element in common.","EASIER: Union means \"or\": merge the two guest lists and cross out duplicates. Intersection means \"and\": only the people on both lists. Complement means \"not\": everyone in the world U who is not on list A.","EASIER: A bar over the letter, as in the slides, also means complement. In these notes we write A'."]}
 },
 {
 "q": "In set theory, what does the cardinality |A| of a set A measure?",
@@ -57,7 +61,8 @@
 ],
 "answer": 2,
 "explanation": "Cardinality is the number of elements in a set, for example |{1, 3, 2, 5}| = 4. The number of subsets is the cardinality of the power set, 2^|A|. The sum of the elements is not a count. Elements outside A are counted by |A'|, the cardinality of the complement.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["CARDINALITY","★ Cardinality |A| or n(A): the number of elements. Remove repeats first.","⚙ {2, 2, 5, 5, 5, 7} has cardinality 3.","★ Finite set: you can finish counting. Infinite set: counting never ends.","★ Empty set (null set): { } has no elements, so its cardinality is 0. It is a subset of every set.","⚙ A set holding the empty set symbol is NOT empty. It has 1 element."],"notes":["CARDINALITY","★ Cardinality is the number of elements in a set. The symbol is |A|, also written n(A).","A finite set has a countable number of elements, so you can finish counting it.","An infinite set has at least as many elements as the set of natural numbers, so counting never ends.","EASIER: Cardinality is just the headcount of the set. |A| = 4 means \"Set A has 4 elements\".","⚙ Rule: to find |A|, first remove any repeated elements, then count what is left."]}
 },
 {
 "q": "According to De Morgan's laws, for any sets S and T, (S intersect T)' equals",
@@ -69,7 +74,8 @@
 ],
 "answer": 0,
 "explanation": "The complement of an intersection is the union of the complements, so (S intersect T)' = S' union T'. The choice S' intersect T' is the result for (S union T)', which is the other law. The remaining choices complement only one of the sets, which is not part of either law.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["DE MORGAN'S LAWS","★ First law: (S union T)' = S' intersect T'.","★ Second law: (S intersect T)' = S' union T'.","EASIER: Move the prime inside, prime each set, and flip the symbol.","⚙ Shading A' union B' is everything except the overlap, the same as (A intersect B)'."],"notes":["DE MORGAN'S LAWS","★ De Morgan's first law: (S union T)' = S' intersect T'.","★ De Morgan's second law: (S intersect T)' = S' union T'.","In words: the complement of a union is the intersection of the complements, and the complement of an intersection is the union of the complements.","EASIER: Memory trick: to move the prime inside the brackets, apply the prime to each set and flip the symbol (union becomes intersection, intersection becomes union).","⚙ Rule: complements can be taken first and the operation flipped, or the operation can be done first and then the whole result complemented. Both give the same set."]}
 },
 {
 "q": "For any finite sets A and B, which formula correctly gives n(A union B)?",
@@ -81,7 +87,8 @@
 ],
 "answer": 3,
 "explanation": "Adding n(A) and n(B) counts every element of the overlap twice, so the overlap n(A intersect B) must be subtracted once. Using n(A) + n(B) alone forgets to subtract the overlap. Adding the overlap counts it three times. The choice with n(A) - n(B) is not a valid formula.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["COUNTING FORMULA","⚙ Formula:","⚙ $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$","EASIER: Adding both groups counts the overlap twice, so subtract it once.","⚙ Neither is U minus the union. A only is A minus the overlap.","⚙ Cat and dog survey: 100 people, 52 cat, 36 dog, 24 neither. Union is 76, both is 12, cat only 40, dog only 24."],"notes":["THE COUNTING FORMULA","★ Counting formula: $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.","EASIER: n( ) means how many elements. ∪ is union (in A or B) and ∩ is intersection (in both). Adding n(A) and n(B) counts the overlap twice, so subtract it once.","EASIER: If you add n(A) and n(B), the people in both groups are counted twice. Subtract the overlap once to fix it.","⚙ Rule: n(neither) = n(U) - n(A union B).","⚙ Rule: both = n(A) + n(B) - n(A union B). This is the counting formula rearranged."]}
 },
 {
 "q": "Let A = {1, 2, 3, 4}. Which statement is correct?",
@@ -93,7 +100,8 @@
 ],
 "answer": 1,
 "explanation": "The empty set is a subset of every set. {1, 2} is a subset of A, not an element, because A's elements are the numbers 1, 2, 3, 4. The number 1 is an element of A, not a subset. 6 is not in the list, so 6 is not an element of A.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["POWER SET","★ Power set P(A): all subsets of A, including the empty set and A itself.","★ A set with n elements has $2^{n}$ subsets and $2^{n} - 1$ proper subsets.","⚙ {1, 2, 3} has 8 subsets: empty, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}.","EASIER: Each element is either in or out, so 2 choices per element."],"notes":["THE EMPTY SET","★ The empty set (also called the null set) is the set that contains no elements. Its notation is { } or the circle-with-a-slash symbol.","★ The empty set is a subset of every set, including itself.","EASIER: The empty set is an empty box. The box exists, but nothing is inside it.","EASIER: The set {empty set symbol} is NOT the empty set. It is a box that contains one item (the empty box), so its cardinality is 1. The true empty set has cardinality 0.","⚙ Rule: |{ }| = 0."]}
 },
 {
 "q": "To find (V intersect T')' for sets V and T inside a universal set U, which order of steps is correct?",
@@ -105,7 +113,8 @@
 ],
 "answer": 0,
 "explanation": "Work from the inside out: first T', then the intersection of V with T', then the outer complement. Starting from V intersect T complements the wrong pieces. Starting from V' intersect T computes (V' intersect T)', which is a different set. Taking the union of the two complements computes V' union T', which equals (V intersect T)', not (V intersect T')'.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ 1 is an element of {1, 2}. {1} is a subset of it.","⚙ The empty set has 0 elements. A set holding the empty set has 1.","⚙ It's $2^{n}$ subsets, not 2n.","⚙ De Morgan flips union and intersection.","⚙ You need U before you can find a complement."],"notes":["DE MORGAN'S LAWS","★ De Morgan's first law: (S union T)' = S' intersect T'.","★ De Morgan's second law: (S intersect T)' = S' union T'.","In words: the complement of a union is the intersection of the complements, and the complement of an intersection is the union of the complements.","EASIER: Memory trick: to move the prime inside the brackets, apply the prime to each set and flip the symbol (union becomes intersection, intersection becomes union).","⚙ Rule: complements can be taken first and the operation flipped, or the operation can be done first and then the whole result complemented. Both give the same set."]}
 },
 {
 "q": "In a survey of N people, n(A), n(B), and the number who belong to neither group are known. Which order of steps correctly finds the number who belong to both groups?",
@@ -117,7 +126,8 @@
 ],
 "answer": 3,
 "explanation": "First find n(A union B) by taking the ones in neither away from N. Then n(A) + n(B) counts the overlap twice, so subtracting n(A union B) leaves the overlap exactly once. The other orders produce numbers that are not the overlap. For example, if N is 100, n(A) is 52, n(B) is 36 and 24 are in neither, the correct steps give 76, then 88, then 12.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["COUNTING FORMULA","⚙ Formula:","⚙ $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$","EASIER: Adding both groups counts the overlap twice, so subtract it once.","⚙ Neither is U minus the union. A only is A minus the overlap.","⚙ Cat and dog survey: 100 people, 52 cat, 36 dog, 24 neither. Union is 76, both is 12, cat only 40, dog only 24."],"notes":["THE COUNTING FORMULA","★ Counting formula: $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.","EASIER: n( ) means how many elements. ∪ is union (in A or B) and ∩ is intersection (in both). Adding n(A) and n(B) counts the overlap twice, so subtract it once.","EASIER: If you add n(A) and n(B), the people in both groups are counted twice. Subtract the overlap once to fix it.","⚙ Rule: n(neither) = n(U) - n(A union B).","⚙ Rule: both = n(A) + n(B) - n(A union B). This is the counting formula rearranged."]}
 },
 {
 "q": "Which statement is NOT true?",
@@ -129,7 +139,8 @@
 ],
 "answer": 2,
 "explanation": "The empty set is a subset of every set, including itself, so the \"except itself\" statement is false. {1, 2, 3, 4} equals {4, 2, 1, 3} because order does not matter. {1, 2, 2, 3} equals {1, 2, 3} because repeated elements do not change a set. The set of positive numbers less than 0 is empty because no positive number is less than 0.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SUBSETS AND EQUALITY","★ Proper subset: A is a subset of B, and B has more elements.","⚙ Every set is a subset of itself, but not a proper subset of itself.","⚙ {1, 2, 3} is a proper subset of {1, 2, 3, 4, 5}. {1, 2, 6} is not a subset of it, because 6 is missing.","★ Equal sets: exactly the same elements. Order and repeats don't matter.","⚙ {1, 2, 2, 3, 4, 1} equals {1, 2, 3, 4}."],"notes":["EXAMPLE: EMPTY SETS","⚙ B = {x | x is a positive number less than 0}. No positive number is below 0, so B has no elements. B is the empty set.","⚙ A = the set of all COVID 19 cases in a place where nobody has COVID 19. There are no cases, so A is the empty set.","⚙ Added example: C = {x | x is an even number that is also odd}. No number is both, so C = { }."]}
 },
 {
 "q": "Which symbol and meaning pair is mismatched?",
@@ -141,7 +152,8 @@
 ],
 "answer": 1,
 "explanation": "R stands for the real numbers, and the integers are written Z. So the pair R : the integers is mismatched. The other pairs are correct: Z+ is the positive integers, Q is the rational numbers, and Z- is the negative integers.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SPECIAL SETS","⚙ Z integers, Z+ positive integers, Z- negative integers, N natural numbers (1, 2, 3, ...), R real numbers, Q rational numbers.","★ 0 is an integer but neither positive nor negative."],"notes":["SPECIAL SETS","★ Special sets: Z = the integers, Z+ = the positive integers, Z- = the negative integers, N = the natural numbers, R = the real numbers, Q = the rational numbers.","EASIER: Z comes from the German word Zahlen (numbers). Q stands for quotient, because rational numbers are fractions, which are quotients of integers. R is the whole number line.","Zero is an integer, but it is neither positive nor negative, so 0 is in Z but not in Z+ and not in Z-.","In this course the natural numbers N are 1, 2, 3, ... (some books also include 0).","Do not mix up Z (integers) with R (all real numbers). Many real numbers, such as 1.5, are not integers."]}
 },
 {
 "q": "In a group of 60 students, 35 like tea, 28 like coffee, and 10 like neither. How many students like both?",
@@ -153,7 +165,8 @@
 ],
 "answer": 3,
 "explanation": "Students who like tea or coffee:\n$60 - 10 = 50$\nBoth: $35 + 28 - 50 = 63 - 50 = 13$\nCheck: tea only 22, coffee only 15, both 13, neither 10:\n$22 + 15 + 13 + 10 = 60$\nThe value 63 is the plain sum, 3 comes from ignoring the neither group (63 - 60), and 50 is only n(T union C).",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["COUNTING FORMULA","EASIER: Adding both groups counts the overlap twice, so subtract it once.","⚙ Neither is U minus the union. A only is A minus the overlap.","⚙ Cat and dog survey: 100 people, 52 cat, 36 dog, 24 neither. Union is 76, both is 12, cat only 40, dog only 24.","⚙ 100 students, 54 math, 69 history, 35 both. Union is 88, so 12 took neither.","⚙ Probability is the outcomes in the event divided by the total outcomes."],"notes":["EXAMPLE: VENN DIAGRAM PROBLEM 1 (PHYSICS AND STATISTICS)","⚙ In a class of 40 students, 27 like Physics and 25 like Statistics. How many like both? (We assume every student likes at least one of the two subjects.)","⚙ Step 1: n(P union S) = 40, because everyone likes at least one.","⚙ Step 2: both = $27 + 25 - 40 = 52 - 40 = 12$.","⚙ Answer: 12 students like both.","⚙ Check: Physics only: $27 - 12 = 15$. Statistics only: $25 - 12 = 13$. Total: $15 + 13 + 12 = 40$. Correct."]}
 },
 {
 "q": "A set has 5 elements, {a, b, c, d, e}. How many subsets does it have?",
@@ -165,7 +178,8 @@
 ],
 "answer": 2,
 "explanation": "A set with n elements has $2^{n}$ subsets, so a set with 5 elements has:\n$2^{5} = 2 × 2 × 2 × 2 × 2 = 32$\nThe value 31 is the number of proper subsets $(2^{5} - 1)$, 10 comes from wrongly using 2n, and 25 comes from wrongly using $n^{2}$.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["POWER SET","★ Power set P(A): all subsets of A, including the empty set and A itself.","★ A set with n elements has $2^{n}$ subsets and $2^{n} - 1$ proper subsets.","⚙ {1, 2, 3} has 8 subsets: empty, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}.","EASIER: Each element is either in or out, so 2 choices per element."],"notes":["EXAMPLE: HOW SUBSET COUNTS GROW","⚙ The subsets with 1 element are {A}, {B}, {C}, {D}. That is 4 subsets.","⚙ The subset with 0 elements is the empty set. That is 1 subset.","⚙ Total = $1 + 4 + 6 + 4 + 1 = 16 = 2^{4}$.","⚙ The number of possible subsets of a set of size n is $2^{n}$.","⚙ Added example: a set with 5 elements. Subsets: $2^{5} = 32$. Proper subsets: $32 - 1 = 31$"]}
 },
 {
 "q": "Let U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, A = {1, 2, 3, 4, 5}, and B = {4, 5, 6, 7}. Find (A union B)'.",
@@ -177,7 +191,8 @@
 ],
 "answer": 0,
 "explanation": "A union B = {1, 2, 3, 4, 5, 6, 7}, and the elements of U not in it are {8, 9, 10}. Check with De Morgan: A' = {6, 7, 8, 9, 10}, B' = {1, 2, 3, 8, 9, 10}, and A' intersect B' = {8, 9, 10}. {1, 2, 3, 6, 7, 8, 9, 10} is A' union B', which equals (A intersect B)'. {4, 5} is A intersect B. {6, 7, 8, 9, 10} is only A'.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["VENN DIAGRAMS AND OPERATIONS","★ Complement A': everything in U that is not in A.","★ Union (A union B): everything in A or B, listed once.","★ Intersection (A intersect B): only what is in both.","⚙ A = {1, 2, 3, 4, 5}, B = {1, 3, 5, 7, 9}. Union is {1, 2, 3, 4, 5, 7, 9}. Intersection is {1, 3, 5}.","EASIER: Union is \"or\". Intersection is \"and\". Complement is \"not\"."],"notes":["EXAMPLE: EXERCISE 2 (COMPLEMENT OF AN INTERSECTION)","⚙ U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11}, T = {3, 4, 6, 7, 8, 10, 11}, V = {2, 5, 6, 7, 8}.","⚙ Find (V intersect T')'. The choices are A. {1, 3, 4, 6, 7, 8, 9, 10, 11}, B. {3, 4, 10, 11}, C. {1, 3, 4, 6, 8, 9, 10, 11}, D. None of these.","⚙ Step 1: T' = all of U not in T = {1, 2, 5, 9}.","⚙ Step 2: V intersect T' = elements in both {2, 5, 6, 7, 8} and {1, 2, 5, 9} = {2, 5}.","⚙ Step 3: the complement of {2, 5} in U = {1, 3, 4, 6, 7, 8, 9, 10, 11}."]}
 },
 {
 "q": "Let A = {2, 4, 6, 8, 10, 12} and B = {3, 6, 9, 12}. What is |A union B|?",
@@ -189,7 +204,8 @@
 ],
 "answer": 1,
 "explanation": "A union B is {2, 3, 4, 6, 8, 9, 10, 12}, which has 8 elements. Check with the counting formula. A intersect B is {6, 12}, so:\n$n(A \\text{ union } B) = 6 + 4 - 2 = 8$\nThe value 10 comes from adding 6 and 4 without subtracting the overlap, 6 is only |A|, and 2 is only |A intersect B|.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["VENN DIAGRAMS AND OPERATIONS","★ Complement A': everything in U that is not in A.","★ Union (A union B): everything in A or B, listed once.","★ Intersection (A intersect B): only what is in both.","⚙ A = {1, 2, 3, 4, 5}, B = {1, 3, 5, 7, 9}. Union is {1, 2, 3, 4, 5, 7, 9}. Intersection is {1, 3, 5}.","EASIER: Union is \"or\". Intersection is \"and\". Complement is \"not\"."],"notes":["EXAMPLE: VENN DIAGRAM EXAMPLE 2 (ONE SET INSIDE THE OTHER)","⚙ A = {x | x is in Z+ and x ≤ 9}, so A = {1, 2, 3, 4, 5, 6, 7, 8, 9}.","⚙ B = {x | x is in Z+, x is even and x ≤ 8}, so B = {2, 4, 6, 8}.","⚙ Step 1: check each element of B. 2, 4, 6, 8 are all in A. So B is a subset of A, and since A has 9 elements and B has 4, B is a proper subset of A.","⚙ Step 2: A is not a subset of B because 1 is in A but not in B.","⚙ A contains B, so A is a proper superset of B."]}
 },
 {
 "q": "A student claims A = {1, 2, 6} is a subset of B = {1, 2, 3, 4, 5} after checking only 1 and 2. Which conclusion follows from the subset test?",
@@ -201,7 +217,8 @@
 ],
 "answer": 3,
 "explanation": "To be a subset, every element of A must be in B. Since 6 is in A but not B, A is not a subset of B. Having fewer elements or sharing some elements is not enough to establish the subset relation.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SUBSETS AND EQUALITY","★ Proper subset: A is a subset of B, and B has more elements.","⚙ Every set is a subset of itself, but not a proper subset of itself.","⚙ {1, 2, 3} is a proper subset of {1, 2, 3, 4, 5}. {1, 2, 6} is not a subset of it, because 6 is missing.","★ Equal sets: exactly the same elements. Order and repeats don't matter.","⚙ {1, 2, 2, 3, 4, 1} equals {1, 2, 3, 4}."],"notes":["EXAMPLE: TESTING SUBSETS","⚙ Let A = {1, 2, 3} and B = {1, 2, 3, 4, 5}.","⚙ Step 1: 1 is in B, 2 is in B, 3 is in B, so every element of A is in B. A is a subset of B.","⚙ Step 2: A has 3 elements and B has 5 elements, so B has more. A is a proper subset of B.","⚙ Added example: let C = {1, 2, 6} and D = {1, 2, 3, 4, 5}.","⚙ Step 1: 1 is in D and 2 is in D, but 6 is not in D."]}
 },
 {
 "q": "What is the cardinality of {2, 2, 5, 7, 7, 9, 9}?",
@@ -213,7 +230,8 @@
 ],
 "answer": 1,
 "explanation": "Remove repeated elements first: the distinct set is {2, 5, 7, 9}, which has cardinality 4. Counting all seven written entries counts repeats; there are four distinct values, not six or three.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["CARDINALITY","★ Cardinality |A| or n(A): the number of elements. Remove repeats first.","⚙ {2, 2, 5, 5, 5, 7} has cardinality 3.","★ Finite set: you can finish counting. Infinite set: counting never ends.","★ Empty set (null set): { } has no elements, so its cardinality is 0. It is a subset of every set.","⚙ A set holding the empty set symbol is NOT empty. It has 1 element."],"notes":["CARDINALITY","A finite set has a countable number of elements, so you can finish counting it.","An infinite set has at least as many elements as the set of natural numbers, so counting never ends.","EASIER: Cardinality is just the headcount of the set. |A| = 4 means \"Set A has 4 elements\".","⚙ Rule: to find |A|, first remove any repeated elements, then count what is left.","⚙ Rule: the cardinality of an infinite set is written |A| = infinity."]}
 },
 {
 "q": "When are two sets A and B equal?",
@@ -225,7 +243,8 @@
 ],
 "answer": 0,
 "explanation": "Sets are equal exactly when they contain precisely the same elements, which is equivalent to each being a subset of the other. Equal cardinality alone, one-way inclusion, or a shared element does not establish equality.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SUBSETS AND EQUALITY","★ Proper subset: A is a subset of B, and B has more elements.","⚙ Every set is a subset of itself, but not a proper subset of itself.","⚙ {1, 2, 3} is a proper subset of {1, 2, 3, 4, 5}. {1, 2, 6} is not a subset of it, because 6 is missing.","★ Equal sets: exactly the same elements. Order and repeats don't matter.","⚙ {1, 2, 2, 3, 4, 1} equals {1, 2, 3, 4}."],"notes":["SET EQUALITY","EASIER: Sets are like grocery lists where only the items matter. The order you write them in does not matter, and writing an item twice does not add another item.","The order in which the elements are listed is unimportant.","Elements may be repeated in a set definition without increasing the size of the set.","Normally we do not repeat elements, and we write the elements in ascending order, for example {1, 2, 3, 4}.","⚙ Rule: A equals B exactly when A is a subset of B and B is a subset of A."]}
 },
 {
 "q": "Which statement about representing sets in a Venn diagram is NOT true?",
@@ -237,7 +256,8 @@
 ],
 "answer": 2,
 "explanation": "Disjoint sets have no elements in common, so their circles are kept apart rather than overlapped. Shared elements go in an overlap, elements in no set remain inside U but outside the circles, and a subset can be shown by a circle inside another.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["VENN DIAGRAMS AND OPERATIONS","★ Venn diagram: circles (sets) inside a rectangle (U). Overlap means shared elements.","★ Disjoint sets: no elements in common, so the circles don't touch.","★ Complement A': everything in U that is not in A.","★ Union (A union B): everything in A or B, listed once.","★ Intersection (A intersect B): only what is in both."],"notes":["VENN DIAGRAMS","★ A Venn diagram is a picture that shows relationships between sets and their elements.","EASIER: The rectangle is the whole world U. Each circle is a set. Where circles overlap, the elements belong to both sets.","Sets A and B are drawn as circles inside a rectangle, and the rectangle represents the universal set U.","⚙ Step 1: draw a rectangle and label it U.","⚙ Step 2: draw one circle for each set and label it."]}
 },
 {
 "q": "Which term names the method of describing a set by a condition, such as {x | x is a positive even integer less than 10}, read as the set of all x such that x is ...?",
@@ -249,7 +269,8 @@
 ],
 "answer": 3,
 "explanation": "Rule form describes a set by a condition, and the bar means such that. The roster method lists the elements, for example {2, 4, 6, 8}. A Venn diagram is a picture of sets, and the power set P(A) is the set of all subsets of A.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["BASICS","★ Element: an object in a set. Sets use capital letters and curly brackets, like A = {1, 3, 2, 5}.","★ Roster (tabular) method: list the elements, like {2, 4, 6}.","★ Rule (set-builder) form: describe them, like {x | x is an even integer between 0 and 8}.","⚙ The bar | means \"such that\". \"Between\" leaves out the two end numbers.","★ Universal set U: everything relevant to the problem. The rectangle in a Venn diagram."],"notes":["WAYS OF DESCRIBING A SET","★ The roster (tabular) method describes a set by listing its elements, separated by commas, inside braces.","★ The rule form (set-builder form) describes a set by a rule. {x | x is ...} is read \"the set of all x such that x is ...\".","EASIER: Roster is like writing the actual guest list. Rule form is like writing the invitation condition, for example \"everyone who is a multiple of 3\".","EASIER: The bar | means \"such that\".","In these notes the natural numbers start at 1. The word between does not include the two end numbers."]}
 },
 {
 "q": "In a universal set U, which formula gives the number of elements that belong to neither A nor B?",
@@ -261,7 +282,8 @@
 ],
 "answer": 0,
 "explanation": "The elements in neither set are those of U that lie outside A union B:\n$n(\\text{neither}) = n(U) - n(A \\text{ union } B)$\nCheck: if n(U) is 100, n(A) is 54, n(B) is 69 and 35 are in both, then n(A union B) is 88 and neither is 12. The other formulas give:\n$100 - 54 - 69 = -23$, $88 - 100 = -12$, $100 - 35 = 65$",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["COUNTING FORMULA","EASIER: Adding both groups counts the overlap twice, so subtract it once.","⚙ Neither is U minus the union. A only is A minus the overlap.","⚙ Cat and dog survey: 100 people, 52 cat, 36 dog, 24 neither. Union is 76, both is 12, cat only 40, dog only 24.","⚙ 100 students, 54 math, 69 history, 35 both. Union is 88, so 12 took neither.","⚙ Probability is the outcomes in the event divided by the total outcomes."],"notes":["EXAMPLE: VENN DIAGRAM PROBLEM 2 (MATHEMATICS AND HISTORY)","⚙ In a graduating class of 100 students, 54 studied mathematics, 69 studied history, and 35 studied both. How many students took neither subject?","⚙ Step 1: n(M union H) = $54 + 69 - 35 = 123 - 35 = 88$.","⚙ Step 2: neither = $100 - 88 = 12$.","⚙ Answer: 12 students took neither subject.","⚙ Check: math only: $54 - 35 = 19$. History only: $69 - 35 = 34$. Both: 35. Neither: 12. Total: $19 + 34 + 35 + 12 = 100$. Correct."]}
 },
 {
 "q": "A set has n elements. Which expression gives the number of its proper subsets?",
@@ -273,7 +295,8 @@
 ],
 "answer": 1,
 "explanation": "A set with n elements has $2^{n}$ subsets, and the set itself is the one subset that is not proper, so there are $2^{n} - 1$ proper subsets. For {1, 2, 3}:\n$8 - 1 = 7$\nThey are the empty set, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}. The value $2^{n}$ includes the set itself, and the other expressions give 5 and 8 when n is 3.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["POWER SET","★ Power set P(A): all subsets of A, including the empty set and A itself.","★ A set with n elements has $2^{n}$ subsets and $2^{n} - 1$ proper subsets.","⚙ {1, 2, 3} has 8 subsets: empty, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}.","EASIER: Each element is either in or out, so 2 choices per element."],"notes":["THE POWER SET","★ The power set of A, written P(A), is the set of all subsets that can be created from A. It includes the empty set and A itself.","★ If |A| = n, then |P(A)| = $2^{n}$. The cardinality of the power set is 2 to the power of the cardinality of the set.","EASIER: To build a subset, go through each element and decide \"in\" or \"out\". That is 2 choices per element. With n elements the choices multiply: $2 × 2 × \\dots × 2$ (n times) $= 2^{n}$.","⚙ Rule: the number of proper subsets of a set with n elements is $2^{n} - 1$, because we leave out the set itself.","⚙ Rule: always list the empty set and the whole set when you list all subsets."]}
 },
 {
 "q": "Let E be the empty set { }, and let F be the set whose only element is E. Which pair of cardinalities is correct?",
@@ -285,7 +308,8 @@
 ],
 "answer": 2,
 "explanation": "The empty set has no elements, so |E| = 0. The set F is a box that contains one item, the empty set E, so |F| = 1. Treating F as empty, or counting E as an element of itself, are the common errors.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ 1 is an element of {1, 2}. {1} is a subset of it.","⚙ The empty set has 0 elements. A set holding the empty set has 1.","⚙ It's $2^{n}$ subsets, not 2n.","⚙ De Morgan flips union and intersection.","⚙ You need U before you can find a complement."],"notes":["THE EMPTY SET","★ The empty set is a subset of every set, including itself.","EASIER: The empty set is an empty box. The box exists, but nothing is inside it.","EASIER: The set {empty set symbol} is NOT the empty set. It is a box that contains one item (the empty box), so its cardinality is 1. The true empty set has cardinality 0.","⚙ Rule: |{ }| = 0.","⚙ Rule: to decide that a set is empty, show that no object can satisfy the rule."]}
 },
 {
 "q": "In a class of N students, n(M) study mathematics, n(H) study history, and n(both) study both. Which order of steps correctly finds the number who study neither?",
@@ -297,7 +321,8 @@
 ],
 "answer": 0,
 "explanation": "First find n(M union H), then subtract it from N:\n$n(M \\text{ union } H) = n(M) + n(H) - n(\\text{both})$\n$\\text{neither} = N - n(M \\text{ union } H)$\nIf N is 100, n(M) is 54, n(H) is 69 and 35 are in both:\n$54 + 69 - 35 = 88$, $100 - 88 = 12$\nSubtracting n(both) from N first gives -58, subtracting N from the sum gives 58, and subtracting n(M) from n(H) gives 50.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["COUNTING FORMULA","EASIER: Adding both groups counts the overlap twice, so subtract it once.","⚙ Neither is U minus the union. A only is A minus the overlap.","⚙ Cat and dog survey: 100 people, 52 cat, 36 dog, 24 neither. Union is 76, both is 12, cat only 40, dog only 24.","⚙ 100 students, 54 math, 69 history, 35 both. Union is 88, so 12 took neither.","⚙ Probability is the outcomes in the event divided by the total outcomes."],"notes":["EXAMPLE: VENN DIAGRAM PROBLEM 2 (MATHEMATICS AND HISTORY)","⚙ In a graduating class of 100 students, 54 studied mathematics, 69 studied history, and 35 studied both. How many students took neither subject?","⚙ Step 1: n(M union H) = $54 + 69 - 35 = 123 - 35 = 88$.","⚙ Step 2: neither = $100 - 88 = 12$.","⚙ Answer: 12 students took neither subject.","⚙ Check: math only: $54 - 35 = 19$. History only: $69 - 35 = 34$. Both: 35. Neither: 12. Total: $19 + 34 + 35 + 12 = 100$. Correct."]}
 },
 {
 "q": "Which order of steps correctly tests whether A is a subset of B and then whether it is a proper subset?",
@@ -309,7 +334,8 @@
 ],
 "answer": 3,
 "explanation": "Check each element of A one at a time against B. If every one is in B, A is a subset, and only then does a larger B make it a proper subset. For A = {1, 2, 3} and B = {1, 2, 3, 4, 5}, all of A is in B and B is larger, so A is a proper subset. Size alone proves nothing: {1, 2, 6} is smaller than {1, 2, 3, 4, 5} but 6 is missing. Checking B against A tests the wrong direction, and a missing element means A is not a subset at all.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SUBSETS AND EQUALITY","★ Subset: every element of A is also in B.","★ Proper subset: A is a subset of B, and B has more elements.","⚙ Every set is a subset of itself, but not a proper subset of itself.","⚙ {1, 2, 3} is a proper subset of {1, 2, 3, 4, 5}. {1, 2, 6} is not a subset of it, because 6 is missing.","★ Equal sets: exactly the same elements. Order and repeats don't matter."],"notes":["SUBSETS","Notation: the sideways-U symbol with a line under it means \"is a subset of\". The sideways-U symbol without the line means \"is a proper subset of\". Either symbol with a slash through it means \"is not a subset of\".","When A is a proper subset of B we can also say B contains A, and B is a superset of A.","⚙ Rule: to test whether A is a subset of B, check each element of A one at a time to see if it is in B.","⚙ Rule: if every element of A is in B, A is a subset of B. If even one element of A is missing from B, A is not a subset of B.","⚙ Rule: if A is a subset of B and B has more elements than A, then A is a proper subset of B."]}
 },
 {
 "q": "Which statement about cardinality is NOT true?",
@@ -321,7 +347,8 @@
 ],
 "answer": 1,
 "explanation": "Cantor showed that infinities come in different sizes: the natural numbers can be counted one by one, but the real numbers are a bigger infinity. The other statements are true: |A| + |A'| equals |U| (here 4 + 6 is 10), the empty set has 0 elements, and a finite set can be counted to the end.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["CARDINALITY","★ Cardinality |A| or n(A): the number of elements. Remove repeats first.","⚙ {2, 2, 5, 5, 5, 7} has cardinality 3.","★ Finite set: you can finish counting. Infinite set: counting never ends.","★ Empty set (null set): { } has no elements, so its cardinality is 0. It is a subset of every set.","⚙ A set holding the empty set symbol is NOT empty. It has 1 element."],"notes":["CARDINALITY","★ Cardinality is the number of elements in a set. The symbol is |A|, also written n(A).","A finite set has a countable number of elements, so you can finish counting it.","An infinite set has at least as many elements as the set of natural numbers, so counting never ends.","EASIER: Cardinality is just the headcount of the set. |A| = 4 means \"Set A has 4 elements\".","⚙ Rule: to find |A|, first remove any repeated elements, then count what is left."]}
 },
 {
 "q": "Let U = {1, 2, 3, 4, 5, 6}, S = {1, 2, 3}, and T = {3, 4}. A student finds (S union T)' as follows. Step 1: S' = {4, 5, 6} and T' = {1, 2, 5, 6}. Step 2: (S union T)' = S' union T' = {1, 2, 4, 5, 6}. Which statement correctly identifies the error and the correct set?",
@@ -333,7 +360,8 @@
 ],
 "answer": 2,
 "explanation": "Step 1 is correct. In Step 2 De Morgan's first law was misapplied: the complement of a union is the intersection of the complements, so S' intersect T' = {5, 6}. Check directly: S union T = {1, 2, 3, 4} and its complement is {5, 6}. The student's set {1, 2, 4, 5, 6} is actually (S intersect T)', because S intersect T = {3}.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["VENN DIAGRAMS AND OPERATIONS","★ Complement A': everything in U that is not in A.","★ Union (A union B): everything in A or B, listed once.","★ Intersection (A intersect B): only what is in both.","⚙ A = {1, 2, 3, 4, 5}, B = {1, 3, 5, 7, 9}. Union is {1, 2, 3, 4, 5, 7, 9}. Intersection is {1, 3, 5}.","EASIER: Union is \"or\". Intersection is \"and\". Complement is \"not\"."],"notes":["EXAMPLE: CHECKING DE MORGAN'S LAWS WITH NUMBERS (ADDED EXAMPLE)","⚙ Step 3: S' intersect T' = {5, 6} (the elements 5 and 6 are in both S' and T').","⚙ The first law is confirmed because both sides equal {5, 6}.","⚙ Step 4: S intersect T = {3}, so (S intersect T)' = {1, 2, 4, 5, 6}.","⚙ Step 5: S' union T' = {4, 5, 6} together with {1, 2, 5, 6} = {1, 2, 4, 5, 6}.","⚙ The second law is confirmed because both sides equal {1, 2, 4, 5, 6}."]}
 },
 {
 "q": "In a graduating class of 90 students, 50 studied mathematics, 60 studied history, and 25 studied both. One student is chosen at random. What is the probability that the student studied history but not mathematics?",
@@ -345,7 +373,8 @@
 ],
 "answer": 1,
 "explanation": "History only: $60 - 25 = 35$\nProbability: $\\dfrac{35}{90} = \\dfrac{7}{18}$\nCheck the regions: math only 25, history only 35, both 25, and neither $90 - (50 + 60 - 25)$, which is 5. They total 90. The value $5/18$ is $25/90$ (math only or both), $2/3$ is $60/90$ (all history students, including those who also took math), and $1/18$ is $5/90$ (neither).",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["COUNTING FORMULA","EASIER: Adding both groups counts the overlap twice, so subtract it once.","⚙ Neither is U minus the union. A only is A minus the overlap.","⚙ Cat and dog survey: 100 people, 52 cat, 36 dog, 24 neither. Union is 76, both is 12, cat only 40, dog only 24.","⚙ 100 students, 54 math, 69 history, 35 both. Union is 88, so 12 took neither.","⚙ Probability is the outcomes in the event divided by the total outcomes."],"notes":["EXAMPLE: DRILL PROBLEM 3 (PROBABILITY WITH MATH AND HISTORY)","⚙ In a graduating class of 100 students, 58 studied math, 70 studied history, and 30 studied both. One student is chosen at random.","⚙ Step 1: n(M union H) = $58 + 70 - 30 = 128 - 30 = 98$.","⚙ Step 2: math only: $58 - 30 = 28$. History only: $70 - 30 = 40$. Both: 30. Neither: $100 - 98 = 2$.","⚙ Part a, the student takes math or history: probability = $98/100 = 49/50 = 0.98$.","⚙ Part b, the student takes neither subject: probability = $2/100 = 1/50 = 0.02$."]}
 },
 {
 "q": "Let U = {1, 2, 3, 4, 5, 6, 7, 8, 9}, S = {2, 4, 6, 8}, and T = {1, 2, 3, 4}. Find (S' intersect T)'.",
@@ -357,6 +386,7 @@
 ],
 "answer": 0,
 "explanation": "Work from the inside out: S' = {1, 3, 5, 7, 9}, then S' intersect T = {1, 3}, then the complement is {2, 4, 5, 6, 7, 8, 9}. Check by De Morgan: (S' intersect T)' = S union T' = {2, 4, 6, 8} union {5, 6, 7, 8, 9} = {2, 4, 5, 6, 7, 8, 9}. The value {1, 3} skips the outer complement, {1, 2, 3, 4, 5, 7, 9} complements S intersect T' by mistake, and {1, 2, 3, 4, 6, 8} is S union T, which forgets to complement T.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["VENN DIAGRAMS AND OPERATIONS","★ Complement A': everything in U that is not in A.","★ Union (A union B): everything in A or B, listed once.","★ Intersection (A intersect B): only what is in both.","⚙ A = {1, 2, 3, 4, 5}, B = {1, 3, 5, 7, 9}. Union is {1, 2, 3, 4, 5, 7, 9}. Intersection is {1, 3, 5}.","EASIER: Union is \"or\". Intersection is \"and\". Complement is \"not\"."],"notes":["EXAMPLE: EXERCISE 2 (COMPLEMENT OF AN INTERSECTION)","⚙ U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11}, T = {3, 4, 6, 7, 8, 10, 11}, V = {2, 5, 6, 7, 8}.","⚙ Find (V intersect T')'. The choices are A. {1, 3, 4, 6, 7, 8, 9, 10, 11}, B. {3, 4, 10, 11}, C. {1, 3, 4, 6, 8, 9, 10, 11}, D. None of these.","⚙ Step 1: T' = all of U not in T = {1, 2, 5, 9}.","⚙ Step 2: V intersect T' = elements in both {2, 5, 6, 7, 8} and {1, 2, 5, 9} = {2, 5}.","⚙ Step 3: the complement of {2, 5} in U = {1, 3, 4, 6, 7, 8, 9, 10, 11}."]}
 }
 ]

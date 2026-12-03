@@ -9,7 +9,8 @@
 ],
 "answer": 3,
 "explanation": "John Adair defined communication as the ability of one person to make contact with another and make themselves understood. It is not one-way, and it is not limited to facts.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["DEFINITIONS OF COMMUNICATION","★ John Adair: making contact with another person and being understood.","★ Newman and Summer: an exchange of ideas, facts, opinions, or emotions.","★ Louis Allen: a bridge of meaning.","★ Newstrom and Davis: transfer of information, ideas, feelings, and values from one person to another.","★ Theo Haimann: passing information and understanding from one person to another."],"notes":["COMMUNICATION","★ John Adair defines communication as essentially the ability of one person to make contact with another and make himself or herself understood.","★ William Newman and Charles Summer define communication as an exchange of ideas, facts, opinions, or emotions between two or more persons.","★ Louis Allen describes communication as a bridge of meaning.","★ Newstrom and Keith Davis define communication as the transfer of information from one person to another and a way of reaching others by transmitting ideas, feelings, thoughts, facts, and values.","★ Theo Haimann defines communication as the process of passing information and understanding from one person to another."]}
 },
 {
 "q": "Which term means a distinctive way of pronouncing a language associated with a nation, locality, or social class?",
@@ -21,7 +22,8 @@
 ],
 "answer": 0,
 "explanation": "An accent concerns pronunciation; a dialect may also differ in vocabulary and grammar.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LANGUAGE, DIALECT, ACCENT","★ Language: a system of communication made of sounds, words, and grammar.","★ Dialect: a variety of a language tied to a region, social group, or community. Differs in pronunciation, vocabulary, and grammar.","★ Accent: a distinctive way of pronouncing a language.","⚙ Filipino dialects: Tagalog, Cebuano, Ilokano, Ilonggo, Bicolano, Waray, Pangasinense, Kapampangan.","★ Over 7,000 forms of language exist. Languages change over time, and all have grammatical categories."],"notes":["LANGUAGE, DIALECT, AND ACCENT","★ Dialects may differ from a standard or prestige language in pronunciation, vocabulary, and grammar.","EASIER: A dialect is a recognizable variety of a language used by a community; it is not simply an incorrect form.","★ An accent is a distinctive way of pronouncing a language, especially one associated with a particular nation, locality, or social class.","EASIER: An accent concerns how words sound. Two people may use the same words and grammar but pronounce them differently.","★ Major dialects that enrich the Filipino language include Tagalog, Cebuano, Ilokano, Ilonggo, Bicolano, Waray, Pangasinense, and Kapampangan."]}
 },
 {
 "q": "What is encoding in the communication process?",
@@ -33,7 +35,8 @@
 ],
 "answer": 1,
 "explanation": "Encoding is the sender turning ideas into symbols such as words, pictures, signs, and marks. The receiver's interpretation is decoding, and the receiver's response is feedback.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","⚙ Physical (the place), Psychological (needs and values people bring), Social (relationship), Cultural (learned rules and behaviors).","★ Sender: the source who encodes the message.","★ Encoding: turning ideas into symbols like words or pictures.","★ Message: the idea or information sent. The key element.","★ Channel: how the message is sent (face to face, phone, text, email)."],"notes":["ELEMENTS OF COMMUNICATION","★ The sender, or speaker, is the source of the message and encodes it through speaking or writing.","★ The sender initiates communication by sending a message of information.","★ Encoding is transforming abstract opinions and ideas into symbols such as words, pictures, signs, and marks.","★ The message is the idea, information, or topic the communicator sends to the receiver to get feedback.","★ The message is the key element of any communication process."]}
 },
 {
 "q": "Which term refers to a barrier that affects a message being sent, received, or understood?",
@@ -45,7 +48,8 @@
 ],
 "answer": 2,
 "explanation": "Noise is any barrier that affects a message as it is sent, received, or understood. Feedback is the receiver's response, and the message is the content itself.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["NOISE","★ Noise: any barrier to a message being sent, received, or understood.","★ Physical: outside sounds, like traffic honking.","★ Physiological: a body condition, like being sick or tired.","★ Semantic: confusing words or sentence structure.","★ Psychological: thoughts, emotions, or mental state."],"notes":["ELEMENTS OF COMMUNICATION","★ The message is the key element of any communication process.","★ The channel is the means or way a message is sent; examples include in-person meetings, phone calls, text messages, and email.","★ Noise is a barrier that affects a message being sent, received, or understood.","★ The module lists six forms of noise: physical, physiological, semantic, psychological, technical, and cultural.","★ Physical noise is an external sound or disturbance that interferes with communication, such as traffic honking."]}
 },
 {
 "q": "Which term describes learned behaviors and rules, such as gestures and facial expressions, that affect an interaction?",
@@ -57,7 +61,8 @@
 ],
 "answer": 1,
 "explanation": "Cultural context is the learned behaviors and rules, like gestures, facial expressions, and practices, that shape an interaction. Physical context is the place, and psychological context is what people bring, like needs and values.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Context: the environment of the interaction.","⚙ Physical (the place), Psychological (needs and values people bring), Social (relationship), Cultural (learned rules and behaviors).","★ Sender: the source who encodes the message.","★ Encoding: turning ideas into symbols like words or pictures.","★ Message: the idea or information sent. The key element."],"notes":["ELEMENTS OF COMMUNICATION","★ Psychological context is what participants bring to an interaction, such as needs, desires, and values.","★ Social context concerns the relationship between speaker and listener, including the expectations involved.","★ Cultural context includes learned behaviors and rules that affect an interaction, such as body movements, facial expressions, and practices.","EASIER: Context is the situation around a conversation: where it happens, what people bring to it, how they relate, and which learned customs shape it.","★ The sender, or speaker, is the source of the message and encodes it through speaking or writing."]}
 },
 {
 "q": "What is a communication channel?",
@@ -69,7 +74,8 @@
 ],
 "answer": 2,
 "explanation": "A channel is the means of transmission, such as a call or email.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Encoding: turning ideas into symbols like words or pictures.","★ Message: the idea or information sent. The key element.","★ Channel: how the message is sent (face to face, phone, text, email).","★ Decoding: interpreting the message. The first stage of listening.","★ Receiver: the one who decodes the message."],"notes":["ELEMENTS OF COMMUNICATION","★ The message is the idea, information, or topic the communicator sends to the receiver to get feedback.","★ The message is the key element of any communication process.","★ The channel is the means or way a message is sent; examples include in-person meetings, phone calls, text messages, and email.","★ Noise is a barrier that affects a message being sent, received, or understood.","★ The module lists six forms of noise: physical, physiological, semantic, psychological, technical, and cultural."]}
 },
 {
 "q": "Which scholar described communication as a “bridge of meaning”?",
@@ -81,7 +87,8 @@
 ],
 "answer": 1,
 "explanation": "Louis Allen called communication a bridge of meaning. Adair stressed contact and being understood, and Haimann stressed passing information and understanding.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["DEFINITIONS OF COMMUNICATION","★ John Adair: making contact with another person and being understood.","★ Newman and Summer: an exchange of ideas, facts, opinions, or emotions.","★ Louis Allen: a bridge of meaning.","★ Newstrom and Davis: transfer of information, ideas, feelings, and values from one person to another.","★ Theo Haimann: passing information and understanding from one person to another."],"notes":["COMMUNICATION","★ John Adair defines communication as essentially the ability of one person to make contact with another and make himself or herself understood.","★ William Newman and Charles Summer define communication as an exchange of ideas, facts, opinions, or emotions between two or more persons.","★ Louis Allen describes communication as a bridge of meaning.","★ Newstrom and Keith Davis define communication as the transfer of information from one person to another and a way of reaching others by transmitting ideas, feelings, thoughts, facts, and values.","★ Theo Haimann defines communication as the process of passing information and understanding from one person to another."]}
 },
 {
 "q": "Which communication model has participants alternate sender and receiver roles and exchange feedback?",
@@ -93,7 +100,8 @@
 ],
 "answer": 1,
 "explanation": "In the interactive model (Schramm, 1955), people take turns as sender and receiver and give feedback. In the transactional model they send and receive at the same time, not in turns.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MODELS","★ Linear (Shannon and Weaver, 1948): one-way, no immediate feedback. Mass media like TV and radio.","★ Interactive (Schramm, 1955): two-way, participants take turns as sender and receiver.","★ Transactional (Barnlund, 1970): simultaneous. Both send and receive at the same time. Elements are interdependent."],"notes":["SELF-TEST","Q: What are the three communication models, and how does the flow differ in each?","★ The linear model is one-way with no immediate feedback; the interactive model is two-way with participants alternating sender and receiver roles; the transactional model is simultaneous and interdependent, with each participant both sending and receiving."]}
 },
 {
 "q": "Which term is the idea, information, or topic sent by a communicator?",
@@ -105,7 +113,8 @@
 ],
 "answer": 3,
 "explanation": "The message is the idea, information, or topic being sent. The channel is how it is sent, such as a phone call or email.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Sender: the source who encodes the message.","★ Encoding: turning ideas into symbols like words or pictures.","★ Message: the idea or information sent. The key element.","★ Channel: how the message is sent (face to face, phone, text, email).","★ Decoding: interpreting the message. The first stage of listening."],"notes":["ELEMENTS OF COMMUNICATION","★ The sender initiates communication by sending a message of information.","★ Encoding is transforming abstract opinions and ideas into symbols such as words, pictures, signs, and marks.","★ The message is the idea, information, or topic the communicator sends to the receiver to get feedback.","★ The message is the key element of any communication process.","★ The channel is the means or way a message is sent; examples include in-person meetings, phone calls, text messages, and email."]}
 },
 {
 "q": "Which model treats each participant as both speaker and listener who may send and receive simultaneously?",
@@ -117,7 +126,8 @@
 ],
 "answer": 2,
 "explanation": "In the transactional model (Barnlund, 1970), each person is speaker and listener at the same time. The interactive model only lets them alternate turns.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MODELS","★ Linear (Shannon and Weaver, 1948): one-way, no immediate feedback. Mass media like TV and radio.","★ Interactive (Schramm, 1955): two-way, participants take turns as sender and receiver.","★ Transactional (Barnlund, 1970): simultaneous. Both send and receive at the same time. Elements are interdependent."],"notes":["MODELS OF COMMUNICATION","EASIER: In a conversation, one person speaks, the other responds, and then their roles may switch.","★ The transactional communication model shows that communication elements are interdependent.","★ In the transactional model, each person is both speaker and listener and can send and receive messages simultaneously.","★ Transactional communication is ongoing and continuously changing as participants and their environment change.","★ The module identifies the transactional communication model with Barnlund (1970)."]}
 },
 {
 "q": "According to Theo Haimann, communication is the process of what?",
@@ -129,7 +139,8 @@
 ],
 "answer": 3,
 "explanation": "Theo Haimann defined communication as passing information and understanding from one person to another. A broadcast with no receiver would be the opposite of this.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["DEFINITIONS OF COMMUNICATION","★ Louis Allen: a bridge of meaning.","★ Newstrom and Davis: transfer of information, ideas, feelings, and values from one person to another.","★ Theo Haimann: passing information and understanding from one person to another.","★ Communication is dynamic, continuous, complex, irreversible, non-sequential, and unrepeatable.","★ Communication is more of an art than a science."],"notes":["COMMUNICATION","★ Louis Allen describes communication as a bridge of meaning.","★ Newstrom and Keith Davis define communication as the transfer of information from one person to another and a way of reaching others by transmitting ideas, feelings, thoughts, facts, and values.","★ Theo Haimann defines communication as the process of passing information and understanding from one person to another.","EASIER: These definitions share the idea of connecting with others and sharing information or meaning so it can be understood.","★ Communication is dynamic, continuous, complex, irreversible, non-sequential, and unrepeatable."]}
 },
 {
 "q": "Which principle of the 7 Cs requires specific, definite details rather than vague wording?",
@@ -141,7 +152,8 @@
 ],
 "answer": 1,
 "explanation": "Concreteness means using specific, definite details instead of vague words. Conciseness means cutting unnecessary words, and completeness means including everything the audience needs.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THE 7 CS","★ Conciseness: no unnecessary words.","★ Consideration: think of the audience's needs.","★ Concreteness: specific details, not vague.","★ Courtesy: be respectful.","★ Clearness: easy to understand."],"notes":["PRINCIPLES OF COMMUNICATION: THE 7 CS","★ Conciseness means expressing the message without unnecessary words.","★ Consideration means taking the audience’s needs and perspective into account.","★ Concreteness means using specific, definite details rather than vague language.","★ Courtesy means communicating respectfully.","★ Clearness means making the meaning easy to understand."]}
 },
 {
 "q": "What is decoding?",
@@ -153,7 +165,8 @@
 ],
 "answer": 1,
 "explanation": "Decoding is the receiver’s interpretation; encoding is the sender’s symbol-forming process.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Channel: how the message is sent (face to face, phone, text, email).","★ Decoding: interpreting the message. The first stage of listening.","★ Receiver: the one who decodes the message.","★ Feedback: the receiver's response. It completes the process.","⚙ Process: sender, encoding, message through a channel, decoding, receiver, feedback."],"notes":["ELEMENTS OF COMMUNICATION","★ The receiver is the audience member who decodes the message to recognize its meaning.","★ Feedback is a reaction, response, or information provided by the receiver.","★ Feedback completes the process because it affirms the receiver’s interpretation of the message.","EASIER: The sender forms an idea, puts it into a message, sends it through a channel, and the receiver interprets it. The receiver’s response gives evidence of how the message was understood.","⚙ Communication process: sender → encoding → message through a channel → decoding → receiver → feedback."]}
 },
 {
 "q": "What does ethics evaluate?",
@@ -165,7 +178,8 @@
 ],
 "answer": 0,
 "explanation": "Ethics is the area of philosophy that judges what is right or wrong.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ETHICS","★ Ethics: the area of philosophy that judges right and wrong.","★ Respect your audience. Golden Rule: treat others as you want to be treated.","★ Weigh consequences. Golden Rule: think before you click and before you speak.","★ Value truth. Golden Rule: respect the truth.","★ Use information properly. Misinformation is one of the worst offenses."],"notes":["ETHICS OF COMMUNICATION","★ Ethics is an area of philosophy that determines or judges what is right or wrong.","★ Ethical communication helps people make decisions about how to structure messages and choose words appropriate to a situation.","EASIER: Ethics asks whether a message is responsible and fair as well as whether it can be understood.","★ Ethical communicators respect their audiences.","★ Respectful communication considers who the audience is, including social and economic background, experience, and current psychological and mental mindset."]}
 },
 {
 "q": "How many forms of noise are distinguished in the communication process?",
@@ -177,7 +191,8 @@
 ],
 "answer": 0,
 "explanation": "The module lists physical, physiological, semantic, psychological, technical, and cultural noise.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["NOISE","★ Physiological: a body condition, like being sick or tired.","★ Semantic: confusing words or sentence structure.","★ Psychological: thoughts, emotions, or mental state.","★ Technical: equipment or transmission failure.","★ Cultural: differences in cultural knowledge, practices, or language."],"notes":["ELEMENTS OF COMMUNICATION","★ The channel is the means or way a message is sent; examples include in-person meetings, phone calls, text messages, and email.","★ Noise is a barrier that affects a message being sent, received, or understood.","★ The module lists six forms of noise: physical, physiological, semantic, psychological, technical, and cultural.","★ Physical noise is an external sound or disturbance that interferes with communication, such as traffic honking.","★ Physiological noise arises from a bodily condition that makes sending or receiving a message difficult."]}
 },
 {
 "q": "How many Cs make up the principles of communication?",
@@ -189,7 +204,8 @@
 ],
 "answer": 3,
 "explanation": "There are seven Cs: completeness, conciseness, consideration, concreteness, courtesy, clearness, and correctness.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THE 7 CS","★ Consideration: think of the audience's needs.","★ Concreteness: specific details, not vague.","★ Courtesy: be respectful.","★ Clearness: easy to understand.","★ Correctness: accurate information and language."],"notes":["PRINCIPLES OF COMMUNICATION: THE 7 CS","★ The module lists the 7 Cs of Communication as completeness, conciseness, consideration, concreteness, courtesy, clearness, and correctness.","★ Completeness means including the information the audience needs.","★ Conciseness means expressing the message without unnecessary words.","★ Consideration means taking the audience’s needs and perspective into account.","★ Concreteness means using specific, definite details rather than vague language."]}
 },
 {
 "q": "Which sequence best represents the communication process?",
@@ -201,7 +217,8 @@
 ],
 "answer": 1,
 "explanation": "The order is sender, encoding, message through a channel, decoding, receiver, feedback. The sender must encode before anything is sent, and feedback comes last as the receiver's response.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Channel: how the message is sent (face to face, phone, text, email).","★ Decoding: interpreting the message. The first stage of listening.","★ Receiver: the one who decodes the message.","★ Feedback: the receiver's response. It completes the process.","⚙ Process: sender, encoding, message through a channel, decoding, receiver, feedback."],"notes":["ELEMENTS OF COMMUNICATION","★ Feedback is a reaction, response, or information provided by the receiver.","★ Feedback completes the process because it affirms the receiver’s interpretation of the message.","EASIER: The sender forms an idea, puts it into a message, sends it through a channel, and the receiver interprets it. The receiver’s response gives evidence of how the message was understood.","⚙ Communication process: sender → encoding → message through a channel → decoding → receiver → feedback.","⚙ Noise can affect the message as it is sent, received, or understood."]}
 },
 {
 "q": "A receiver interprets a text message and replies. Which order best describes these actions?",
@@ -213,7 +230,8 @@
 ],
 "answer": 0,
 "explanation": "The receiver first decodes, or interprets, the text, and the reply that follows is feedback. Encoding is done by the sender, not the receiver.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Channel: how the message is sent (face to face, phone, text, email).","★ Decoding: interpreting the message. The first stage of listening.","★ Receiver: the one who decodes the message.","★ Feedback: the receiver's response. It completes the process.","⚙ Process: sender, encoding, message through a channel, decoding, receiver, feedback."],"notes":["EXAMPLE: ASKING A CLASSMATE TO SHARE NOTES","⚙ The sender decides to ask for notes and encodes that idea in spoken words or a text message.","⚙ The message is the request to share notes, and the channel is speech or text messaging.","⚙ The receiver decodes the request and replies; that reply is feedback.","⚙ Background traffic, a poor phone connection, unfamiliar wording, or distraction can introduce noise."]}
 },
 {
 "q": "A speaker sends a message through a phone call. Which identification is correct?",
@@ -225,7 +243,8 @@
 ],
 "answer": 2,
 "explanation": "The message is the content; the channel is how it is sent.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Encoding: turning ideas into symbols like words or pictures.","★ Message: the idea or information sent. The key element.","★ Channel: how the message is sent (face to face, phone, text, email).","★ Decoding: interpreting the message. The first stage of listening.","★ Receiver: the one who decodes the message."],"notes":["ELEMENTS OF COMMUNICATION","★ The message is the idea, information, or topic the communicator sends to the receiver to get feedback.","★ The message is the key element of any communication process.","★ The channel is the means or way a message is sent; examples include in-person meetings, phone calls, text messages, and email.","★ Noise is a barrier that affects a message being sent, received, or understood.","★ The module lists six forms of noise: physical, physiological, semantic, psychological, technical, and cultural."]}
 },
 {
 "q": "Which description correctly distinguishes the three models?",
@@ -237,7 +256,8 @@
 ],
 "answer": 2,
 "explanation": "Linear is one-way with no immediate feedback, interactive is two-way with people taking turns, and transactional is simultaneous and interdependent. The wrong choices mix up these three traits.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ Dialect is a variety. Accent is only pronunciation.","⚙ Sender encodes, receiver decodes.","⚙ Message is what is sent. Channel is how.","⚙ Noise is not only loud sound.","⚙ Linear is one-way, interactive takes turns, transactional is simultaneous."],"notes":["SELF-TEST","Q: What are the three communication models, and how does the flow differ in each?","★ The linear model is one-way with no immediate feedback; the interactive model is two-way with participants alternating sender and receiver roles; the transactional model is simultaneous and interdependent, with each participant both sending and receiving."]}
 },
 {
 "q": "A receiver misunderstands a phrase because its wording is ambiguous. What kind of noise is this?",
@@ -249,7 +269,8 @@
 ],
 "answer": 1,
 "explanation": "Semantic noise comes from confusing or ambiguous words, signs, or sentence structure. Physical noise is an outside sound like traffic, and technical noise is equipment failure.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["NOISE","★ Physical: outside sounds, like traffic honking.","★ Physiological: a body condition, like being sick or tired.","★ Semantic: confusing words or sentence structure.","★ Psychological: thoughts, emotions, or mental state.","★ Technical: equipment or transmission failure."],"notes":["ELEMENTS OF COMMUNICATION","★ Physical noise is an external sound or disturbance that interferes with communication, such as traffic honking.","★ Physiological noise arises from a bodily condition that makes sending or receiving a message difficult.","★ Semantic noise occurs when words, signs, or sentence construction make a message confusing or ambiguous.","★ Psychological noise arises from a person’s thoughts, emotions, or mental state and distracts from communication.","★ Technical noise is interference or failure involving communication equipment or transmission."]}
 },
 {
 "q": "A person’s anxiety prevents them from focusing on the speaker. What kind of noise is this?",
@@ -261,7 +282,8 @@
 ],
 "answer": 2,
 "explanation": "Psychological noise comes from a person's thoughts, emotions, or mental state, like anxiety. Physiological noise comes from a bodily condition instead.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["NOISE","★ Physiological: a body condition, like being sick or tired.","★ Semantic: confusing words or sentence structure.","★ Psychological: thoughts, emotions, or mental state.","★ Technical: equipment or transmission failure.","★ Cultural: differences in cultural knowledge, practices, or language."],"notes":["ELEMENTS OF COMMUNICATION","★ Physiological noise arises from a bodily condition that makes sending or receiving a message difficult.","★ Semantic noise occurs when words, signs, or sentence construction make a message confusing or ambiguous.","★ Psychological noise arises from a person’s thoughts, emotions, or mental state and distracts from communication.","★ Technical noise is interference or failure involving communication equipment or transmission.","★ Cultural noise arises when differences in cultural knowledge, practices, or language interfere with understanding."]}
 },
 {
 "q": "Which statement about dialects and accents is NOT true?",
@@ -273,7 +295,8 @@
 ],
 "answer": 0,
 "explanation": "An accent specifically concerns pronunciation; it does not necessarily involve grammar and vocabulary.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LANGUAGE, DIALECT, ACCENT","★ Language: a system of communication made of sounds, words, and grammar.","★ Dialect: a variety of a language tied to a region, social group, or community. Differs in pronunciation, vocabulary, and grammar.","★ Accent: a distinctive way of pronouncing a language.","⚙ Filipino dialects: Tagalog, Cebuano, Ilokano, Ilonggo, Bicolano, Waray, Pangasinense, Kapampangan.","★ Over 7,000 forms of language exist. Languages change over time, and all have grammatical categories."],"notes":["LANGUAGE, DIALECT, AND ACCENT","EASIER: A language gives people shared sounds and rules for expressing meaning, much like a shared code.","★ A dialect is a variation of a language associated with a particular region, social group, or community.","★ Dialects may differ from a standard or prestige language in pronunciation, vocabulary, and grammar.","EASIER: A dialect is a recognizable variety of a language used by a community; it is not simply an incorrect form.","★ An accent is a distinctive way of pronouncing a language, especially one associated with a particular nation, locality, or social class."]}
 },
 {
 "q": "Which statement about communication models is NOT true?",
@@ -285,7 +308,8 @@
 ],
 "answer": 0,
 "explanation": "The interactive model is two-way and includes feedback, so calling it one-way is NOT true. One-way communication with no immediate feedback is the linear model.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MODELS","★ Linear (Shannon and Weaver, 1948): one-way, no immediate feedback. Mass media like TV and radio.","★ Interactive (Schramm, 1955): two-way, participants take turns as sender and receiver.","★ Transactional (Barnlund, 1970): simultaneous. Both send and receive at the same time. Elements are interdependent."],"notes":["SELF-TEST","Q: What are the three communication models, and how does the flow differ in each?","★ The linear model is one-way with no immediate feedback; the interactive model is two-way with participants alternating sender and receiver roles; the transactional model is simultaneous and interdependent, with each participant both sending and receiving."]}
 },
 {
 "q": "Which pair is mismatched?",
@@ -297,7 +321,8 @@
 ],
 "answer": 3,
 "explanation": "Psychological context concerns needs, desires, and values; gestures and learned rules belong to cultural context.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Context: the environment of the interaction.","⚙ Physical (the place), Psychological (needs and values people bring), Social (relationship), Cultural (learned rules and behaviors).","★ Sender: the source who encodes the message.","★ Encoding: turning ideas into symbols like words or pictures.","★ Message: the idea or information sent. The key element."],"notes":["ELEMENTS OF COMMUNICATION","★ Physical context is the place where communication happens, such as a school or restaurant.","★ Psychological context is what participants bring to an interaction, such as needs, desires, and values.","★ Social context concerns the relationship between speaker and listener, including the expectations involved.","★ Cultural context includes learned behaviors and rules that affect an interaction, such as body movements, facial expressions, and practices.","EASIER: Context is the situation around a conversation: where it happens, what people bring to it, how they relate, and which learned customs shape it."]}
 },
 {
 "q": "Which pair is mismatched?",
@@ -309,7 +334,8 @@
 ],
 "answer": 0,
 "explanation": "Encoding is the sender’s transformation of ideas into symbols; decoding is the receiver’s interpretation.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ELEMENTS","★ Channel: how the message is sent (face to face, phone, text, email).","★ Decoding: interpreting the message. The first stage of listening.","★ Receiver: the one who decodes the message.","★ Feedback: the receiver's response. It completes the process.","⚙ Process: sender, encoding, message through a channel, decoding, receiver, feedback."],"notes":["ELEMENTS OF COMMUNICATION","★ Decoding is translating or understanding the message; decoding is the first stage in listening.","★ The receiver is the audience member who decodes the message to recognize its meaning.","★ Feedback is a reaction, response, or information provided by the receiver.","★ Feedback completes the process because it affirms the receiver’s interpretation of the message.","EASIER: The sender forms an idea, puts it into a message, sends it through a channel, and the receiver interprets it. The receiver’s response gives evidence of how the message was understood."]}
 },
 {
 "q": "Which statement about ethical communication is NOT true?",
@@ -321,7 +347,8 @@
 ],
 "answer": 3,
 "explanation": "Inventing facts is NOT ethical, even to persuade, because ethical communicators value truth and do not falsify information. The other three statements describe ethical communicators correctly.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["ETHICS","★ Ethics: the area of philosophy that judges right and wrong.","★ Respect your audience. Golden Rule: treat others as you want to be treated.","★ Weigh consequences. Golden Rule: think before you click and before you speak.","★ Value truth. Golden Rule: respect the truth.","★ Use information properly. Misinformation is one of the worst offenses."],"notes":["ETHICS OF COMMUNICATION","★ Respectful communication considers who the audience is, including social and economic background, experience, and current psychological and mental mindset.","★ The Golden Rule for respect is to treat others the way we want to be treated.","★ Ethical communicators weigh the consequences of their actions.","★ Every word sent can influence or affect the lives of an audience.","★ The Golden Rule for consequences is: think before you click and think before you speak."]}
 },
 {
 "q": "Which pair is mismatched?",
@@ -333,7 +360,8 @@
 ],
 "answer": 2,
 "explanation": "Using specific, definite details is concreteness, not conciseness. Conciseness means removing unnecessary words.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THE 7 CS","★ Completeness: include what the audience needs.","★ Conciseness: no unnecessary words.","★ Consideration: think of the audience's needs.","★ Concreteness: specific details, not vague.","★ Courtesy: be respectful."],"notes":["PRINCIPLES OF COMMUNICATION: THE 7 CS","★ The module lists the 7 Cs of Communication as completeness, conciseness, consideration, concreteness, courtesy, clearness, and correctness.","★ Completeness means including the information the audience needs.","★ Conciseness means expressing the message without unnecessary words.","★ Consideration means taking the audience’s needs and perspective into account.","★ Concreteness means using specific, definite details rather than vague language."]}
 },
 {
 "q": "A television advertisement reaches an audience without an immediate response. Which model fits?",
@@ -345,7 +373,8 @@
 ],
 "answer": 3,
 "explanation": "A TV ad sends a message to an audience with no immediate reply, which is the one-way linear model. Interactive and transactional models need back-and-forth feedback.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MODELS","★ Linear (Shannon and Weaver, 1948): one-way, no immediate feedback. Mass media like TV and radio.","★ Interactive (Schramm, 1955): two-way, participants take turns as sender and receiver.","★ Transactional (Barnlund, 1970): simultaneous. Both send and receive at the same time. Elements are interdependent."],"notes":["EXAMPLE: THREE MODELS","⚙ A television announcement with no immediate audience response illustrates the linear model.","⚙ A conversation in which two people take turns sending messages and responding illustrates the interactive model.","⚙ A live conversation in which both people send signals, listen, react, and adjust simultaneously illustrates the transactional model.","⚙ Distinguish the models by asking whether communication is one-way, alternating two-way, or simultaneous and interdependent."]}
 },
 {
 "q": "Which statement about language is NOT true?",
@@ -357,6 +386,7 @@
 ],
 "answer": 0,
 "explanation": "Languages DO change over time, and new words enter dictionaries, so this statement is NOT true. Language is also arbitrary and all languages have grammatical categories.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LANGUAGE, DIALECT, ACCENT","★ Accent: a distinctive way of pronouncing a language.","⚙ Filipino dialects: Tagalog, Cebuano, Ilokano, Ilonggo, Bicolano, Waray, Pangasinense, Kapampangan.","★ Over 7,000 forms of language exist. Languages change over time, and all have grammatical categories.","★ Language is arbitrary: words mean things because people agree, not because they sound like the thing.","⚙ Longest English word: pneumonoultramicroscopicsilicovolcanoconiosis."],"notes":["LANGUAGE, DIALECT, AND ACCENT","★ Major dialects that enrich the Filipino language include Tagalog, Cebuano, Ilokano, Ilonggo, Bicolano, Waray, Pangasinense, and Kapampangan.","★ The module states that there are over 7,000 different forms of language in the world.","★ Languages change through time.","★ All languages have grammatical categories.","★ New words enter dictionaries."]}
 }
 ]

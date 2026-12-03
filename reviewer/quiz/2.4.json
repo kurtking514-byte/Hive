@@ -9,7 +9,8 @@
 ],
 "answer": 1,
 "explanation": "Radix, also called base, is the total count of unique digits a number system uses.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX","★ Radix is the total number of unique digits used to represent numbers in a number system.","★ Radix is also called Base.","EASIER: Radix is the size of the \"digit alphabet\". Decimal has 10 symbols, so its radix is 10. Binary has 2 symbols, so its radix is 2.","Four common radix bases: binary (base 2), decimal (base 10), octal (base 8), hexadecimal (base 16).","Other number systems exist with different bases."]}
 },
 {
 "q": "How many unique digits does base 13 use, and what is its highest symbol?",
@@ -21,7 +22,8 @@
 ],
 "answer": 1,
 "explanation": "Base 13 uses 0 to 9 plus A, B, C, which is 13 digits, with C as the highest symbol.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX SYMBOLS","Base 11: 0,1,2,3,4,5,6,7,8,9,A","Base 12: 0,1,2,3,4,5,6,7,8,9,A,B","Base 13: 0,1,2,3,4,5,6,7,8,9,A,B,C","The pattern continues the same way for larger bases: each new base adds the next letter.","EASIER: Once the ten digits run out, use letters in order: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, and so on."]}
 },
 {
 "q": "In base 11, the symbol A represents which decimal value?",
@@ -33,7 +35,8 @@
 ],
 "answer": 0,
 "explanation": "Base 11 digits run from 0 to 9 and then A, so A stands for the value 10.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["EXAMPLE: DECIMAL TO BASE 12","⚙ 11 ÷ 12 = 0 r 11 (B)","⚙ Read upward:","⚙ $142 = \\mathrm{BA}_{12}$"],"notes":["RADIX","★ Radix is the total number of unique digits used to represent numbers in a number system.","★ Radix is also called Base.","EASIER: Radix is the size of the \"digit alphabet\". Decimal has 10 symbols, so its radix is 10. Binary has 2 symbols, so its radix is 2.","Four common radix bases: binary (base 2), decimal (base 10), octal (base 8), hexadecimal (base 16).","Other number systems exist with different bases."]}
 },
 {
 "q": "Which base uses exactly the digits 0, 1, 2, 3, 4, 5, 6?",
@@ -45,7 +48,8 @@
 ],
 "answer": 0,
 "explanation": "A base with 7 unique digits runs from 0 to 6, which is base 7.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX SYMBOLS","Base 5: 0,1,2,3,4","Base 6: 0,1,2,3,4,5","Base 7: 0,1,2,3,4,5,6","Base 9: 0,1,2,3,4,5,6,7,8","Base 11: 0,1,2,3,4,5,6,7,8,9,A"]}
 },
 {
 "q": "Why do bases larger than 10, such as base 11 to base 13, use letters like A, B and C as digits?",
@@ -57,7 +61,8 @@
 ],
 "answer": 0,
 "explanation": "Each digit must be one symbol, so values 10, 11, 12 and so on are represented by A, B, C and so on.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B."],"notes":["RADIX SYMBOLS","Base 7: 0,1,2,3,4,5,6","Base 9: 0,1,2,3,4,5,6,7,8","Base 12: 0,1,2,3,4,5,6,7,8,9,A,B","The pattern continues the same way for larger bases: each new base adds the next letter.","EASIER: Once the ten digits run out, use letters in order: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, and so on."]}
 },
 {
 "q": "Why might a radix other than 10 be chosen as the intermediary when converting from Radix A to Radix B?",
@@ -69,7 +74,8 @@
 ],
 "answer": 3,
 "explanation": "A well-matched intermediary radix can make the conversion shorter and easier than going through base 10.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX CONVERSION","★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0."],"notes":["RADIX CONVERSION","⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.","EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.","⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.","EASIER: A matching intermediary radix can reduce the amount of conversion work needed.","EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10."]}
 },
 {
 "q": "In a number system with radix b, what is the value of the largest single digit?",
@@ -81,7 +87,8 @@
 ],
 "answer": 1,
 "explanation": "A base b system has b unique digits starting at 0, so the largest digit has value b - 1.",
-"source": "extra"
+"source": "extra",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX","★ Radix is the total number of unique digits used to represent numbers in a number system.","★ Radix is also called Base.","EASIER: Radix is the size of the \"digit alphabet\". Decimal has 10 symbols, so its radix is 10. Binary has 2 symbols, so its radix is 2.","Four common radix bases: binary (base 2), decimal (base 10), octal (base 8), hexadecimal (base 16).","Other number systems exist with different bases."]}
 },
 {
 "q": "In a base 6 number, what is the place value of the third digit from the right?",
@@ -93,7 +100,8 @@
 ],
 "answer": 1,
 "explanation": "Place values are $6^{0}$, $6^{1}$, $6^{2}$ from the right, so the third digit has this value:\n$6^{2} = 36$",
-"source": "extra"
+"source": "extra",
+"hint": {"exam":["PLACE VALUE IN ANY BASE","★ Value: add each digit times the base raised to its position (from the right, starting at 0).","⚙ Base 5 example:","⚙ $243_{5} = 2×25 + 4×5 + 3 = 73_{10}$"],"notes":["THE SAME PLACE-VALUE IDEA WORKS IN EVERY BASE","★ Value of a number = the sum of (digit × base raised to its position), with positions counted from the right starting at 0.","⚙ Added example: $243_{5} = 2×5^{2} + 4×5^{1} + 3×5^{0} = 2×25 + 4×5 + 3×1 = 50 + 20 + 3 = 73_{10}$"]}
 },
 {
 "q": "Each hexadecimal digit corresponds to how many binary digits?",
@@ -105,7 +113,8 @@
 ],
 "answer": 3,
 "explanation": "Since 16 is $2^{4}$, each hex digit maps to exactly 4 bits, which is why base 2 and base 16 convert easily.",
-"source": "extra"
+"source": "extra",
+"hint": {"exam":["RADIX CONVERSION","★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0."],"notes":["RADIX","★ Radix is also called Base.","EASIER: Radix is the size of the \"digit alphabet\". Decimal has 10 symbols, so its radix is 10. Binary has 2 symbols, so its radix is 2.","Four common radix bases: binary (base 2), decimal (base 10), octal (base 8), hexadecimal (base 16).","Other number systems exist with different bases.","★ In any base, a digit must be smaller than the base."]}
 },
 {
 "q": "Using the symbols listed for base 12, which symbol stands for the largest single digit?",
@@ -117,7 +126,8 @@
 ],
 "answer": 3,
 "explanation": "Base 12 uses 0 to 9, then A and B, so B (value 11) is the largest digit.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX SYMBOLS","Base 11: 0,1,2,3,4,5,6,7,8,9,A","Base 12: 0,1,2,3,4,5,6,7,8,9,A,B","Base 13: 0,1,2,3,4,5,6,7,8,9,A,B,C","The pattern continues the same way for larger bases: each new base adds the next letter.","EASIER: Once the ten digits run out, use letters in order: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, and so on."]}
 },
 {
 "q": "Which statement about radix symbols is correct?",
@@ -129,7 +139,8 @@
 ],
 "answer": 2,
 "explanation": "A base with 9 unique digits runs from 0 to 8, while base 11 also needs the symbol A.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX SYMBOLS","Base 11: 0,1,2,3,4,5,6,7,8,9,A","Base 12: 0,1,2,3,4,5,6,7,8,9,A,B","Base 13: 0,1,2,3,4,5,6,7,8,9,A,B,C","The pattern continues the same way for larger bases: each new base adds the next letter.","EASIER: Once the ten digits run out, use letters in order: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, and so on."]}
 },
 {
 "q": "According to the general rule of thumb, how should you convert a number from Radix A to Radix B?",
@@ -141,7 +152,8 @@
 ],
 "answer": 2,
 "explanation": "The rule of thumb uses Radix 10 as the middle step between the two radixes.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX CONVERSION","★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0."],"notes":["RADIX CONVERSION","⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.","EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.","⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.","EASIER: A matching intermediary radix can reduce the amount of conversion work needed.","EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10."]}
 },
 {
 "q": "Which statement about intermediary radixes is correct?",
@@ -153,7 +165,8 @@
 ],
 "answer": 1,
 "explanation": "The notes give Radix 10 as the general rule but say a matching intermediary radix can reduce the work.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX CONVERSION","★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0."],"notes":["RADIX CONVERSION","⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.","EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.","⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.","EASIER: A matching intermediary radix can reduce the amount of conversion work needed.","EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10."]}
 },
 {
 "q": "When converting a decimal number to another base by repeated division, how is the result read?",
@@ -165,7 +178,8 @@
 ],
 "answer": 1,
 "explanation": "The first remainder is the least significant digit, so the result is read from the last remainder back to the first.",
-"source": "extra"
+"source": "extra",
+"hint": {"exam":["WATCH OUT","⚙ No digit can equal or exceed the base.","⚙ Read remainders bottom to top.","⚙ Check by converting back to decimal."],"notes":["RADIX CONVERSION","⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.","EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.","⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.","EASIER: A matching intermediary radix can reduce the amount of conversion work needed.","EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10."]}
 },
 {
 "q": "Using Radix 10 as the intermediary, what is $1010_{2}$ in base 8?",
@@ -177,7 +191,8 @@
 ],
 "answer": 0,
 "explanation": "$1010_{2}$ is 10 in decimal, and 10 divided by 8 is 1 remainder 2, giving $12_{8}$.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX CONVERSION","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0.","⚙ Step 4: read the remainders bottom to top. Remainders of 10 or more become letters."],"notes":["EXAMPLE: DECIMAL TO BASE 12 (USES LETTERS)","⚙ Added example: convert 142 (decimal) to base 12.","⚙ 11 ÷ 12 = 0, remainder 11, which is the letter B","⚙ Read upward: $\\mathrm{BA}_{12}$"]}
 },
 {
 "q": "Which statement is NOT true?",
@@ -189,7 +204,8 @@
 ],
 "answer": 2,
 "explanation": "Base 6 has six unique digits, 0 to 5, so the digit 6 does not exist in it.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX","★ Radix is also called Base.","EASIER: Radix is the size of the \"digit alphabet\". Decimal has 10 symbols, so its radix is 10. Binary has 2 symbols, so its radix is 2.","Four common radix bases: binary (base 2), decimal (base 10), octal (base 8), hexadecimal (base 16).","Other number systems exist with different bases.","★ In any base, a digit must be smaller than the base."]}
 },
 {
 "q": "Which of the following is NOT a valid number in the base shown?",
@@ -201,7 +217,8 @@
 ],
 "answer": 3,
 "explanation": "Base 6 uses only the digits 0 to 5, so the digit 8 makes 806 invalid in base 6.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX","EASIER: Radix is the size of the \"digit alphabet\". Decimal has 10 symbols, so its radix is 10. Binary has 2 symbols, so its radix is 2.","Four common radix bases: binary (base 2), decimal (base 10), octal (base 8), hexadecimal (base 16).","Other number systems exist with different bases.","★ In any base, a digit must be smaller than the base.","⚙ Added example: 385 is not a valid base 8 number, because the digit 8 does not exist in base 8."]}
 },
 {
 "q": "Which statement about intermediary radixes is NOT true?",
@@ -213,7 +230,8 @@
 ],
 "answer": 3,
 "explanation": "The notes place no such requirement on the intermediary; it only needs to make the conversion easier.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX CONVERSION","★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0."],"notes":["RADIX CONVERSION","⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.","EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.","⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.","EASIER: A matching intermediary radix can reduce the amount of conversion work needed.","EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10."]}
 },
 {
 "q": "Which pair of numbers has the same value?",
@@ -225,7 +243,8 @@
 ],
 "answer": 2,
 "explanation": "Both numbers in the right pair equal 16:\n$31_{5} = 15 + 1 = 16$, $20_{8} = 16$\nThe other pairs are 5 and 6, 8 and 7, and 8 and 9.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["RADIX SYMBOLS","Base 9: 0,1,2,3,4,5,6,7,8","Base 11: 0,1,2,3,4,5,6,7,8,9,A","Base 12: 0,1,2,3,4,5,6,7,8,9,A,B","Base 13: 0,1,2,3,4,5,6,7,8,9,A,B,C","The pattern continues the same way for larger bases: each new base adds the next letter."]}
 },
 {
 "q": "A student converts $213_{4}$ to decimal like this:\n$2×4 + 1×4 + 3 = 15$\nWhat is the error and the correct value?",
@@ -237,7 +256,8 @@
 ],
 "answer": 2,
 "explanation": "Each digit must be multiplied by a power of the base:\n$2×16 + 1×4 + 3 = 39$",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX CONVERSION","★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0."],"notes":["RADIX CONVERSION","⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.","EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.","⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.","EASIER: A matching intermediary radix can reduce the amount of conversion work needed.","EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10."]}
 },
 {
 "q": "A student writes 275 as a base 7 number. What is wrong with it?",
@@ -249,7 +269,8 @@
 ],
 "answer": 1,
 "explanation": "Base 7 uses only the digits 0 to 6, so the digit 7 makes the number invalid.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX","★ Radix: the total number of unique digits used in a number system. Also called the base.","★ Every digit must be smaller than the base. 385 is not valid in base 8.","⚙ Base 3 uses 0, 1, 2. Base 6 uses 0 to 5. Base 12 uses 0 to 9, A, B.","EASIER: After 9, keep going with letters: A is 10, B is 11, C is 12."],"notes":["QUICK SELF-TEST","Q: Which radix is the usual middle step when converting between two bases?","★ Radix 10, although base 2, 8, and 16 can skip it by grouping bits.","Q: Which digits does base 6 use?","★ 0, 1, 2, 3, 4, 5","Q: What is 12 (decimal) in base 3?"]}
 },
 {
 "q": "What is $3412_{5}$ in decimal?",
@@ -261,7 +282,8 @@
 ],
 "answer": 2,
 "explanation": "$3×125 + 4×25 + 1×5 + 2 = 375 + 100 + 5 + 2 = 482$",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PLACE VALUE IN ANY BASE","★ Value: add each digit times the base raised to its position (from the right, starting at 0).","⚙ Base 5 example:","⚙ $243_{5} = 2×25 + 4×5 + 3 = 73_{10}$"],"notes":["THE SAME PLACE-VALUE IDEA WORKS IN EVERY BASE","★ Value of a number = the sum of (digit × base raised to its position), with positions counted from the right starting at 0.","⚙ Added example: $243_{5} = 2×5^{2} + 4×5^{1} + 3×5^{0} = 2×25 + 4×5 + 3×1 = 50 + 20 + 3 = 73_{10}$"]}
 },
 {
 "q": "A student converts $110101_{2}$ to base 8 by grouping the bits in threes instead of going through base 10. What is the result?",
@@ -273,7 +295,8 @@
 ],
 "answer": 2,
 "explanation": "Grouping gives 110 and 101:\n$110_{2} = 6$, $101_{2} = 5$\nSo the result is $65_{8}$, which equals 53 in decimal.",
-"source": "extra"
+"source": "extra",
+"hint": {"exam":["EXAMPLE: BASE 2 TO BASE 8","⚙ Through decimal:","⚙ $101101_{2} = 45_{10} = 55_{8}$","⚙ Shortcut: group in threes, 101 | 101 is 5, 5. Same answer, less work."],"notes":["EXAMPLE: THE SAME CONVERSION WITH A MATCHING INTERMEDIARY","⚙ Added example: convert $101101_{2}$ to base 8 by grouping bits in threes.","⚙ Groups from the right: 101 | 101","⚙ 101 = 5 and 101 = 5","⚙ Answer: $55_{8}$, the same answer with less work ✓"]}
 },
 {
 "q": "Converting $11111010_{2}$ to base 16 by grouping four bits at a time gives which result?",
@@ -285,7 +308,8 @@
 ],
 "answer": 3,
 "explanation": "1111 is F and 1010 is A, so the result is $\\mathrm{FA}_{16}$, which equals 250 in decimal.",
-"source": "extra"
+"source": "extra",
+"hint": {"exam":["RADIX CONVERSION","★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0."],"notes":["QUICK SELF-TEST","★ The total number of unique digits used in a number system. It is also called the base.","Q: Which radix is the usual middle step when converting between two bases?","★ Radix 10, although base 2, 8, and 16 can skip it by grouping bits.","Q: Which digits does base 6 use?","★ 0, 1, 2, 3, 4, 5"]}
 },
 {
 "q": "Using Radix 10 as the intermediary, what is $412_{5}$ in base 8?",
@@ -297,7 +321,8 @@
 ],
 "answer": 0,
 "explanation": "First convert to decimal:\n$412_{5} = 4×25 + 5 + 2 = 107$\nThen divide by 8: 107 ÷ 8 is 13 remainder 3, and 13 ÷ 8 is 1 remainder 5, so the result is $153_{8}$.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PLACE VALUE IN ANY BASE","★ Value: add each digit times the base raised to its position (from the right, starting at 0).","⚙ Base 5 example:","⚙ $243_{5} = 2×25 + 4×5 + 3 = 73_{10}$"],"notes":["RADIX CONVERSION","⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.","EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.","⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.","EASIER: A matching intermediary radix can reduce the amount of conversion work needed.","EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10."]}
 },
 {
 "q": "Using Radix 10 as the intermediary, what is $\\mathrm{3B}_{12}$ in base 8?",
@@ -309,7 +334,8 @@
 ],
 "answer": 0,
 "explanation": "First convert to decimal:\n$\\mathrm{3B}_{12} = 3×12 + 11 = 47$\nThen 47 ÷ 8 is 5 remainder 7, giving $57_{8}$.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["EXAMPLE: DECIMAL TO BASE 12","⚙ 142 ÷ 12 = 11 r 10 (A)","⚙ 11 ÷ 12 = 0 r 11 (B)","⚙ Read upward:","⚙ $142 = \\mathrm{BA}_{12}$"],"notes":["RADIX CONVERSION","⚙ General rule of thumb: convert Radix A to Radix 10, then convert Radix 10 to Radix B.","EASIER: For example, to convert from base 2 to base 8, first convert to base 10, then convert to base 8.","⚙ Other than Radix 10, some Radixes can be more efficient intermediary Radixes for converting from Radix A to Radix B.","EASIER: A matching intermediary radix can reduce the amount of conversion work needed.","EASIER: Base 2, base 8, and base 16 match each other, because 8 and 16 are powers of 2: $8 = 2^{3}$ and $16 = 2^{4}$. So you can jump between them by grouping bits, without going through base 10."]}
 },
 {
 "q": "Which of the following numbers has the greatest decimal value?",
@@ -321,7 +347,8 @@
 ],
 "answer": 0,
 "explanation": "The values are 15, 14, 14 and 12 in decimal, so $33_{4}$ is the greatest.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PLACE VALUE IN ANY BASE","★ Value: add each digit times the base raised to its position (from the right, starting at 0).","⚙ Base 5 example:","⚙ $243_{5} = 2×25 + 4×5 + 3 = 73_{10}$"],"notes":["STEPS FOR CONVERTING ANY BASE TO ANY BASE VIA DECIMAL","⚙ Step 1: Convert the starting number to decimal by multiplying each digit by its place value and adding.","⚙ Step 2: Divide the decimal number by the new base. Write the remainder.","⚙ Step 3: Keep dividing the quotient by the new base until the quotient is 0.","⚙ Step 4: Read the remainders from bottom to top. Write remainders of 10 or more as letters."]}
 },
 {
 "q": "What is the largest three-digit number in base 5, expressed in decimal?",
@@ -333,7 +360,8 @@
 ],
 "answer": 0,
 "explanation": "The largest base 5 digit is 4, so the largest 3-digit base 5 number is $444_{5}$:\n$444_{5} = 4×25 + 4×5 + 4 = 100 + 20 + 4 = 124$",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PLACE VALUE IN ANY BASE","★ Value: add each digit times the base raised to its position (from the right, starting at 0).","⚙ Base 5 example:","⚙ $243_{5} = 2×25 + 4×5 + 3 = 73_{10}$"],"notes":["THE SAME PLACE-VALUE IDEA WORKS IN EVERY BASE","★ Value of a number = the sum of (digit × base raised to its position), with positions counted from the right starting at 0.","⚙ Added example: $243_{5} = 2×5^{2} + 4×5^{1} + 3×5^{0} = 2×25 + 4×5 + 3×1 = 50 + 20 + 3 = 73_{10}$"]}
 },
 {
 "q": "What is the smallest base in which the number 4A3 could be a valid number?",
@@ -345,7 +373,8 @@
 ],
 "answer": 1,
 "explanation": "The symbol A (value 10) first appears in base 11, so no smaller base can contain it.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["EXAMPLE: DECIMAL TO BASE 12","⚙ 142 ÷ 12 = 11 r 10 (A)","⚙ 11 ÷ 12 = 0 r 11 (B)","⚙ Read upward:","⚙ $142 = \\mathrm{BA}_{12}$"],"notes":["EXAMPLE: DECIMAL TO BASE 12 (USES LETTERS)","⚙ Added example: convert 142 (decimal) to base 12.","⚙ 142 ÷ 12 = 11, remainder 10, which is the letter A","⚙ 11 ÷ 12 = 0, remainder 11, which is the letter B","⚙ Read upward: $\\mathrm{BA}_{12}$","⚙ Check: 11×12 + 10 = 132 + 10 = 142 ✓"]}
 },
 {
 "q": "What is $58_{10}$ in base 12?",
@@ -357,6 +386,7 @@
 ],
 "answer": 3,
 "explanation": "Divide by 12. The remainder 10 is written A, so the result is 4A:\n$58 ÷ 12 = 4$, remainder 10\nCheck: $4×12 + 10 = 58$",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RADIX CONVERSION","★ Rule of thumb: convert Radix A to Radix 10, then Radix 10 to Radix B.","★ Bases 2, 8, and 16 can skip base 10 by grouping bits, because 8 and 16 are powers of 2.","⚙ Step 1: convert to decimal (multiply by place values and add).","⚙ Step 2: divide by the new base and write the remainder.","⚙ Step 3: repeat until the quotient is 0."],"notes":["EXAMPLE: DECIMAL TO BASE 12 (USES LETTERS)","⚙ Added example: convert 142 (decimal) to base 12.","⚙ 142 ÷ 12 = 11, remainder 10, which is the letter A","⚙ 11 ÷ 12 = 0, remainder 11, which is the letter B","⚙ Read upward: $\\mathrm{BA}_{12}$","⚙ Check: 11×12 + 10 = 132 + 10 = 142 ✓"]}
 }
 ]

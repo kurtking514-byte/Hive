@@ -9,7 +9,8 @@
   ],
   "answer": 1,
   "explanation": "Hardware is the physical layer: the electronic, electrical, and mechanical components that handle represented data. Architecture is the set of features visible to software, organization is how hardware realizes that architecture, and an interface is a defined boundary for communication.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["HARDWARE","★ Hardware: the electronic, electrical, and mechanical parts that input, process, store, output, or communicate data.","★ Architecture: what software can see and use (instruction set, data sizes, addressing, registers).","★ Organization: how the hardware actually builds the architecture (caches, buses, control signals).","EASIER: Architecture is the menu. Organization is the kitchen.","⚙ Five component groups: Input, Memory, Processor, Storage, Output. Interconnects link them."],"notes":["HARDWARE","★ Hardware provides the physical resources that software uses to transform data.","A device still depends on people, procedures, and connectivity, but this unit follows the physical path of data.","★ Hardware: the electronic, electrical, and mechanical components that input, process, store, output, or communicate represented data.","EASIER: Hardware is every physical part of a computer, the parts you could touch if you opened it.","Visible hardware includes the keyboard, display, camera, and ports."]}
  },
  {
   "q": "Which term describes how hardware realizes the architecture through caches, buses, control signals, and physical implementation?",
@@ -21,7 +22,8 @@
   ],
   "answer": 3,
   "explanation": "Organization is how the hardware actually carries out the architecture, covering caches, buses, control signals, and physical implementation. Architecture is what software can see (instruction set, data sizes, addressing, program-visible registers), the instruction set is part of architecture, and form factor is a device's size and physical arrangement.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["HARDWARE","★ Hardware: the electronic, electrical, and mechanical parts that input, process, store, output, or communicate data.","★ Architecture: what software can see and use (instruction set, data sizes, addressing, registers).","★ Organization: how the hardware actually builds the architecture (caches, buses, control signals).","EASIER: Architecture is the menu. Organization is the kitchen.","⚙ Five component groups: Input, Memory, Processor, Storage, Output. Interconnects link them."],"notes":["ARCHITECTURE AND ORGANIZATION","★ Architecture covers the instruction set, data sizes, addressing, and program-visible registers.","★ Organization: how the hardware realizes (actually builds and carries out) the architecture.","★ Organization covers caches, buses, control signals, and the physical implementation.","Difference: architecture is what software can see and use; organization is how the hardware is built underneath to deliver it.","EASIER: Architecture is a restaurant's menu (what you can order); organization is the kitchen (how the food actually gets made)."]}
  },
  {
   "q": "What is a system on a chip (SoC)?",
@@ -33,7 +35,8 @@
   ],
   "answer": 0,
   "explanation": "An SoC combines components such as CPU cores, graphics, memory controllers, and communication interfaces in one integrated circuit package. The main circuit board is the motherboard, many similar calculations describe a GPU, and managing one device describes a controller.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["HARDWARE","EASIER: Architecture is the menu. Organization is the kitchen.","⚙ Five component groups: Input, Memory, Processor, Storage, Output. Interconnects link them.","★ Memory holds what is active now. Storage keeps it after power is off.","★ Motherboard: the main board that connects the major parts.","★ SoC (system on a chip): many parts (CPU, graphics, memory controller) in one chip. Most phones use one."],"notes":["MOTHERBOARD AND SYSTEM ON A CHIP","Typical motherboard connections: processor socket or package, memory slots, storage interfaces, expansion links, firmware, power connectors, ports, and device controllers.","EASIER: The motherboard is like the roads and sockets of a town that every building plugs into.","★ SoC (system on a chip): combines several computing components within one integrated circuit package.","Common SoC integrations: CPU cores, graphics, memory controllers, security functions, media engines, and communication interfaces may share one chip.","Difference: a motherboard connects separate parts on one board; an SoC puts many of those parts inside one chip package."]}
  },
  {
   "q": "Which processor component interprets instructions and directs the timing and movement of operations and data?",
@@ -45,7 +48,8 @@
   ],
   "answer": 2,
   "explanation": "The control unit interprets instructions, selects data paths, and issues control signals. The ALU calculates, the program counter holds the address of the next instruction, and cache stores copies of likely-needed items.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["PROCESSOR PARTS","★ Control unit: interprets instructions and directs timing and data movement. The conductor.","★ ALU (arithmetic logic unit): does math, logic, comparisons, and shifts.","★ Register: a tiny, very fast storage spot inside the processor.","★ Program counter: holds the address of the next instruction.","★ Instruction register: holds the current instruction being worked on."],"notes":["PARTS OF THE PROCESSOR","★ Control unit: the processor component that interprets instructions and directs the timing and movement of operations and data.","The control unit selects data paths, issues control signals, and coordinates registers, arithmetic units, memory access, and other processor resources.","★ ALU (arithmetic logic unit): performs numerical operations, logical operations, comparisons, and related transformations.","ALU examples: add, subtract, compare, AND, OR, shift, and test whether a value is zero, positive, or negative.","★ Register: a very small, very fast storage location inside the processor used for active values, addresses, instructions, or status."]}
  },
  {
   "q": "Which term matches a very small, very fast storage location inside the processor used for active values, addresses, instructions, or status?",
@@ -57,7 +61,8 @@
   ],
   "answer": 1,
   "explanation": "A register sits inside the processor and holds immediate working values. Cache is small fast memory holding copies near the processor, RAM is main memory for active programs, and a storage controller manages a storage device.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["PROCESSOR PARTS","★ Control unit: interprets instructions and directs timing and data movement. The conductor.","★ ALU (arithmetic logic unit): does math, logic, comparisons, and shifts.","★ Register: a tiny, very fast storage spot inside the processor.","★ Program counter: holds the address of the next instruction.","★ Instruction register: holds the current instruction being worked on."],"notes":["PARTS OF THE PROCESSOR","★ ALU (arithmetic logic unit): performs numerical operations, logical operations, comparisons, and related transformations.","ALU examples: add, subtract, compare, AND, OR, shift, and test whether a value is zero, positive, or negative.","★ Register: a very small, very fast storage location inside the processor used for active values, addresses, instructions, or status.","Registers matter because processor operations work most directly with values already in registers, which reduces waiting for slower memory.","EASIER: The control unit coordinates, the ALU calculates, and registers hold immediate values."]}
  },
  {
   "q": "Which special register holds the address of the next instruction to fetch?",
@@ -69,7 +74,8 @@
   ],
   "answer": 0,
   "explanation": "The program counter points to what comes next; branch, jump, call, return, or exception behavior can replace its address. The instruction register holds the current instruction, the control unit is not a register, and the address bus is a pathway rather than a register.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ Core is not a hardware thread.","⚙ Program counter is the next address. Instruction register is the current instruction.","⚙ M.2 is a form factor, not a protocol.","⚙ Capacity is not latency.","⚙ Write-back is not always permanent."],"notes":["PROGRAM COUNTER AND INSTRUCTION REGISTER","★ Program counter: a special register that holds the address of the next instruction to fetch.","Most instructions simply advance the program counter; branch, jump, call, return, or exception behavior can replace it with another address.","★ Instruction register: a conceptual register that holds the fetched instruction while it is being interpreted or processed.","The instruction register is a model, not a universal label: textbooks use the term to explain the cycle, while modern processors may spread this state across several internal structures.","Difference: the program counter holds the address of the next instruction; the instruction register holds the current instruction itself."]}
  },
  {
   "q": "Which unit performs numerical operations, logical operations, comparisons, and related transformations?",
@@ -81,7 +87,8 @@
   ],
   "answer": 3,
   "explanation": "The ALU adds, subtracts, compares, performs AND, OR, and shift, and tests whether a value is zero, positive, or negative. The control unit coordinates rather than calculates, the NPU targets selected machine-learning operations, and the instruction register only holds the current instruction.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["PROCESSOR PARTS","★ Control unit: interprets instructions and directs timing and data movement. The conductor.","★ ALU (arithmetic logic unit): does math, logic, comparisons, and shifts.","★ Register: a tiny, very fast storage spot inside the processor.","★ Program counter: holds the address of the next instruction.","★ Instruction register: holds the current instruction being worked on."],"notes":["PARTS OF THE PROCESSOR","★ Control unit: the processor component that interprets instructions and directs the timing and movement of operations and data.","The control unit selects data paths, issues control signals, and coordinates registers, arithmetic units, memory access, and other processor resources.","★ ALU (arithmetic logic unit): performs numerical operations, logical operations, comparisons, and related transformations.","ALU examples: add, subtract, compare, AND, OR, shift, and test whether a value is zero, positive, or negative.","★ Register: a very small, very fast storage location inside the processor used for active values, addresses, instructions, or status."]}
  },
  {
   "q": "What is a hardware thread?",
@@ -93,7 +100,8 @@
   ],
   "answer": 2,
   "explanation": "A hardware thread is an execution context that keeps the state of one instruction stream and shares core resources when colocated. Physical execution resources describe a core, the timing signal is the clock, and the next-instruction address register is the program counter.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["PROCESSOR PARTS","★ Clock: a repeating timing signal, measured in hertz. A 3 GHz clock ticks about 3 billion times a second.","★ A higher clock rate alone doesn't guarantee a faster computer. Design, memory, workload, and heat matter.","★ Core: a physical engine that runs an instruction stream.","★ Hardware thread: an execution context on a core. One core can have several.","⚙ 8 cores and 16 threads means the OS sees 16 logical processors."],"notes":["CORES AND HARDWARE THREADS","★ Core: a processor core contains the resources needed to execute an instruction stream, including control and arithmetic capabilities.","★ A multicore processor can work on more than one instruction stream when software and the workload provide independent work.","★ Hardware thread: a processor-supported execution context that can maintain the state of an instruction stream on a core.","★ One core may support one or more hardware threads.","Operating systems schedule software threads onto available logical processors."]}
  },
  {
   "q": "Which pathway specifies which memory location, device register, or target should participate in a transfer?",
@@ -105,7 +113,8 @@
   ],
   "answer": 0,
   "explanation": "The address bus answers where. The data bus carries the value being transferred, the control bus carries signals such as read, write, and acknowledgments, and the clock is a timing signal rather than a pathway for locations.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["BUSES AND I/O","★ Bus: lines and rules for moving data, addresses, and control signals between parts.","★ Address bus: where. Data bus: what value. Control bus: how and when (read, write, timing).","★ Controller: hardware that manages one device or subsystem (USB, storage, network, memory).","★ Input device turns actions or signals into data. Output device turns data into something seen or used.","★ Actuator: an output part that makes physical movement. A touchscreen is both input and output."],"notes":["BUSES","★ Data bus: the pathway that carries instruction bits, operand values, results, and other represented data between components.","Data may move toward or away from the processor depending on whether the operation reads, writes, receives, or sends.","★ Address bus: the pathway used to specify which memory location, device register, or target should participate in a transfer.","★ Control bus: the pathway for signals that coordinate operations such as read, write, timing, readiness, requests, and acknowledgments.","EASIER: The address answers where, the data answers what value is being transferred, and control answers what action should occur and when."]}
  },
  {
   "q": "Which term matches a device connected to a computer to provide input, output, storage, communication, or another specialized function?",
@@ -117,7 +126,8 @@
   ],
   "answer": 1,
   "explanation": "A peripheral extends the core system and may be internal, cabled, wireless, or built into a portable device. A controller manages communication with a device, an embedded system is a computer inside a product, and the motherboard connects the major components.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["BUSES AND I/O","★ Input device turns actions or signals into data. Output device turns data into something seen or used.","★ Actuator: an output part that makes physical movement. A touchscreen is both input and output.","★ Peripheral: a device connected for input, output, storage, or communication.","★ Connector is the shape. Port is the access point. Interface is the meeting point. Protocol is the rules.","★ USB Type-A is rectangular, one way in. USB Type-C is smaller and reversible."],"notes":["PERIPHERALS","★ Peripheral: a device connected to a computer to provide input, output, storage, communication, or another specialized function.","A peripheral may be inside a case, attached by a cable, connected wirelessly, or integrated into a portable device."]}
  },
  {
   "q": "Which hardware is specialized for selected operations used in machine-learning inference or related workloads?",
@@ -129,7 +139,8 @@
   ],
   "answer": 2,
   "explanation": "The NPU targets AI operations such as image enhancement, speech features, and classification. The GPU emphasizes parallel throughput across many similar operations, the CPU emphasizes general control and coordination, and the ALU is the arithmetic and logic part inside a processor.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["ACCELERATORS","★ CPU: general control of varied instructions.","★ GPU: many similar calculations in parallel (graphics, video, science, some AI).","★ NPU: specialist for machine-learning inference (using a trained model).","EASIER: CPU is the manager, GPU is the big team, NPU is the AI specialist."],"notes":["ACCELERATORS","★ GPU (graphics processing unit): a specialized processor built to perform many similar calculations across large collections of data.","GPU uses: rendering graphics, processing images and video, scientific computation, and selected machine-learning operations.","★ NPU (neural processing unit): specialized hardware for selected operations used in machine-learning inference or related workloads.","NPU possible uses: image enhancement, speech features, background effects, local generative functions, classification, and other supported AI tasks.","EASIER: Inference means using an already-trained AI model to produce a prediction or result."]}
  },
  {
   "q": "Which term answers the question \"How long before an access begins or completes?\"",
@@ -141,7 +152,8 @@
   ],
   "answer": 3,
   "explanation": "Latency is waiting time, and lower latency means less waiting. Capacity answers how much can be held, clock rate is measured in cycles per second, and locality is the pattern of reusing recent items and nearby addresses.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["MEMORY HIERARCHY","★ Volatile (needs power, like RAM). Nonvolatile (keeps data, like SSD, HDD, flash).","⚙ Registers, cache, and RAM are volatile. Storage is nonvolatile.","★ Capacity: how much it holds. Latency: how long you wait. More capacity is not faster.","⚙ Decimal: $1\\text{ KB} = 10^{3} = 1000$ bytes.","⚙ Binary: $1\\text{ KiB} = 2^{10} = 1024$ bytes."],"notes":["CAPACITY AND LATENCY","★ Capacity answers \"How much can be held?\" and is usually expressed in bytes and scaled units.","More capacity does not automatically mean faster access.","★ Latency answers \"How long before an access begins or completes?\"","Lower latency means less waiting, and closer hierarchy levels generally have lower latency.","Difference: capacity is about size; latency is about waiting time."]}
  },
  {
   "q": "Which list gives the features that make up a system's architecture?",
@@ -153,7 +165,8 @@
   ],
   "answer": 1,
   "explanation": "Architecture is the set of features visible to software: instruction set, data sizes, addressing, and program-visible registers. Caches, buses, control signals, and physical implementation belong to organization, and clock rate, cores, and cooling are performance factors.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["HARDWARE","★ Hardware: the electronic, electrical, and mechanical parts that input, process, store, output, or communicate data.","★ Architecture: what software can see and use (instruction set, data sizes, addressing, registers).","★ Organization: how the hardware actually builds the architecture (caches, buses, control signals).","EASIER: Architecture is the menu. Organization is the kitchen.","⚙ Five component groups: Input, Memory, Processor, Storage, Output. Interconnects link them."],"notes":["ARCHITECTURE AND ORGANIZATION","★ Architecture: the features of a system that are visible to software; it states what a system can do.","★ Architecture covers the instruction set, data sizes, addressing, and program-visible registers.","★ Organization: how the hardware realizes (actually builds and carries out) the architecture.","★ Organization covers caches, buses, control signals, and the physical implementation.","Difference: architecture is what software can see and use; organization is how the hardware is built underneath to deliver it."]}
  },
  {
   "q": "In the binary convention, how many bytes are in $1\\text{ KiB}$?",
@@ -165,7 +178,8 @@
   ],
   "answer": 0,
   "explanation": "A KiB uses the binary convention:\n$1\\text{ KiB} = 2^{10} = 1024$ bytes.\nThe decimal KB is $1000$ bytes, $2^{20}$ bytes is one MiB, and $8$ is the number of bits in one byte.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["MEMORY HIERARCHY","⚙ Registers, cache, and RAM are volatile. Storage is nonvolatile.","★ Capacity: how much it holds. Latency: how long you wait. More capacity is not faster.","⚙ Decimal: $1\\text{ KB} = 10^{3} = 1000$ bytes.","⚙ Binary: $1\\text{ KiB} = 2^{10} = 1024$ bytes.","EASIER: Each binary step up (KiB, MiB, GiB) multiplies by 1024."],"notes":["CAPACITY UNITS","★ MB / MiB: millions of bytes; common for files and memory regions.","★ GB / GiB: billions of bytes; common for RAM and storage specifications.","Added example: the two conventions give different sizes. Decimal: $1\\text{ KB} = 10^{3} = 1000$ bytes. Binary: $1\\text{ KiB} = 2^{10} = 1024$ bytes.","EASIER: KB counts bytes in thousands, while KiB counts them in groups of 1024, so a KiB is slightly bigger than a KB.","Added example: $1\\text{ MiB} = 2^{20}$ bytes and $1\\text{ GiB} = 2^{30}$ bytes."]}
  },
  {
   "q": "Among the cooling mechanisms, which one adjusts power and fan behavior?",
@@ -177,7 +191,8 @@
   ],
   "answer": 3,
   "explanation": "Firmware has the control role. A heat spreader moves heat across a larger surface, a heat sink conducts and exposes heat to air, and a fan moves air across hot surfaces.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["POWER, HEAT, FORM","★ Power system: receives, converts, stores, and distributes electricity (charger, battery, regulators).","★ Cooling: heat spreader spreads, heat sink conducts, fan moves air, firmware controls.","★ Thermal throttling: the device slows itself down to avoid overheating.","★ Form factors: desktop (expandable), laptop (portable), mobile (SoC), server (shared workloads).","★ Embedded system: a computer built into a product for a few fixed jobs. Edge devices process data near where it's made."],"notes":["HEAT AND COOLING","★ Heat sink (conduct): conducts and exposes heat to air.","★ Fan (move): moves air across hot surfaces.","★ Firmware (control): adjusts power and fan behavior.","★ Thermal throttling: automatic reduction of clock rate, voltage, or workload activity when temperature or power conditions require protection.","A user may notice a device becoming slower during sustained work even though its processor model and memory capacity have not changed."]}
  },
  {
   "q": "In what unit is clock rate measured?",
@@ -189,7 +204,8 @@
   ],
   "answer": 2,
   "explanation": "Clock rate counts the repeating timing signal in cycles per second. Bytes describe capacity or transfer amounts, and instructions or threads per core describe different resources.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["PROCESSOR PARTS","★ Instruction register: holds the current instruction being worked on.","EASIER: Program counter is the bookmark. Instruction register is the page you're reading.","★ Clock: a repeating timing signal, measured in hertz. A 3 GHz clock ticks about 3 billion times a second.","★ A higher clock rate alone doesn't guarantee a faster computer. Design, memory, workload, and heat matter.","★ Core: a physical engine that runs an instruction stream."],"notes":["THE CLOCK","★ Clock: a repeating timing signal used to coordinate many state changes inside a digital system.","★ Clock rate is measured in cycles per second.","★ A higher clock rate alone does not guarantee a faster computer, because design, workload, memory, and heat also matter.","Added example: one cycle per second is one hertz (Hz), so a 3 GHz clock ticks about 3 billion times per second.","EASIER: The clock is like a drummer keeping the beat so every part moves in step."]}
  },
  {
   "q": "Which description matches USB Type-A?",
@@ -201,7 +217,8 @@
   ],
   "answer": 1,
   "explanation": "USB Type-A is rectangular, common on hosts, and inserts one way. The smaller reversible form is USB Type-C, the audiovisual interface is HDMI, and the display interface with variants is DisplayPort.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["BUSES AND I/O","★ Peripheral: a device connected for input, output, storage, or communication.","★ Connector is the shape. Port is the access point. Interface is the meeting point. Protocol is the rules.","★ USB Type-A is rectangular, one way in. USB Type-C is smaller and reversible.","★ Never judge a port's speed, video, or charging from its shape. Check the specs.","⚙ HDMI and DisplayPort: digital display interfaces. Ethernet: wired network."],"notes":["USB CONNECTORS","★ USB Type-A: a rectangular connector form, common on host devices, with one orientation for insertion.","★ USB Type-C: a smaller reversible connector form, used on hosts and devices, that may support several capabilities.","EASIER: The host is the computer side that controls the connection; the device is what gets plugged in.","★ Connector shape, data protocol, transfer rate, video support, and power delivery must be verified separately.","Read the device and cable specifications; do not infer capability from appearance alone."]}
  },
  {
   "q": "An NVMe SSD most commonly communicates over which connection?",
@@ -213,7 +230,8 @@
   ],
   "answer": 0,
   "explanation": "An NVMe SSD uses the NVMe protocol, commonly over PCIe. SATA is the interface used by SATA SSDs, M.2 is a form factor rather than a connection type, and DisplayPort is a display interface.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["STORAGE","★ HDD: magnetic, spinning platters, moving parts, high capacity, sensitive to shock.","★ SATA SSD: flash memory, no moving parts, limited by the SATA path.","★ NVMe SSD: uses the NVMe protocol, usually over PCIe.","★ NVMe is a protocol, PCIe is an interconnect, M.2 is a form factor.","⚙ Storage labels: Technology (HDD/SSD), Protocol (SATA/NVMe), Link (SATA/PCIe), Form (2.5-inch/M.2)."],"notes":["MASS STORAGE","★ SATA SSD: a solid-state drive that stores data in nonvolatile flash memory and communicates through the SATA storage interface.","SATA SSD general characteristics: no moving access mechanism, common compatibility, and performance constrained by the SATA pathway and device design.","★ NVMe SSD: a solid-state drive that communicates using the NVMe protocol, commonly over a PCI Express (PCIe) connection.","★ NVMe is a protocol, PCIe is an interconnect, and M.2 is a form factor that can host different interfaces or protocols.","Added example: an M.2 drive can be either a SATA SSD or an NVMe SSD, so the M.2 shape alone does not tell you which one it is."]}
  },
  {
   "q": "What is the correct order of the basic instruction cycle?",
@@ -225,7 +243,8 @@
   ],
   "answer": 2,
   "explanation": "The processor first fetches the next instruction, decodes its operation, executes it, then stores (writes back) the result; the cycle repeats while a program runs. The other orders interpret before retrieving, act before interpreting, or save before acting.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["THE INSTRUCTION CYCLE","⚙ Decode: the control unit works out the operation and resources needed.","⚙ Execute: carry out the operation (the ALU adds, compares, and so on).","⚙ Store (write-back): put the result in a register, memory, or other destination.","★ The cycle repeats while a program runs. Write-back to a register or RAM is still temporary.","EASIER: A cook gets the recipe card, reads it, cooks it, then plates it."],"notes":["EXAM TIPS","Memorize the cycle order: fetch, decode, execute, store (write-back).","Memorize the hierarchy from nearest to farthest: registers, cache, RAM, internal storage, external or remote storage.","For buses, link address to where, data to what, and control to how and when.","For storage labels, sort each label into technology, protocol, link, or form.","For the processor, the control unit coordinates, the ALU calculates, and registers hold immediate values."]}
  },
  {
   "q": "Which sequence orders the memory hierarchy from nearest the processor to farthest?",
@@ -237,7 +256,8 @@
   ],
   "answer": 3,
   "explanation": "Fast and small sits close to the processor: registers, then cache, then RAM, then large nonvolatile internal storage, then removable, networked, or archival storage. Each wrong option swaps two adjacent levels.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["MEMORY HIERARCHY","⚙ Nearest to farthest: Registers, Cache, RAM, Internal storage, External or remote storage.","★ Closer is faster and smaller. Farther is bigger and keeps data longer.","★ Cache: small, fast memory holding copies of things likely needed again soon.","★ Locality: programs reuse recent and nearby data, which is why cache works.","★ RAM: main memory for active programs and data."],"notes":["EXAM TIPS","Memorize the cycle order: fetch, decode, execute, store (write-back).","Memorize the hierarchy from nearest to farthest: registers, cache, RAM, internal storage, external or remote storage.","For buses, link address to where, data to what, and control to how and when.","For storage labels, sort each label into technology, protocol, link, or form.","For the processor, the control unit coordinates, the ALU calculates, and registers hold immediate values."]}
  },
  {
   "q": "When an application opens, in what order do the hardware levels take part?",
@@ -249,7 +269,8 @@
   ],
   "answer": 0,
   "explanation": "Storage preserves the app, RAM holds the active working set, cache keeps likely-needed copies, registers hold immediate operands, and the processor executes. Results then update memory and may return to storage.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["MEMORY HIERARCHY","★ Storage: nonvolatile, keeps the OS, apps, and files when power is off.","★ Volatile (needs power, like RAM). Nonvolatile (keeps data, like SSD, HDD, flash).","⚙ Registers, cache, and RAM are volatile. Storage is nonvolatile.","★ Capacity: how much it holds. Latency: how long you wait. More capacity is not faster.","⚙ Decimal: $1\\text{ KB} = 10^{3} = 1000$ bytes."],"notes":["EXAMPLE: OPENING AN APPLICATION","⚙ Step 1: Storage preserves the app and its files.","⚙ Step 2: RAM holds the active working set.","⚙ Step 3: Cache keeps likely-needed copies.","⚙ Step 4: Registers hold immediate operands.","⚙ Step 5: The processor executes the instructions."]}
  },
  {
   "q": "Which sequence describes one click as a complete hardware journey?",
@@ -261,7 +282,8 @@
   ],
   "answer": 1,
   "explanation": "An input device captures the command, a controller transfers signals over the interconnect, instructions and data become active in memory, the processor fetches, decodes, and executes, and the result appears or persists. Feedback then leads to the next input.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["HARDWARE","★ Organization: how the hardware actually builds the architecture (caches, buses, control signals).","EASIER: Architecture is the menu. Organization is the kitchen.","⚙ Five component groups: Input, Memory, Processor, Storage, Output. Interconnects link them.","★ Memory holds what is active now. Storage keeps it after power is off.","★ Motherboard: the main board that connects the major parts."],"notes":["EXAMPLE: ONE CLICK AS A HARDWARE JOURNEY","⚙ Step 3: Memory, instructions and data become active.","⚙ Step 4: Processor, it fetches, decodes, and executes.","⚙ Step 5: Output or storage, the result appears or persists.","Feedback leads to the next input.","The full path in words: an input device captures the command, a controller passes it over the interconnect, RAM and then cache supply instructions and data, registers hold the immediate values, the control unit directs and the ALU calculates, and the result goes to output or storage."]}
  },
  {
   "q": "Which storage label is paired with the WRONG dimension?",
@@ -273,7 +295,8 @@
   ],
   "answer": 3,
   "explanation": "2.5-inch and M.2 describe form, meaning physical size and connector arrangement, not a command method. HDD or SSD is technology, SATA or NVMe is protocol, and SATA or PCIe is the link.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["STORAGE","★ SATA SSD: flash memory, no moving parts, limited by the SATA path.","★ NVMe SSD: uses the NVMe protocol, usually over PCIe.","★ NVMe is a protocol, PCIe is an interconnect, M.2 is a form factor.","⚙ Storage labels: Technology (HDD/SSD), Protocol (SATA/NVMe), Link (SATA/PCIe), Form (2.5-inch/M.2).","⚙ An M.2 drive can be SATA or NVMe. The shape doesn't tell you."],"notes":["STORAGE LABELS DESCRIBE DIFFERENT DIMENSIONS","★ Technology: HDD or SSD, the mechanical magnetic or solid-state medium.","★ Protocol: SATA or NVMe, the command and communication method.","★ Link: SATA or PCIe, the path carrying the traffic.","★ Form: 2.5-inch or M.2, the physical size and connector arrangement.","SATA appears under both protocol and link because the name covers both a command method and the path that carries it."]}
  },
  {
   "q": "Which statement about cores and hardware threads is NOT true?",
@@ -285,7 +308,8 @@
   ],
   "answer": 2,
   "explanation": "Physical execution units and local state belong to the core; a hardware thread is an execution context that maintains architectural state. The other three statements are true.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["PROCESSOR PARTS","★ Clock: a repeating timing signal, measured in hertz. A 3 GHz clock ticks about 3 billion times a second.","★ A higher clock rate alone doesn't guarantee a faster computer. Design, memory, workload, and heat matter.","★ Core: a physical engine that runs an instruction stream.","★ Hardware thread: an execution context on a core. One core can have several.","⚙ 8 cores and 16 threads means the OS sees 16 logical processors."],"notes":["CORES AND HARDWARE THREADS","★ Hardware thread: a processor-supported execution context that can maintain the state of an instruction stream on a core.","★ One core may support one or more hardware threads.","Operating systems schedule software threads onto available logical processors.","Core: physical instruction-processing resources; contains execution units and local state; may support multiple threads.","Hardware thread: an execution context visible to the system; maintains architectural state; shares core resources when colocated (placed on the same core)."]}
  },
  {
   "q": "Which statement about volatile and nonvolatile hardware is NOT true?",
@@ -297,7 +321,8 @@
   ],
   "answer": 1,
   "explanation": "Registers, cache, and RAM are normally volatile; keeping copies close to the processor is about speed, not retention. RAM is the typical volatile example, SSD, HDD, and flash are nonvolatile, and write-back to RAM is not permanent.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["MEMORY HIERARCHY","★ RAM: main memory for active programs and data.","★ Storage: nonvolatile, keeps the OS, apps, and files when power is off.","★ Volatile (needs power, like RAM). Nonvolatile (keeps data, like SSD, HDD, flash).","⚙ Registers, cache, and RAM are volatile. Storage is nonvolatile.","★ Capacity: how much it holds. Latency: how long you wait. More capacity is not faster."],"notes":["VOLATILE AND NONVOLATILE","★ Volatile: requires ongoing power to preserve ordinary contents; the typical example is RAM; used for active working state.","★ Nonvolatile: retains ordinary contents without ongoing power; examples are SSD, HDD, and flash; used for persistent state.","Registers, cache, and RAM are normally volatile; internal storage is nonvolatile.","EASIER: Volatile means the contents vanish when the power goes off; nonvolatile means they stay."]}
  },
  {
   "q": "Which statement about a USB Type-C port is NOT true?",
@@ -309,7 +334,8 @@
   ],
   "answer": 0,
   "explanation": "Connector shape, data protocol, transfer rate, video support, and power delivery must each be verified from device and cable specifications, so the shape alone confirms only the connector form. The other statements are true.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["BUSES AND I/O","★ Peripheral: a device connected for input, output, storage, or communication.","★ Connector is the shape. Port is the access point. Interface is the meeting point. Protocol is the rules.","★ USB Type-A is rectangular, one way in. USB Type-C is smaller and reversible.","★ Never judge a port's speed, video, or charging from its shape. Check the specs.","⚙ HDMI and DisplayPort: digital display interfaces. Ethernet: wired network."],"notes":["USB CONNECTORS","★ USB Type-A: a rectangular connector form, common on host devices, with one orientation for insertion.","★ USB Type-C: a smaller reversible connector form, used on hosts and devices, that may support several capabilities.","EASIER: The host is the computer side that controls the connection; the device is what gets plugged in.","★ Connector shape, data protocol, transfer rate, video support, and power delivery must be verified separately.","Read the device and cable specifications; do not infer capability from appearance alone."]}
  },
  {
   "q": "Which pairing of a bus or transfer element with its role is mismatched?",
@@ -321,7 +347,8 @@
   ],
   "answer": 2,
   "explanation": "The address bus identifies where (the target location or device); carrying the value itself is the data bus's job. The other pairings are correct.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["BUSES AND I/O","★ Bus: lines and rules for moving data, addresses, and control signals between parts.","★ Address bus: where. Data bus: what value. Control bus: how and when (read, write, timing).","★ Controller: hardware that manages one device or subsystem (USB, storage, network, memory).","★ Input device turns actions or signals into data. Output device turns data into something seen or used.","★ Actuator: an output part that makes physical movement. A touchscreen is both input and output."],"notes":["BUSES","★ Data bus: the pathway that carries instruction bits, operand values, results, and other represented data between components.","Data may move toward or away from the processor depending on whether the operation reads, writes, receives, or sends.","★ Address bus: the pathway used to specify which memory location, device register, or target should participate in a transfer.","★ Control bus: the pathway for signals that coordinate operations such as read, write, timing, readiness, requests, and acknowledgments.","EASIER: The address answers where, the data answers what value is being transferred, and control answers what action should occur and when."]}
  },
  {
   "q": "During a long video export, a laptop gradually slows down even though its processor model and memory capacity have not changed. What is the most likely cause?",
@@ -333,7 +360,8 @@
   ],
   "answer": 3,
   "explanation": "Thermal throttling automatically reduces clock rate, voltage, or workload activity when temperature or power conditions require protection, which shows up as slowdown during sustained work. Write-back, storage capacity, and memory volatility do not explain a heat-related slowdown over time.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["POWER, HEAT, FORM","★ Power system: receives, converts, stores, and distributes electricity (charger, battery, regulators).","★ Cooling: heat spreader spreads, heat sink conducts, fan moves air, firmware controls.","★ Thermal throttling: the device slows itself down to avoid overheating.","★ Form factors: desktop (expandable), laptop (portable), mobile (SoC), server (shared workloads).","★ Embedded system: a computer built into a product for a few fixed jobs. Edge devices process data near where it's made."],"notes":["HEAT AND COOLING","★ Fan (move): moves air across hot surfaces.","★ Firmware (control): adjusts power and fan behavior.","★ Thermal throttling: automatic reduction of clock rate, voltage, or workload activity when temperature or power conditions require protection.","A user may notice a device becoming slower during sustained work even though its processor model and memory capacity have not changed.","EASIER: Thermal throttling is the computer slowing itself down on purpose so it does not overheat, like a runner walking for a bit to cool off."]}
  },
  {
   "q": "A home thermostat contains a small computer that only reads room temperature and switches the heater on or off. How is this computer classified?",
@@ -345,7 +373,8 @@
   ],
   "answer": 1,
   "explanation": "An embedded system is a computer integrated into a product to perform a limited set of dedicated functions. A peripheral extends another computer, a server handles shared workloads, and a laptop is a general-purpose portable form factor.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["POWER, HEAT, FORM","★ Thermal throttling: the device slows itself down to avoid overheating.","★ Form factors: desktop (expandable), laptop (portable), mobile (SoC), server (shared workloads).","★ Embedded system: a computer built into a product for a few fixed jobs. Edge devices process data near where it's made.","⚙ Safety: disconnect power, don't open batteries, control ESD (static), don't disassemble unless told.","⚙ Sustainability: repair, reuse, recycle, and erase personal data first."],"notes":["EMBEDDED AND EDGE DEVICES","★ Embedded system: a computer integrated into a product or environment to perform a limited set of dedicated functions.","Edge examples: camera, vehicle controller, appliance, wearable, kiosk, robot, sensor gateway, or on-site AI device processing data near its source.","EASIER: Edge computing means the data is processed close to where it is created instead of being sent far away first."]}
  },
  {
   "q": "A program keeps reusing the same few values, and the processor gets them without waiting for main memory because copies are kept nearby. Which hardware and pattern are at work?",
@@ -357,6 +386,7 @@
   ],
   "answer": 0,
   "explanation": "Cache stores copies of instructions and data likely to be used again soon, and it exploits locality, the tendency to reuse recent items and nearby addresses. Write-back is an instruction-cycle stage, and latency and capacity are measures, not patterns that keep copies close.",
-  "source": "notes"
+  "source": "notes",
+"hint": {"exam":["MEMORY HIERARCHY","★ Closer is faster and smaller. Farther is bigger and keeps data longer.","★ Cache: small, fast memory holding copies of things likely needed again soon.","★ Locality: programs reuse recent and nearby data, which is why cache works.","★ RAM: main memory for active programs and data.","★ Storage: nonvolatile, keeps the OS, apps, and files when power is off."],"notes":["REGISTERS AND CACHE","★ Registers (as a hierarchy level): tiny storage locations inside a processor that hold values and control state currently needed by instructions.","Typical register contents: operands, results, addresses, the next instruction location, the current instruction, and condition information.","★ Cache: small, fast memory that stores copies of instructions and data likely to be used again soon.","★ Locality: programs often reuse recent items and nearby addresses; cache exploits these patterns to reduce waiting for main memory.","EASIER: Cache is like keeping the few books you keep reaching for on your desk instead of walking to the shelf every time."]}
  }
 ]

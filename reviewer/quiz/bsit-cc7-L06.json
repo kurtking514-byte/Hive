@@ -9,7 +9,8 @@
 ],
 "answer": 2,
 "explanation": "Interaction is a process of information transfer, whether between people or between a person and a computer. Energy conversion, compression, and assembly do not describe interaction.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THE ROLE OF COMPUTERS","★ Interaction is a process of information transfer.","★ Designers must know devices to match the human's abilities and limits: perception, memory and processing, error, emotions.","★ Not every user has every device.","⚙ Parts covered: input and output devices, VR systems, biosensors, memory, processors."],"notes":["THE ROLE OF COMPUTERS IN HCI","The lecture opens with two guide questions: what are our goals when interacting with people, and how do our interactions with people relate to our interactions with computers?","★ Interaction is a process of information transfer.","EASIER: Whether you talk to a friend or click a button, information moves from one side to the other; that movement is what interaction means.","The lecture shows ENIAC as a picture from computer history.","Added example: ENIAC (Electronic Numerical Integrator and Computer) was one of the first general-purpose electronic digital computers, completed in the United States in the mid-1940s and filling an entire room."]}
 },
 {
 "q": "Which human factors should computer devices be matched to, as the reason for knowing computer devices?",
@@ -21,7 +22,8 @@
 ],
 "answer": 0,
 "explanation": "Devices should complement the human perceptual system, memory and processing, error, and emotions. The other lists swap in factors that were not part of that set.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THE ROLE OF COMPUTERS","★ Interaction is a process of information transfer.","★ Designers must know devices to match the human's abilities and limits: perception, memory and processing, error, emotions.","★ Not every user has every device.","⚙ Parts covered: input and output devices, VR systems, biosensors, memory, processors."],"notes":["WHY KNOW THE COMPUTER DEVICES","★ Designers must know computer devices so they can match the devices that complement the capabilities and limitations of the human.","⚙ The human capabilities and limitations to match are: the perceptual system, human memory and processing, human error, and human emotions.","★ Not every user would have all the required computer devices.","EASIER: Pick devices that fit how people see, remember, make mistakes, and feel, and remember that some users may not own the device your design needs."]}
 },
 {
 "q": "Which keyboard format is also called the Sholes keyboard?",
@@ -33,7 +35,8 @@
 ],
 "answer": 1,
 "explanation": "QWERTY is the Sholes keyboard, named after its first six top-left alphabetic keys. QWERTZ is the Swiss keyboard, AZERTY is used in France and Belgium, and DVORAK is the ergonomic alternative.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEYBOARDS","★ Keyboard: buttons (mechanical levers or electronic switches) for letters, numbers, symbols, and functions.","★ QWERTY (Sholes keyboard): named after the first 6 letters on the top left.","⚙ QWERTY may come from early typewriter jams or from making Morse code easier to decode.","★ QWERTZ (Swiss keyboard): German-speaking countries.","★ AZERTY: France and Belgium."],"notes":["KEYBOARD","★ The buttons or keys act as mechanical levers or electronic switches.","⚙ The arrangement of the buttons depends on the format: QWERTY, QWERTZ, AZERTY, and DVORAK.","★ QWERTY, also called the Sholes keyboard, is named after the first 6 alphabetic keys on the top left.","⚙ QWERTY may have been created for one of two reasons: due to mechanical failings in early typewriters, or to make it easier to decode Morse code.","★ QWERTZ, also called the Swiss keyboard, is used in German-speaking countries."]}
 },
 {
 "q": "A keyboard layout that is commonly used in France and Belgium is the:",
@@ -45,7 +48,8 @@
 ],
 "answer": 3,
 "explanation": "AZERTY is commonly used in France and Belgium. QWERTZ is used in German-speaking countries, while QWERTY and DVORAK are not tied to those countries.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEYBOARDS","★ QWERTY (Sholes keyboard): named after the first 6 letters on the top left.","⚙ QWERTY may come from early typewriter jams or from making Morse code easier to decode.","★ QWERTZ (Swiss keyboard): German-speaking countries.","★ AZERTY: France and Belgium.","★ DVORAK: ergonomic. Vowels and punctuation on the left, consonants on the right, most used letters in the middle row."],"notes":["KEYBOARD","⚙ QWERTY may have been created for one of two reasons: due to mechanical failings in early typewriters, or to make it easier to decode Morse code.","★ QWERTZ, also called the Swiss keyboard, is used in German-speaking countries.","★ AZERTY is commonly used in France and Belgium.","★ DVORAK is an ergonomic alternative to the QWERTY layout.","⚙ DVORAK layout rules: all vowels and punctuation marks are on the left side, all consonants are on the right side, and the most used letters are in the middle row so they are easier to reach."]}
 },
 {
 "q": "Which keyboard layout places all vowels and punctuation marks on the left side and all consonants on the right side?",
@@ -57,7 +61,8 @@
 ],
 "answer": 0,
 "explanation": "DVORAK is the ergonomic alternative to QWERTY, with vowels and punctuation on the left, consonants on the right, and the most used letters in the middle row.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEYBOARDS","★ QWERTY (Sholes keyboard): named after the first 6 letters on the top left.","⚙ QWERTY may come from early typewriter jams or from making Morse code easier to decode.","★ QWERTZ (Swiss keyboard): German-speaking countries.","★ AZERTY: France and Belgium.","★ DVORAK: ergonomic. Vowels and punctuation on the left, consonants on the right, most used letters in the middle row."],"notes":["KEYBOARD","★ AZERTY is commonly used in France and Belgium.","★ DVORAK is an ergonomic alternative to the QWERTY layout.","⚙ DVORAK layout rules: all vowels and punctuation marks are on the left side, all consonants are on the right side, and the most used letters are in the middle row so they are easier to reach.","EASIER: The name of each layout is just the first letters on its top row: Q-W-E-R-T-Y, Q-W-E-R-T-Z, A-Z-E-R-T-Y.","QWERTZ versus AZERTY: QWERTZ is the German-speaking (Swiss) layout, while AZERTY is the French and Belgian layout."]}
 },
 {
 "q": "Which pair of reasons is given for why the QWERTY layout may have been created?",
@@ -69,7 +74,8 @@
 ],
 "answer": 2,
 "explanation": "QWERTY may have been created due to mechanical failings in early typewriters or to make Morse code easier to decode. Reducing strain and putting common letters in the middle row describe DVORAK.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["KEYBOARDS","★ Keyboard: buttons (mechanical levers or electronic switches) for letters, numbers, symbols, and functions.","★ QWERTY (Sholes keyboard): named after the first 6 letters on the top left.","⚙ QWERTY may come from early typewriter jams or from making Morse code easier to decode.","★ QWERTZ (Swiss keyboard): German-speaking countries.","★ AZERTY: France and Belgium."],"notes":["KEYBOARD","⚙ The arrangement of the buttons depends on the format: QWERTY, QWERTZ, AZERTY, and DVORAK.","★ QWERTY, also called the Sholes keyboard, is named after the first 6 alphabetic keys on the top left.","⚙ QWERTY may have been created for one of two reasons: due to mechanical failings in early typewriters, or to make it easier to decode Morse code.","★ QWERTZ, also called the Swiss keyboard, is used in German-speaking countries.","★ AZERTY is commonly used in France and Belgium."]}
 },
 {
 "q": "Which type of mouse is the most common?",
@@ -81,7 +87,8 @@
 ],
 "answer": 1,
 "explanation": "The ambidextrous mouse, which fits either left-handed or right-handed people, is the most common type. The vertical and left-handed mice are specialized, and a trackball is a separate input device.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MOUSE","★ Mouse: a handheld device that controls a cursor in a GUI.","★ Ambidextrous: fits either hand. The most common type.","★ Left-handed: built for left-hand-dominant users.","★ Vertical: taller than wide, held like a handshake to reduce strain."],"notes":["MOUSE","A mouse commonly makes use of a pointer on a display.","⚙ Types of mouse: ambidextrous, left-handed, and vertical.","★ Ambidextrous mouse: designed to fit either left-handed or right-handed people; it is the most common type of mouse.","★ Left-handed mouse: specifically designed for users whose dominant hand is their left hand.","★ Vertical mouse: taller than it is wide and designed to reduce strain."]}
 },
 {
 "q": "Which mouse type is taller than it is wide and is held like a handshake to reduce strain?",
@@ -93,7 +100,8 @@
 ],
 "answer": 3,
 "explanation": "The vertical mouse is taller than it is wide, is held vertically like a handshake, has its buttons right beneath the grasp, and is designed to reduce strain.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MOUSE","★ Mouse: a handheld device that controls a cursor in a GUI.","★ Ambidextrous: fits either hand. The most common type.","★ Left-handed: built for left-hand-dominant users.","★ Vertical: taller than wide, held like a handshake to reduce strain."],"notes":["MOUSE","★ Left-handed mouse: specifically designed for users whose dominant hand is their left hand.","★ Vertical mouse: taller than it is wide and designed to reduce strain.","The vertical mouse is held vertically, much like you would during a handshake, and its buttons are located right beneath the grasp.","EASIER: Ambidextrous means both hands can use it; vertical means you grip it sideways like a handshake.","Ambidextrous versus left-handed: an ambidextrous mouse fits either hand, while a left-handed mouse is built only for left-hand-dominant users."]}
 },
 {
 "q": "Which input device translates sound vibrations in the air into electronic signals?",
@@ -105,7 +113,8 @@
 ],
 "answer": 0,
 "explanation": "A microphone translates sound vibrations in the air into electronic signals or records them to a medium. Speakers and headphones are output devices, and a scanner uses a light beam.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OTHER INPUT DEVICES","★ Microphone: turns sound vibrations into electronic signals.","★ Trackball: roll a ball by hand to move the cursor.","★ Touchpad: slide a finger on a flat touch surface.","★ Touchscreen: both input and output.","★ Game controller: input for games. Can be haptic (vibration). The gamepad is the common one."],"notes":["OTHER INPUT DEVICES","★ Microphone: translates sound vibrations in the air into electronic signals or scribes (records) them to a recording medium.","★ Trackball: a small ball set in a holder that can be rotated by hand to move a cursor on a computer.","★ Touchpad: controls the pointer on a display screen by sliding the finger along a touch-sensitive surface.","Trackball versus touchpad: with a trackball you roll a ball with your hand; with a touchpad you slide your finger on a flat surface.","★ Touchscreen devices are technically both an input and an output device."]}
 },
 {
 "q": "Which input device is a small ball set in a holder that is rotated by hand to move a cursor?",
@@ -117,7 +126,8 @@
 ],
 "answer": 1,
 "explanation": "A trackball is a small ball in a holder rotated by hand. A touchpad is controlled by sliding a finger on a touch-sensitive surface.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OTHER INPUT DEVICES","★ Microphone: turns sound vibrations into electronic signals.","★ Trackball: roll a ball by hand to move the cursor.","★ Touchpad: slide a finger on a flat touch surface.","★ Touchscreen: both input and output.","★ Game controller: input for games. Can be haptic (vibration). The gamepad is the common one."],"notes":["OTHER INPUT DEVICES","★ Microphone: translates sound vibrations in the air into electronic signals or scribes (records) them to a recording medium.","★ Trackball: a small ball set in a holder that can be rotated by hand to move a cursor on a computer.","★ Touchpad: controls the pointer on a display screen by sliding the finger along a touch-sensitive surface.","Trackball versus touchpad: with a trackball you roll a ball with your hand; with a touchpad you slide your finger on a flat surface.","★ Touchscreen devices are technically both an input and an output device."]}
 },
 {
 "q": "Which device is described as technically both an input and an output device?",
@@ -129,7 +139,8 @@
 ],
 "answer": 2,
 "explanation": "A touchscreen takes input through multi-touch gestures or a stylus and shows output, so it is technically both. A drawing tablet and scanner are listed as input devices, and a monitor as an output device.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OTHER INPUT DEVICES","★ Trackball: roll a ball by hand to move the cursor.","★ Touchpad: slide a finger on a flat touch surface.","★ Touchscreen: both input and output.","★ Game controller: input for games. Can be haptic (vibration). The gamepad is the common one.","⚙ Other controllers: paddle, steering wheel, touchscreen, motion sensor, light gun, rhythm game controllers."],"notes":["OTHER INPUT DEVICES","Trackball versus touchpad: with a trackball you roll a ball with your hand; with a touchpad you slide your finger on a flat surface.","★ Touchscreen devices are technically both an input and an output device.","The user gives input through multi-touch gestures by touching the screen or through a stylus.","Output may be shown on another screen or on the same screen.","EASIER: A phone screen is both where you tap (input) and what you look at (output)."]}
 },
 {
 "q": "Which game controller is the common controller that came from console games and is used for better mobility of a character?",
@@ -141,7 +152,8 @@
 ],
 "answer": 3,
 "explanation": "The gamepad is the common game controller, from console games, used for better character mobility. Paddle, light gun, and steering wheel set are listed among other game controllers.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OTHER INPUT DEVICES","★ Touchpad: slide a finger on a flat touch surface.","★ Touchscreen: both input and output.","★ Game controller: input for games. Can be haptic (vibration). The gamepad is the common one.","⚙ Other controllers: paddle, steering wheel, touchscreen, motion sensor, light gun, rhythm game controllers.","★ Scanner: uses a light beam to scan codes, text, or images."],"notes":["OTHER INPUT DEVICES","★ Game controller: also known as a gaming controller or controller; it is used to provide input to a video game.","A game controller can be haptic, meaning it gives touch feedback such as vibration.","★ Gamepad: the common game controller; it came from console games and is used for better mobility of a character.","⚙ Other game controllers: paddle, steering wheel set, touchscreen, motion sensor, light gun, and rhythm game controllers.","★ Scanner: uses a light beam to scan codes, text, or graphic images directly into a computer or computer system."]}
 },
 {
 "q": "Which statement correctly describes the Central Processing Unit (CPU)?",
@@ -153,7 +165,8 @@
 ],
 "answer": 1,
 "explanation": "The CPU executes instructions on behalf of programs, can process millions of instructions in a second, and is considered the main chip. Storing data while powered describes RAM, the protocol is NVMe, and the sound signal comes from the sound card.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PROCESSING","★ Too slow: input is missed or buffered and feedback lags.","★ Too fast: output flashes by before the user can read it.","★ CPU: the main chip that executes instructions, millions per second.","⚙ Limits on processor performance: computation, storage channel, graphics, network."],"notes":["COMPUTER PROCESSOR","★ Central Processing Unit (CPU): the circuitry inside a computer that executes instructions on behalf of programs.","★ Modern computer processors can process millions of instructions in a second.","★ Processors are considered the main chip on a computer.","⚙ Limitations that decrease processor performance: computation limitations, storage channel limitations, graphics limitations, and network limitations."]}
 },
 {
 "q": "Which input device uses a specialized camera to know where a person is looking in real time?",
@@ -165,7 +178,8 @@
 ],
 "answer": 0,
 "explanation": "An eye tracking device uses a specialized camera and detects the presence, attention, and focus of the user. A hand tracking device captures the position, orientation, and velocity of the hands.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OTHER INPUT DEVICES","⚙ Other controllers: paddle, steering wheel, touchscreen, motion sensor, light gun, rhythm game controllers.","★ Scanner: uses a light beam to scan codes, text, or images.","★ Drawing tablet: turns stylus movement into input. Used for digital art.","★ Eye tracking: a special camera finds where a person is looking in real time.","★ Hand tracking: sensors capture hand position, orientation, and speed."],"notes":["OTHER INPUT DEVICES","★ Drawing tablet: converts movements from a stylus pressed on a designated area on the tablet's screen; it is commonly used for digital arts.","★ Eye tracking device: sensor technology that makes it possible to know where a person is looking in real time.","An eye tracking device uses a specialized camera and detects the presence, attention, and focus of the user.","★ Hand tracking device: makes use of various sensors to capture data on the position, orientation, and velocity of the hands.","A hand tracking device can be attached to the hand or can be a device away from the hand."]}
 },
 {
 "q": "Which set of data does a hand tracking device capture?",
@@ -177,7 +191,8 @@
 ],
 "answer": 2,
 "explanation": "A hand tracking device uses various sensors to capture the position, orientation, and velocity of the hands. Presence, attention, and focus are what an eye tracking device detects.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OTHER INPUT DEVICES","⚙ Other controllers: paddle, steering wheel, touchscreen, motion sensor, light gun, rhythm game controllers.","★ Scanner: uses a light beam to scan codes, text, or images.","★ Drawing tablet: turns stylus movement into input. Used for digital art.","★ Eye tracking: a special camera finds where a person is looking in real time.","★ Hand tracking: sensors capture hand position, orientation, and speed."],"notes":["OTHER INPUT DEVICES","★ Eye tracking device: sensor technology that makes it possible to know where a person is looking in real time.","An eye tracking device uses a specialized camera and detects the presence, attention, and focus of the user.","★ Hand tracking device: makes use of various sensors to capture data on the position, orientation, and velocity of the hands.","A hand tracking device can be attached to the hand or can be a device away from the hand.","Eye tracking versus hand tracking: eye tracking finds where a person is looking; hand tracking measures where the hands are, which way they face, and how fast they move."]}
 },
 {
 "q": "Which list gives the three popular LCD monitor types?",
@@ -189,7 +204,8 @@
 ],
 "answer": 3,
 "explanation": "The three popular LCD monitor types are TN, IPS, and VA. Cathode ray tube, organic LED, and plasma are not LCD panel types.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OUTPUT DEVICES","★ TN (Twisted Nematic): oldest, cheapest, high refresh rate, low input lag. Poor colors and viewing angles.","★ IPS (In-Plane Switching): most accurate colors, widest viewing angles. Costs more.","★ VA (Vertical Alignment): between TN and IPS. Best contrast. Used in TVs. Slower than TN.","★ Speakers: make sound from the computer's sound card.","★ Headphones: ear cups over the head. Earbuds: inside the outer ear canal."],"notes":["MONITOR","★ Monitor: displays information in pictorial or text form.","★ Modern monitors use liquid crystal display (LCD).","⚙ The three popular LCD monitor types are Twisted Nematic (TN), IPS (In-Plane Switching), and VA (Vertical Alignment).","★ Twisted Nematic (TN) panels: the oldest type of LCD panel and the most budget-friendly, with low production cost.","TN panels have limited viewing angles, particularly on the vertical axis."]}
 },
 {
 "q": "Which statement about Twisted Nematic (TN) panels is NOT true?",
@@ -201,7 +217,8 @@
 ],
 "answer": 0,
 "explanation": "The best contrast ratios belong to VA panels, not TN. TN panels are the oldest, have high refresh rates and low input lag, and their colors can invert at extreme angles.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OUTPUT DEVICES","★ Monitor: shows info as pictures or text. Modern ones use LCD.","★ TN (Twisted Nematic): oldest, cheapest, high refresh rate, low input lag. Poor colors and viewing angles.","★ IPS (In-Plane Switching): most accurate colors, widest viewing angles. Costs more.","★ VA (Vertical Alignment): between TN and IPS. Best contrast. Used in TVs. Slower than TN.","★ Speakers: make sound from the computer's sound card."],"notes":["MONITOR","★ Twisted Nematic (TN) panels: the oldest type of LCD panel and the most budget-friendly, with low production cost.","TN panels have limited viewing angles, particularly on the vertical axis.","TN panels have high refresh rates and low input lag.","TN colors: reproduction is not strong, and colors can invert completely when viewed from an extreme angle.","EASIER: TN is the cheap, fast gaming panel whose colors look washed out or flipped if you look from the side."]}
 },
 {
 "q": "Which statement about Vertical Alignment (VA) panels is NOT true?",
@@ -213,7 +230,8 @@
 ],
 "answer": 1,
 "explanation": "VA panels have slower response times than TN panels. The other statements are true: VA is a compromise between TN and IPS, is used extensively for TVs, and has viewing angles between IPS and TN.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OUTPUT DEVICES","★ TN (Twisted Nematic): oldest, cheapest, high refresh rate, low input lag. Poor colors and viewing angles.","★ IPS (In-Plane Switching): most accurate colors, widest viewing angles. Costs more.","★ VA (Vertical Alignment): between TN and IPS. Best contrast. Used in TVs. Slower than TN.","★ Speakers: make sound from the computer's sound card.","★ Headphones: ear cups over the head. Earbuds: inside the outer ear canal."],"notes":["MONITOR","EASIER: TN is the cheap, fast gaming panel whose colors look washed out or flipped if you look from the side.","Added example: IPS (In-Plane Switching) panels are known for the most accurate colors and the widest viewing angles of the three, but usually cost more and respond more slowly than TN.","★ Vertical Alignment (VA) panels: a compromise between TN and IPS, with the best contrast ratios.","VA panels are used extensively for TV manufacturing.","VA viewing angles are in the middle of IPS and TN."]}
 },
 {
 "q": "Which pair of output device and description is mismatched?",
@@ -225,7 +243,8 @@
 ],
 "answer": 3,
 "explanation": "The speaker signal is created by the computer's sound card, not the graphics card. The other three pairs are correct.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OUTPUT DEVICES","★ IPS (In-Plane Switching): most accurate colors, widest viewing angles. Costs more.","★ VA (Vertical Alignment): between TN and IPS. Best contrast. Used in TVs. Slower than TN.","★ Speakers: make sound from the computer's sound card.","★ Headphones: ear cups over the head. Earbuds: inside the outer ear canal.","★ Printer: puts computer output on paper."],"notes":["SPEAKERS AND HEADPHONES","★ Speakers: connect to a computer to generate sound; the signal is created by the computer's sound card.","★ Headphones: small speakers that can be worn in or around the ears.","★ Traditional headphones have two ear cups attached by a band and placed over the head.","★ Earbuds or earphones are placed inside the outer part of the ear canal.","Traditional headphones versus earbuds: headphones sit over the head with ear cups; earbuds go inside the outer ear canal."]}
 },
 {
 "q": "Which statement about headphones is NOT true?",
@@ -237,7 +256,8 @@
 ],
 "answer": 2,
 "explanation": "Two ear cups attached by a band and placed over the head describe traditional headphones, not earbuds. Earbuds go inside the outer part of the ear canal.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OUTPUT DEVICES","★ VA (Vertical Alignment): between TN and IPS. Best contrast. Used in TVs. Slower than TN.","★ Speakers: make sound from the computer's sound card.","★ Headphones: ear cups over the head. Earbuds: inside the outer ear canal.","★ Printer: puts computer output on paper.","★ 3D printer: a CAM (computer-aided manufacturing) device that builds 3D objects."],"notes":["SPEAKERS AND HEADPHONES","★ Speakers: connect to a computer to generate sound; the signal is created by the computer's sound card.","★ Headphones: small speakers that can be worn in or around the ears.","★ Traditional headphones have two ear cups attached by a band and placed over the head.","★ Earbuds or earphones are placed inside the outer part of the ear canal.","Traditional headphones versus earbuds: headphones sit over the head with ear cups; earbuds go inside the outer ear canal."]}
 },
 {
 "q": "A 3D printer is classified as what kind of device?",
@@ -249,7 +269,8 @@
 ],
 "answer": 0,
 "explanation": "A 3D printer is a computer-aided manufacturing device that creates three-dimensional objects out of a custom material. CAD is design software, BCI relates to brain sensors, and LCD is a display technology.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OUTPUT DEVICES","★ VA (Vertical Alignment): between TN and IPS. Best contrast. Used in TVs. Slower than TN.","★ Speakers: make sound from the computer's sound card.","★ Headphones: ear cups over the head. Earbuds: inside the outer ear canal.","★ Printer: puts computer output on paper.","★ 3D printer: a CAM (computer-aided manufacturing) device that builds 3D objects."],"notes":["PRINTER","★ Printer: accepts text and graphic output from a computer.","Traditional printers transfer the information to paper.","★ 3D printer: a computer-aided manufacturing (CAM) device that creates three-dimensional objects.","A 3D printer builds a three-dimensional model out of a custom material.","EASIER: A normal printer puts ink on paper; a 3D printer builds a solid object layer by layer."]}
 },
 {
 "q": "Which list gives the virtual reality devices covered in the lecture?",
@@ -261,7 +282,8 @@
 ],
 "answer": 1,
 "explanation": "The VR devices are the VR headset, motion controllers, and optical tracking. The other lists mix in general input devices or biosensing items.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["VIRTUAL REALITY","★ Virtual reality: a simulated experience that creates an artificial world you can look around and interact with.","★ VR uses limited visual and auditory processing but high haptic feedback.","⚙ VR devices: headset, motion controllers, optical tracking.","★ VR headset (VR goggles): covers the eyes. Attached to a computer (Valve Index) or self-contained (Oculus Quest 2).","★ Motion controllers: detect the user's motion. Hand controllers, wired glove, omnidirectional treadmill."],"notes":["VIRTUAL REALITY SYSTEMS","VR utilizes limited visual and auditory processing and high haptic feedback for a more immersive experience.","EASIER: VR puts you inside a computer-made world that you can look around in and touch.","⚙ Virtual reality devices: virtual reality headset, motion controllers, and optical tracking.","★ VR headset: also called VR goggles; a head-worn apparatus that completely covers the eyes for an immersive 3D experience.","★ A VR headset can be attached to a computer (example: Valve Index) or can be self-contained (example: Oculus Quest 2)."]}
 },
 {
 "q": "Which pair of VR headset and type is correctly matched?",
@@ -273,7 +295,8 @@
 ],
 "answer": 3,
 "explanation": "The Oculus Quest 2 is the self-contained example, while the Valve Index is the example attached to a computer. An omnidirectional treadmill is a motion controller, not a headset.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["VIRTUAL REALITY","★ VR uses limited visual and auditory processing but high haptic feedback.","⚙ VR devices: headset, motion controllers, optical tracking.","★ VR headset (VR goggles): covers the eyes. Attached to a computer (Valve Index) or self-contained (Oculus Quest 2).","★ Motion controllers: detect the user's motion. Hand controllers, wired glove, omnidirectional treadmill.","★ Optical tracking: monitors the user's position with cameras and sensors, from fingers to the whole body."],"notes":["VIRTUAL REALITY SYSTEMS","⚙ Virtual reality devices: virtual reality headset, motion controllers, and optical tracking.","★ VR headset: also called VR goggles; a head-worn apparatus that completely covers the eyes for an immersive 3D experience.","★ A VR headset can be attached to a computer (example: Valve Index) or can be self-contained (example: Oculus Quest 2).","Attached versus self-contained: the Valve Index needs a computer to run, while the Oculus Quest 2 works on its own.","★ Motion controllers: a collection of devices that detect the user's motion at different levels."]}
 },
 {
 "q": "Which statement about virtual reality systems is NOT true?",
@@ -285,7 +308,8 @@
 ],
 "answer": 2,
 "explanation": "Optical tracking can track anything from smaller body parts such as fingers to the entire body. The other three statements are true.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["VIRTUAL REALITY","★ Virtual reality: a simulated experience that creates an artificial world you can look around and interact with.","★ VR uses limited visual and auditory processing but high haptic feedback.","⚙ VR devices: headset, motion controllers, optical tracking.","★ VR headset (VR goggles): covers the eyes. Attached to a computer (Valve Index) or self-contained (Oculus Quest 2).","★ Motion controllers: detect the user's motion. Hand controllers, wired glove, omnidirectional treadmill."],"notes":["VIRTUAL REALITY SYSTEMS","★ Virtual reality (VR): a simulated experience that can create an artificial world.","In VR the user can look and move around the artificial world and interact with objects around them.","VR utilizes limited visual and auditory processing and high haptic feedback for a more immersive experience.","EASIER: VR puts you inside a computer-made world that you can look around in and touch.","⚙ Virtual reality devices: virtual reality headset, motion controllers, and optical tracking."]}
 },
 {
 "q": "Biosensing is defined as:",
@@ -297,7 +321,8 @@
 ],
 "answer": 0,
 "explanation": "Biosensing detects target molecules using the principles of a living system. Monitoring position visually is optical tracking, translating sound is a microphone, and BCI control describes brain sensors.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["BIOSENSING","★ Biosensing: detecting target molecules using principles from living systems. Precise input with little movement.","★ Biosensor: a device that gives quantitative data using a biological recognition element.","⚙ Biological recognition elements: enzymes, antibodies, natural receptors, cells.","★ Brain sensors: control software and machines through brain-computer interface (BCI)."],"notes":["BIOSENSING","★ Biosensing: the detection of target molecules based on the principles used by a living system.","Biosensing can be used as a more precise means of determining user input with little movement.","EASIER: Biosensing reads signals from the body itself, so the user barely has to move.","★ Biosensor: a self-contained integrated device capable of providing specific quantitative analytical information using a biological recognition element.","⚙ Biological recognition elements: enzymes, antibodies, natural receptors, and cells."]}
 },
 {
 "q": "Which list gives the biological recognition elements used by a biosensor?",
@@ -309,7 +334,8 @@
 ],
 "answer": 1,
 "explanation": "A biosensor uses a biological recognition element: enzymes, antibodies, natural receptors, or cells. The other lists replace some of these with items that were not part of the list.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["BIOSENSING","★ Biosensing: detecting target molecules using principles from living systems. Precise input with little movement.","★ Biosensor: a device that gives quantitative data using a biological recognition element.","⚙ Biological recognition elements: enzymes, antibodies, natural receptors, cells.","★ Brain sensors: control software and machines through brain-computer interface (BCI)."],"notes":["BIOSENSING","EASIER: Biosensing reads signals from the body itself, so the user barely has to move.","★ Biosensor: a self-contained integrated device capable of providing specific quantitative analytical information using a biological recognition element.","⚙ Biological recognition elements: enzymes, antibodies, natural receptors, and cells.","★ Brain sensors: can allow a user to control software, apps, and machines.","This is done by developing new virtual reality, augmented reality, and brain-controlled technology with brain-computer interface (BCI) software."]}
 },
 {
 "q": "A student says, \"I unplugged my PC and everything I was working on in memory disappeared, but my saved files were still there.\" Which memory lost the unsaved work?",
@@ -321,7 +347,8 @@
 ],
 "answer": 3,
 "explanation": "RAM is volatile memory, which only keeps data while powered, so unsaved work in RAM is lost. HDD, SSD, and flash memory are non-volatile and keep data after power is removed.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MEMORY","★ Non-volatile: keeps data when the power is off. HDD, flash memory, SSD, NVMe.","★ Volatile: only keeps data while powered. RAM.","★ HDD: magnetic platters. General storage, slower.","★ Flash memory: electronic memory that can be erased and reprogrammed (USB drives, memory cards, SSDs).","★ SSD: flash-based, much faster than an HDD."],"notes":["VOLATILE MEMORY","★ Volatile memory is much faster to read from and write to than the other kinds of storage in a computer.","Data stored in volatile memory are temporary data used in computer systems or data needed by the processor.","★ Random Access Memory (RAM): short-term memory where data is stored as the processor needs it, so the processor can get to the data quickly.","Examples of RAM use: playing a game from the computer's hard drive, and streaming a movie from the Internet.","EASIER: RAM is the computer's desk; the hard drive is the filing cabinet. Things you are using right now go on the desk."]}
 },
 {
 "q": "A company needs storage with the highest throughput and fastest response times for enterprise workloads on flash drives. Which option fits?",
@@ -333,7 +360,8 @@
 ],
 "answer": 2,
 "explanation": "NVMe is the storage access and transport protocol for flash and next-generation SSDs that delivers the highest throughput and fastest response times for enterprise workloads. HDDs are slower, RAM is volatile, and a USB flash drive is a portable device.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MEMORY","★ HDD: magnetic platters. General storage, slower.","★ Flash memory: electronic memory that can be erased and reprogrammed (USB drives, memory cards, SSDs).","★ SSD: flash-based, much faster than an HDD.","★ NVMe: a storage access and transport protocol for flash drives. Fastest response times.","★ RAM: short-term memory for what the processor needs right now. Much faster than storage."],"notes":["NON-VOLATILE MEMORY DEVICES","An SSD is much faster than a traditional mechanical hard disk and is used for more modern systems that require fast access of storage.","HDD versus SSD: an HDD stores data magnetically on spinning plates and is slower; an SSD stores data in flash memory and is much faster.","★ Nonvolatile Memory Express (NVMe): a new storage access and transport protocol for flash and next-generation solid-state drives.","NVMe delivers the highest throughput and fastest response times yet for all types of enterprise workloads.","SSD versus NVMe: an SSD is a storage device, while NVMe is a protocol (a set of rules) for accessing and moving data on flash drives."]}
 },
 {
 "q": "Which statement about non-volatile memory devices is NOT true?",
@@ -345,7 +373,8 @@
 ],
 "answer": 0,
 "explanation": "Plates of aluminum or glass coated with magnetic material describe a hard disk drive. An SSD uses flash-based memory and is much faster than a mechanical hard disk.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["MEMORY","★ Volatile: only keeps data while powered. RAM.","★ HDD: magnetic platters. General storage, slower.","★ Flash memory: electronic memory that can be erased and reprogrammed (USB drives, memory cards, SSDs).","★ SSD: flash-based, much faster than an HDD.","★ NVMe: a storage access and transport protocol for flash drives. Fastest response times."],"notes":["NON-VOLATILE MEMORY DEVICES","★ Hard Disk Drive (HDD): a magnetic storage medium for a computer.","Hard disks are flat circular plates made of aluminum or glass and coated with a magnetic material.","HDDs are used for general storage but are quite slower.","★ Flash memory: the general term for electronic non-volatile memory that can be electrically erased and reprogrammed.","⚙ Flash memory is used for many modern memory devices: USB flash drives, memory cards, and SSDs and NVMes."]}
 },
 {
 "q": "A user clicks a button, but the program misses the click, buffers it, and responds late. Which processing problem is this, and which limitation list applies to processors?",
@@ -357,6 +386,7 @@
 ],
 "answer": 1,
 "explanation": "Missing input, buffering it, and giving slow feedback is processing that is too slow; too fast means output comes out before the user can read it. The four limitations that decrease processor performance are computation, storage channel, graphics, and network.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PROCESSING","★ Too slow: input is missed or buffered and feedback lags.","★ Too fast: output flashes by before the user can read it.","★ CPU: the main chip that executes instructions, millions per second.","⚙ Limits on processor performance: computation, storage channel, graphics, network."],"notes":["COMPUTER PROCESSOR","★ Central Processing Unit (CPU): the circuitry inside a computer that executes instructions on behalf of programs.","★ Modern computer processors can process millions of instructions in a second.","★ Processors are considered the main chip on a computer.","⚙ Limitations that decrease processor performance: computation limitations, storage channel limitations, graphics limitations, and network limitations."]}
 }
 ]

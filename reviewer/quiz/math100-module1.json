@@ -9,7 +9,8 @@
 ],
 "answer": 2,
 "explanation": "Multiplying by a fixed constant defines a geometric sequence, for example 2, 4, 8, 16 where each term is multiplied by 2. An arithmetic sequence adds a constant, the Fibonacci sequence adds the two previous terms, and a quadratic sequence has constant second differences.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SEQUENCES","★ $a_{n}$ means the nth term, where n is its position.","★ Arithmetic sequence: add the same number each time. That number is the common difference d.","★ Geometric sequence: multiply by the same number each time. That number is the common ratio r.","⚙ Find d by subtracting:","⚙ $d = a_{2} - a_{1}$"],"notes":["KEY TERMS OF SEQUENCES","Example: 2, 4, 6, 8, ... because $2 + 2 = 4$, $4 + 2 = 6$, and $6 + 2 = 8$.","★ Common difference (d): the constant number that is added each step. Find it by subtracting a term from the term right after it, so $d = a_{2} - a_{1}$.","★ Geometric sequence: a sequence where a constant number is multiplied to the previous term to get the next term.","Example: 2, 4, 8, 16, ... because $2 × 2 = 4$, $4 × 2 = 8$, and $8 × 2 = 16$.","★ Common ratio (r): the constant number that is multiplied each step. Find it by dividing a term by the term right before it, so $r = a_{2} / a_{1}$."]}
 },
 {
 "q": "In a geometric sequence, the value obtained by dividing any term by the term immediately before it is called the",
@@ -21,7 +22,8 @@
 ],
 "answer": 0,
 "explanation": "Dividing a term by the previous term gives the common ratio r. For example, in 3, 18, 108:\n$\\dfrac{18}{3} = 6$\nThe common difference comes from subtraction in an arithmetic sequence, and the explicit formula and first term are different objects.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SEQUENCES","★ $a_{n}$ means the nth term, where n is its position.","★ Arithmetic sequence: add the same number each time. That number is the common difference d.","★ Geometric sequence: multiply by the same number each time. That number is the common ratio r.","⚙ Find d by subtracting:","⚙ $d = a_{2} - a_{1}$"],"notes":["KEY TERMS OF SEQUENCES","★ Geometric sequence: a sequence where a constant number is multiplied to the previous term to get the next term.","Example: 2, 4, 8, 16, ... because $2 × 2 = 4$, $4 × 2 = 8$, and $8 × 2 = 16$.","★ Common ratio (r): the constant number that is multiplied each step. Find it by dividing a term by the term right before it, so $r = a_{2} / a_{1}$.","EASIER: An arithmetic sequence is like climbing stairs where every step has the same height. You keep adding the same amount.","EASIER: A geometric sequence is like a photocopier set to 200 percent. Each copy is the previous one multiplied by the same amount."]}
 },
 {
 "q": "In Pascal's triangle, every number that is not on the outer edge is obtained by",
@@ -33,7 +35,8 @@
 ],
 "answer": 3,
 "explanation": "Each interior entry is the sum of the two entries above it. For example, in row 3 (1, 3, 3, 1) the entry 6 in row 4 is $3 + 3$. Multiplying would give 9 and subtracting would give 0.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PASCAL'S TRIANGLE","★ Named after Blaise Pascal, a French mathematician and philosopher.","★ Each number is the sum of the two numbers above it. The edges are all 1.","⚙ Row 4: 1, 4, 6, 4, 1. Row 5: 1, 5, 10, 10, 5, 1. Row 6: 1, 6, 15, 20, 15, 6, 1.","★ Coloring the odd and even numbers makes a Sierpinski gasket pattern.","⚙ Row n adds up to $2^{n}$. Each row reads the same both ways. Shallow diagonals add up to Fibonacci numbers."],"notes":["PASCAL'S TRIANGLE","★ Pascal's triangle: one of the most interesting number patterns, named after Blaise Pascal, a famous French mathematician and philosopher.","★ Rule for building it: start with 1 at the top, then place numbers below in a triangular pattern. Each number is the sum of the two numbers directly above it. The numbers on the two outside edges are all 1.","EASIER: Each new number is made by adding its two upstairs neighbors. If one neighbor is missing because you are on the edge, treat it as nothing, so the edge number is just 1.","Fill in the triangle row by row. The practice picture gives rows through 1, 3, 3, 1 and a few numbers further down, and asks you to complete the rest.","⚙ Row 0: 1"]}
 },
 {
 "q": "A sequence has first differences that are not constant, but its second differences are all equal to the same non-zero constant. Its explicit formula has the form",
@@ -45,7 +48,8 @@
 ],
 "answer": 1,
 "explanation": "Constant non-zero second differences mean a quadratic sequence, with this formula:\n$a_{n} = a \\cdot n^{2} + b \\cdot n + c$\nHere a is half the second difference. For 3, 9, 19, 33 the first differences are 6, 10, 14 and the second difference is 4, so:\n$a = 2$, $a_{n} = 2n^{2} + 1$\nThe geometric and arithmetic forms need a common ratio or a common difference.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["QUADRATIC SEQUENCES","★ Quadratic sequence: the first differences change, but the second differences are constant.","⚙ Form: $a_{n} = an^{2} + bn + c$","★ The number a is half the second difference.","⚙ Steps: find the second difference, halve it for a, subtract $an^{2}$ from each term, then use the leftover.","⚙ 4, 13, 28 has first differences 9 and 15, and second difference 6, so a is 3."],"notes":["QUADRATIC SEQUENCES","★ Quadratic sequence: a sequence whose first differences are not constant, but whose second differences (the differences of the differences) are constant.","★ Form of a quadratic formula, where a is not 0: $a_{n} = a \\cdot n^{2} + b \\cdot n + c$","★ Rule: the number a in front of $n^{2}$ equals half of the constant second difference. So $a = \\dfrac{\\text{second difference}}{2}$.","EASIER: Think of a car that keeps speeding up by the same amount. Its distance covered is not steady, and its speed is not steady either, but the change in speed is steady. That steady change is the second difference.","Linear versus quadratic: in an arithmetic (linear) sequence the first differences are constant. In a quadratic sequence the second differences are constant."]}
 },
 {
 "q": "Which description of the golden ratio $\\varphi$ is correct?",
@@ -57,7 +61,8 @@
 ],
 "answer": 2,
 "explanation": "The ratios 1.5, 1.667, 1.6, 1.625, 1.615, 1.619, ... settle near 1.618034, and $\\varphi$ is irrational. The ratio 8/5, which is 1.6, is only one early ratio. 3.1416 is pi, and 2.718 is e.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIBONACCI AND THE GOLDEN RATIO","★ Fibonacci: each term is the sum of the two before it. 1, 1, 2, 3, 5, 8, 13, 21, 34.","⚙ It comes from the story of rabbit pairs breeding each month.","★ Golden ratio $\\varphi$: about 1.618034. It's irrational, like pi and e.","★ Dividing each Fibonacci number by the one before it gets closer and closer to $\\varphi$.","⚙ Exact value:"],"notes":["SELF-TEST","★ 1, 6, 15, 20, 15, 6, 1.","Q: What are the next two Fibonacci numbers after 21, 34?","★ $21 + 34 = 55$ and $34 + 55 = 89$.","Q: What number do ratios of consecutive Fibonacci numbers approach?","★ The golden ratio $\\varphi$, approximately 1.618034."]}
 },
 {
 "q": "Which formula gives the nth term of a geometric sequence with first term $a_{1}$ and common ratio r?",
@@ -69,7 +74,8 @@
 ],
 "answer": 0,
 "explanation": "The first term is multiplied by r exactly n - 1 times. Test with 2, 4, 8, where $a_{1}$ is 2 and r is 2:\n$a_{3} = 2 \\cdot 2^{2} = 8$\nThe formula $a_{1} \\cdot r^{n}$ would give 16, the formula $a_{1} + r(n-1)$ is the arithmetic form, and $(a_{1} \\cdot r)^{n-1}$ would give 16 as well.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SEQUENCES","★ $a_{n}$ means the nth term, where n is its position.","★ Arithmetic sequence: add the same number each time. That number is the common difference d.","★ Geometric sequence: multiply by the same number each time. That number is the common ratio r.","⚙ Find d by subtracting:","⚙ $d = a_{2} - a_{1}$"],"notes":["COMMON MISTAKES","Putting the exponent on the whole product. The formula $2  \\cdot  2^{n-1}$ is not the same as $(2  \\cdot  2)^{n-1}$.","Mixing up d and r. Use subtraction for d and division for r.","Using the arithmetic formula on a geometric sequence, or the other way around. Always test for a common difference and a common ratio first.","Forgetting that a negative d or a negative r is allowed.","Calling a quadratic sequence arithmetic. If the first differences are not constant, it is not arithmetic."]}
 },
 {
 "q": "Which formula gives the nth N-agonal number, where N is the number of sides of the shape?",
@@ -81,7 +87,8 @@
 ],
 "answer": 1,
 "explanation": "When N is 3, the correct formula gives n(n + 1)/2 (triangular), and when N is 4 it gives $n^{2}$ (square). Option A gives n(n - 1)/2 when N is 3, option C gives -1 when N is 4 and n is 1, and option D gives -n when N is 4, so all three fail.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIGURATE NUMBERS","★ Figurate numbers: counts of dots that form regular shapes.","⚙ Triangular: 1, 3, 6, 10, 15. Square: 1, 4, 9, 16, 25. Pentagonal: 1, 5, 12, 22, 35.","⚙ Triangular: $T(n) = \\dfrac{n(n + 1)}{2}$","⚙ Square: $S(n) = n^{2}$","⚙ Pentagonal: $P(n) = \\dfrac{n(3n - 1)}{2}$"],"notes":["FORMULAS FOR FIGURATE NUMBERS","★ Octagonal numbers: $O(n) = \\dfrac{n(6n - 4)}{2}$","★ Nonagonal numbers: $No(n) = \\dfrac{n(7n - 5)}{2}$","★ General N-agonal number: $\\dfrac{n[(N - 2)n - (N - 4)]}{2}$, where N is the number of sides of the shape and n is the term number.","EASIER: The big formula is a master recipe. Put in the number of sides N and the term number n, and it gives the count of dots.","⚙ Check with N as 3: $N - 2 = 1$ and $N - 4 = -1$. So the formula becomes $n(n + 1)/2$, the triangular formula."]}
 },
 {
 "q": "Which rule generates the Fibonacci sequence 1, 1, 2, 3, 5, 8, 13, ...?",
@@ -93,7 +100,8 @@
 ],
 "answer": 3,
 "explanation": "Each term is the sum of the two before it: $5 + 8 = 13$ and $8 + 13 = 21$. Doubling would give 1, 2, 4, 8 and adding the term number would give 1, 3, 6, 10, which are triangular numbers.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIBONACCI AND THE GOLDEN RATIO","★ Fibonacci: each term is the sum of the two before it. 1, 1, 2, 3, 5, 8, 13, 21, 34.","⚙ It comes from the story of rabbit pairs breeding each month.","★ Golden ratio $\\varphi$: about 1.618034. It's irrational, like pi and e.","★ Dividing each Fibonacci number by the one before it gets closer and closer to $\\varphi$.","⚙ Exact value:"],"notes":["FIBONACCI RABBITS","At the end of the fourth month, the original female has produced yet another new pair, and the female born two months ago produces her first pair too, making 5 pairs.","The number of pairs each month is 1, 1, 2, 3, 5, 8, 13, 21, 34, ...","★ Fibonacci rule: each term after the first two is the sum of the two terms right before it.","⚙ $1 + 1 = 2$, $1 + 2 = 3$, $2 + 3 = 5$, $3 + 5 = 8$, $5 + 8 = 13$, $8 + 13 = 21$, $13 + 21 = 34$.","EASIER: Each month the new babies equal the number of pairs that were alive two months ago, because only those are old enough to have babies. That is why you add the last two numbers."]}
 },
 {
 "q": "What is the correct order of steps for finding the explicit formula of an arithmetic sequence with this general formula?\n$a_{n} = a_{1} + d(n - 1)$",
@@ -105,7 +113,8 @@
 ],
 "answer": 1,
 "explanation": "You must know $a_{1}$ and d before substituting, you simplify after substituting, and the check comes last. Example with 15, 32, 49:\n$a_{1} = 15$, $d = 17$\n$a_{n} = 15 + 17(n - 1) = 17n - 2$\nCheck: the 3rd term gives 49.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["EXPLICIT FORMULAS","★ Explicit formula: gives any term straight from its position n, without listing the others.","⚙ Arithmetic: $a_{n} = a_{1} + d(n - 1)$","⚙ Geometric: $a_{n} = a_{1} \\cdot r^{n-1}$","EASIER: It's n - 1 because the first term takes zero steps."],"notes":["EXAM TIPS","Always find $a_{1}$ and d (or $a_{1}$ and r) first, then substitute, then simplify.","Always check your formula by putting in a term number you already know, such as 1 or 3.","For a quadratic sequence, find the second difference first and halve it to get a.","When you build Pascal's triangle, check each row by adding it: row n should sum to $2^{n}$.","Write out the powers one by one instead of guessing when you double check a big term like this: $a_{8} = 3 \\cdot 6^{7}$"]}
 },
 {
 "q": "What is the correct order of steps in the method of successive differences?",
@@ -117,7 +126,8 @@
 ],
 "answer": 3,
 "explanation": "For 2, 57, 220, 575, 1230, 2317 the rows reach the constant row 24, 24. Extend it by one 24 and add upward:\n$132 + 24 = 156$\n$432 + 156 = 588$\n$1087 + 588 = 1675$\n$2317 + 1675 = 3992$\nYou cannot extend or add before a constant row has been found.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SUCCESSIVE DIFFERENCES","★ Method of successive differences: subtract neighbors again and again until a row is constant, then add back up to get the next term.","⚙ For 2, 57, 220, 575, 1230, 2317 the 4th row of differences is constant at 24. The next term is 3992.","★ It doesn't work for Fibonacci. The rows never become constant."],"notes":["THE METHOD OF SUCCESSIVE DIFFERENCES","★ Method of successive differences: a strategy for finding a pattern by taking differences of the sequence again and again until a row is constant (or shows a pattern), and then working backward by adding to predict the next term.","EASIER: It is like peeling an onion. Each round of subtracting peels one layer off. When the layer is the same number over and over, you stop, then you rebuild the layers by adding.","⚙ Step 1: Write the sequence in a row.","⚙ Step 2: Under it, write the differences of neighboring terms. Repeat on each new row.","⚙ Step 3: Stop when a row is constant."]}
 },
 {
 "q": "Which statement is NOT true?",
@@ -129,7 +139,8 @@
 ],
 "answer": 2,
 "explanation": "The first differences of 1, 4, 9, 16, 25 are 3, 5, 7, 9, which are not constant, so the sequence is not arithmetic. Its second differences are 2, 2, 2, so statement D is true. Statements A and B are true because:\n$4 - 7 = -3$, $\\dfrac{10}{5} = 2$",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIGURATE NUMBERS","★ Figurate numbers: counts of dots that form regular shapes.","⚙ Triangular: 1, 3, 6, 10, 15. Square: 1, 4, 9, 16, 25. Pentagonal: 1, 5, 12, 22, 35.","⚙ Triangular: $T(n) = \\dfrac{n(n + 1)}{2}$","⚙ Square: $S(n) = n^{2}$","⚙ Pentagonal: $P(n) = \\dfrac{n(3n - 1)}{2}$"],"notes":["SELF-TEST","★ It is arithmetic with $d = 4$, because $6 - 2 = 4$, $10 - 6 = 4$, $14 - 10 = 4$. The ratios $6/2 = 3$ and $10/6 = 5/3$ are not equal.","Q: Find the explicit formula of 2, 7, 14, 23, ...","★ First differences are 5, 7, 9 and the second difference is 2, so a is 1. Subtract $n^{2}$ to get 1, 3, 5, 7, which is 2n - 1. So $a_{n} = n^{2} + 2n - 1$. Check: $a_{4} = 16 + 8 - 1 = 23$.","Q: Find the 5th pentagonal number.","★ $P(5) = 5(3  \\cdot  5 - 1)/2 = 5(14)/2 = 35$."]}
 },
 {
 "q": "Which pair of figurate number type and formula is mismatched?",
@@ -141,7 +152,8 @@
 ],
 "answer": 0,
 "explanation": "The octagonal formula is n(6n - 4)/2, which gives 1, 8, 21, 40. The formula n(7n - 5)/2 gives 1, 9, 24, 46 and belongs to nonagonal numbers. The other three pairs are correct.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIGURATE NUMBERS","⚙ Triangular: $T(n) = \\dfrac{n(n + 1)}{2}$","⚙ Square: $S(n) = n^{2}$","⚙ Pentagonal: $P(n) = \\dfrac{n(3n - 1)}{2}$","⚙ Hexagonal: $H(n) = \\dfrac{n(4n - 2)}{2}$","⚙ Heptagonal: $Hp(n) = \\dfrac{n(5n - 3)}{2}$"],"notes":["FORMULAS FOR FIGURATE NUMBERS","★ Triangular numbers: $T(n) = \\dfrac{n(n + 1)}{2}$","★ Square numbers: $S(n) = n^{2}$","★ Pentagonal numbers: $P(n) = \\dfrac{n(3n - 1)}{2}$","★ Hexagonal numbers: $H(n) = \\dfrac{n(4n - 2)}{2}$","★ Heptagonal numbers: $Hp(n) = \\dfrac{n(5n - 3)}{2}$"]}
 },
 {
 "q": "The first three terms of an arithmetic sequence are 6, 11, 16. What is the 20th term?",
@@ -153,7 +165,8 @@
 ],
 "answer": 2,
 "explanation": "$a_{1} = 6$ and $d = 5$, so $a_{n} = 6 + 5(n - 1) = 5n + 1$ and $a_{20} = 5(20) + 1 = 101$. The value 106 comes from using n instead of n - 1, 96 is the 19th term, and 120 comes from multiplying 6 by 20.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SEQUENCES","⚙ Find r by dividing:","⚙ $r = a_{2} / a_{1}$","EASIER: Difference goes with subtracting. Ratio goes with dividing.","⚙ 20, 17, 14, 11 is arithmetic, with d of -3.","⚙ 81, 27, 9, 3 is geometric, with r of 1/3."],"notes":["KEY TERMS OF SEQUENCES","EASIER: An arithmetic sequence is like climbing stairs where every step has the same height. You keep adding the same amount.","EASIER: A geometric sequence is like a photocopier set to 200 percent. Each copy is the previous one multiplied by the same amount.","EASIER: Memory trick: difference goes with subtracting and adding. Ratio goes with dividing and multiplying.","Added example: 20, 17, 14, 11, ... is arithmetic with $d = 17 - 20 = -3$. Check: $14 - 17 = -3$ and $11 - 14 = -3$. A negative common difference means the terms go down.","Added example: 81, 27, 9, 3, ... is geometric with $r = 27/81 = 1/3$. Check: $9/27 = 1/3$ and $3/9 = 1/3$. A ratio between 0 and 1 means the terms get smaller."]}
 },
 {
 "q": "What is the 7th term of the geometric sequence 5, 15, 45, ...?",
@@ -165,7 +178,8 @@
 ],
 "answer": 0,
 "explanation": "$a_{1} = 5$ and $r = 15/5 = 3$, so $a_{7} = 5  \\cdot  3^{6} = 5  \\cdot  729 = 3645$. The value 10935 uses the exponent $7 (5  \\cdot  2187)$, 1215 is the 6th term $(5  \\cdot  243)$, and 729 forgets to multiply by $a_{1}$.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["EXAMPLE: GEOMETRIC","⚙ 3, 18, 108, 648 has first term 3 and r of 6.","⚙ $a_{n} = 3 \\cdot 6^{n-1}$","⚙ The 8th term:","⚙ $a_{8} = 3 \\cdot 6^{7} = 839808$"],"notes":["EXAMPLE: QUADRATIC SEQUENCE 1, 3, 6, 10, 15, 21, ... (FIND THE NEXT THREE TERMS AND THE FORMULA)","⚙ Extend the first differences: 7, 8, 9.","⚙ Next terms: $21 + 7 = 28$, then $28 + 8 = 36$, then $36 + 9 = 45$.","⚙ The sequence is 1, 3, 6, 10, 15, 21, 28, 36, 45.","⚙ $a = 1/2$.","⚙ Subtract $(1/2)n^{2}$ from each term. When n is 1: $1 - 1/2 = 1/2$. When n is 2: $3 - 2 = 1$. When n is 3: $6 - 9/2 = 3/2$. When n is 4: $10 - 8 = 2$. When n is 5: $15 - 25/2 = 5/2$."]}
 },
 {
 "q": "Using the method of successive differences, what is the next term of 3, 8, 15, 24, 35, ...?",
@@ -177,7 +191,8 @@
 ],
 "answer": 1,
 "explanation": "First differences are 5, 7, 9, 11 and the second differences are all 2, so the next first difference is 13 and the next term is:\n$35 + 13 = 48$\nCheck with the formula $n^{2} + 2n$ when n is 6:\n$36 + 12 = 48$\nThe value 46 repeats the last difference 11.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["QUADRATIC SEQUENCES","★ The number a is half the second difference.","⚙ Steps: find the second difference, halve it for a, subtract $an^{2}$ from each term, then use the leftover.","⚙ 4, 13, 28 has first differences 9 and 15, and second difference 6, so a is 3.","⚙ Subtracting $3n^{2}$ leaves 1 every time:","⚙ $a_{n} = 3n^{2} + 1$"],"notes":["SELF-TEST","★ It is arithmetic with $d = 4$, because $6 - 2 = 4$, $10 - 6 = 4$, $14 - 10 = 4$. The ratios $6/2 = 3$ and $10/6 = 5/3$ are not equal.","Q: Find the explicit formula of 2, 7, 14, 23, ...","★ First differences are 5, 7, 9 and the second difference is 2, so a is 1. Subtract $n^{2}$ to get 1, 3, 5, 7, which is 2n - 1. So $a_{n} = n^{2} + 2n - 1$. Check: $a_{4} = 16 + 8 - 1 = 23$.","Q: Find the 5th pentagonal number.","★ $P(5) = 5(3  \\cdot  5 - 1)/2 = 5(14)/2 = 35$."]}
 },
 {
 "q": "What is the 6th octagonal number?",
@@ -189,7 +204,8 @@
 ],
 "answer": 3,
 "explanation": "Octagonal numbers use this formula:\n$\\dfrac{n(6n - 4)}{2}$\nWhen n is 6:\n$\\dfrac{6(36 - 4)}{2} = \\dfrac{6(32)}{2} = 96$\nThe value 111 is the 6th nonagonal number, 81 is the 6th heptagonal number, and 66 is the 6th hexagonal number.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIGURATE NUMBERS","⚙ Hexagonal: $H(n) = \\dfrac{n(4n - 2)}{2}$","⚙ Heptagonal: $Hp(n) = \\dfrac{n(5n - 3)}{2}$","⚙ Octagonal: $O(n) = \\dfrac{n(6n - 4)}{2}$","⚙ Nonagonal: $No(n) = \\dfrac{n(7n - 5)}{2}$","★ General N-agonal number, with N sides and term n:"],"notes":["EXAMPLE: HOW MANY DOTS FORM THE 4TH PENTAGONAL NUMBER","⚙ $P(4) = 4(11)/2 = 44/2 = 22$.","⚙ Final answer: 22 dots are required.","⚙ Second way: the differences of 1, 5, 12, 22 are 4, 7, 10. Adding them back: $1 + 4 = 5$, $5 + 7 = 12$, $12 + 10 = 22$. This matches.","Added example: these all match the lists above. 6th triangular: $6(7)/2 = 21$. 10th square: $10^{2} = 100$. 7th hexagonal: $7(4 \\cdot 7 - 2)/2 = 7(26)/2 = 91$. 6th octagonal: $6(6 \\cdot 6 - 4)/2 = 6(32)/2 = 96$.","Added example: the second difference of an N-agonal sequence is N - 2. Nonagonal numbers (N is 9) have second difference 7. Pentagonal numbers (N is 5) have differences 4, 7, 10, 13 and second difference 3. This shows every figurate sequence is a quadratic sequence."]}
 },
 {
 "q": "A student observes 81, -27, 9, -3 and claims the sequence cannot be geometric because its signs change. Which analysis is correct?",
@@ -201,7 +217,8 @@
 ],
 "answer": 2,
 "explanation": "Divide each term by the preceding term: $-27/81 = -1/3$, $9/(-27) = -1/3$, and $-3/9 = -1/3$. The constant ratio makes it geometric, and the negative ratio explains the alternating signs. The differences are not -108, and a geometric ratio may be negative.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SEQUENCES","★ $a_{n}$ means the nth term, where n is its position.","★ Arithmetic sequence: add the same number each time. That number is the common difference d.","★ Geometric sequence: multiply by the same number each time. That number is the common ratio r.","⚙ Find d by subtracting:","⚙ $d = a_{2} - a_{1}$"],"notes":["TRY THIS: LOOK FOR PATTERNS","⚙ Item d: 1, 4, 7, 10, 13, ... Each term adds 3: $d = 3$. The next three terms are 16, 19, 22.","⚙ Formula: $a_{n} = 1 + 3(n - 1) = 1 + 3n - 3 = 3n - 2$. Check: $a_{5} = 3(5) - 2 = 13$. This matches.","⚙ Item e: 10, 30, 90, ... Each term is multiplied by 3: $r = 30/10 = 3$. The next three terms: $90 \\cdot 3 = 270$, $270 \\cdot 3 = 810$, $810 \\cdot 3 = 2430$.","⚙ Formula: $a_{n} = 10 \\cdot 3^{n-1}$. Check: $a_{6} = 10 \\cdot 3^{5} = 10 \\cdot 243 = 2430$. This matches.","EASIER: When the ratio is negative, the signs of the terms alternate: positive, negative, positive, negative."]}
 },
 {
 "q": "How many dots are in the 12th triangular number?",
@@ -213,7 +230,8 @@
 ],
 "answer": 0,
 "explanation": "Use the triangular formula:\n$T(n) = \\dfrac{n(n + 1)}{2}$\n$T(12) = \\dfrac{12(13)}{2} = \\dfrac{156}{2} = 78$\nRecheck by pairing 1 through 12 into 6 pairs that each add to 13:\n$(1 + 12) + (2 + 11) + \\dots + (6 + 7) = 6(13) = 78$\nThe other values do not result from the triangular formula.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIGURATE NUMBERS","★ Figurate numbers: counts of dots that form regular shapes.","⚙ Triangular: 1, 3, 6, 10, 15. Square: 1, 4, 9, 16, 25. Pentagonal: 1, 5, 12, 22, 35.","⚙ Triangular: $T(n) = \\dfrac{n(n + 1)}{2}$","⚙ Square: $S(n) = n^{2}$","⚙ Pentagonal: $P(n) = \\dfrac{n(3n - 1)}{2}$"],"notes":["FORMULAS FOR FIGURATE NUMBERS","★ Triangular numbers: $T(n) = \\dfrac{n(n + 1)}{2}$","★ Square numbers: $S(n) = n^{2}$","★ Pentagonal numbers: $P(n) = \\dfrac{n(3n - 1)}{2}$","★ Hexagonal numbers: $H(n) = \\dfrac{n(4n - 2)}{2}$","★ Heptagonal numbers: $Hp(n) = \\dfrac{n(5n - 3)}{2}$"],"fixed":true}
 },
 {
 "q": "Which statement describes the sum of the entries in row n of Pascal's triangle, with the top row numbered 0?",
@@ -225,7 +243,8 @@
 ],
 "answer": 3,
 "explanation": "The row sum is $2^{n}$. For example, row 3 sums to 8:\n$1 + 3 + 3 + 1 = 8 = 2^{3}$\nThe other choices are formulas for square numbers, triangular numbers, and twice the row number.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PASCAL'S TRIANGLE","★ Named after Blaise Pascal, a French mathematician and philosopher.","★ Each number is the sum of the two numbers above it. The edges are all 1.","⚙ Row 4: 1, 4, 6, 4, 1. Row 5: 1, 5, 10, 10, 5, 1. Row 6: 1, 6, 15, 20, 15, 6, 1.","★ Coloring the odd and even numbers makes a Sierpinski gasket pattern.","⚙ Row n adds up to $2^{n}$. Each row reads the same both ways. Shallow diagonals add up to Fibonacci numbers."],"notes":["PASCAL'S TRIANGLE","★ Pascal's triangle: one of the most interesting number patterns, named after Blaise Pascal, a famous French mathematician and philosopher.","★ Rule for building it: start with 1 at the top, then place numbers below in a triangular pattern. Each number is the sum of the two numbers directly above it. The numbers on the two outside edges are all 1.","EASIER: Each new number is made by adding its two upstairs neighbors. If one neighbor is missing because you are on the edge, treat it as nothing, so the edge number is just 1.","Fill in the triangle row by row. The practice picture gives rows through 1, 3, 3, 1 and a few numbers further down, and asks you to complete the rest.","⚙ Row 0: 1"]}
 },
 {
 "q": "Which statement about the golden spiral and examples in nature is NOT true?",
@@ -237,7 +256,8 @@
 ],
 "answer": 1,
 "explanation": "The notes state that matches in real objects are usually approximate, so an exact match for real nautilus shells is not supported. The golden ratio is about 1.618, and the illustrated spiral uses squares with Fibonacci-number side lengths.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIBONACCI AND THE GOLDEN RATIO","★ Dividing each Fibonacci number by the one before it gets closer and closer to $\\varphi$.","⚙ Exact value:","⚙ $\\varphi = \\dfrac{1 + \\sqrt{5}}{2}$","⚙ Also called the golden mean, golden section, or divine proportion.","⚙ Seen in the golden spiral, nautilus shells, and cabbage leaves (approximately)."],"notes":["THE GOLDEN RATIO","EASIER: Think of a ball bouncing back and forth across a line, with each bounce smaller than the last. The bounces home in on the line, and the line is $\\varphi$.","Added example: $\\varphi$ can also be written exactly as $\\dfrac{1 + \\sqrt{5}}{2}$. Since $\\sqrt{5}$ is about 2.236068, $\\varphi$ is about $\\dfrac{1 + 2.236068}{2} = \\dfrac{3.236068}{2} = 1.618034$.","The golden spiral picture uses squares whose sides are Fibonacci numbers: $5 × 5$, $8 × 8$, $13 × 13$, and $21 × 21$. A curve drawn through the squares makes a spiral. For example, $21/13$ is about 1.615, which is close to $\\varphi$.","Real life patterns similar to the golden spiral appear in nature, such as in the nautilus shell and in the leaves of a cabbage. In real objects the match is usually approximate, not exact.","There is a lot more to find. It is your task to discover more examples of the golden ratio and Pascal's triangle properties."]}
 },
 {
 "q": "Which description of an explicit formula for a sequence is correct?",
@@ -249,7 +269,8 @@
 ],
 "answer": 1,
 "explanation": "An explicit formula gives the 155th term directly, with no need to list the 154 terms before it. For example:\n$a_{n} = 2n$, $a_{155} = 2(155) = 310$\nDefining each term from the one before needs all earlier terms, listing the first several terms is only a list, and giving only the constant added or multiplied describes d or r alone, not a formula for $a_{n}$.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["EXPLICIT FORMULAS","★ Explicit formula: gives any term straight from its position n, without listing the others.","⚙ Arithmetic: $a_{n} = a_{1} + d(n - 1)$","⚙ Geometric: $a_{n} = a_{1} \\cdot r^{n-1}$","EASIER: It's n - 1 because the first term takes zero steps."],"notes":["SIMILAR TERMS THAT ARE EASY TO CONFUSE","Common difference versus common ratio: d comes from subtracting neighboring terms. r comes from dividing neighboring terms.","Sequence versus term: a sequence is the whole list. A term is one number in the list.","Listing terms versus explicit formula: listing shows terms one by one. An explicit formula gives any term directly from its position n.","Added example: 2, 4, 6, 8 has a common difference of 2 but no common ratio. The ratios are not equal: $4/2 = 2$ and $6/4 = 3/2$.","Added example: 2, 4, 8, 16 has a common ratio of 2 but no common difference. The differences are not equal: $4 - 2 = 2$ and $8 - 4 = 4$."]}
 },
 {
 "q": "Numbers that count the dots needed to build a regular shape such as a triangle, a square, or a pentagon are called",
@@ -261,7 +282,8 @@
 ],
 "answer": 3,
 "explanation": "Figurate numbers count dots in regular shapes, for example the triangular numbers 1, 3, 6, 10 and the square numbers 1, 4, 9, 16. Fibonacci numbers come from adding the two previous terms, a golden number is another name for the golden ratio $\\varphi$, and quadratic describes a kind of sequence, not a dot count.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIGURATE NUMBERS","★ Figurate numbers: counts of dots that form regular shapes.","⚙ Triangular: 1, 3, 6, 10, 15. Square: 1, 4, 9, 16, 25. Pentagonal: 1, 5, 12, 22, 35.","⚙ Triangular: $T(n) = \\dfrac{n(n + 1)}{2}$","⚙ Square: $S(n) = n^{2}$","⚙ Pentagonal: $P(n) = \\dfrac{n(3n - 1)}{2}$"],"notes":["FIGURATE NUMBERS","★ Figurate numbers: numbers that count the dots needed to build a regular shape such as a triangle, a square, or a pentagon. They are a classical source of number sequences.","EASIER: Picture bowling pins. 1, 3, 6, 10 pins make a bigger and bigger triangle. The number of pins is a triangular number.","Triangular numbers: 1, 3, 6, 10, 15, 21, 28, 36, 45, 55, ...","Square numbers: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ...","Pentagonal numbers: 1, 5, 12, 22, 35, 51, 70, 92, 117, 145, ..."]}
 },
 {
 "q": "In Pascal's triangle, if all even numbers are colored white and all odd numbers are colored black, the resulting pattern resembles the",
@@ -273,7 +295,8 @@
 ],
 "answer": 0,
 "explanation": "The even/odd coloring produces a pattern similar to the Sierpinski gasket, a triangle made of smaller and smaller triangles. The golden spiral is drawn through squares with Fibonacci side lengths, and the square numbers and the rabbit story are not produced by this coloring.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PASCAL'S TRIANGLE","★ Named after Blaise Pascal, a French mathematician and philosopher.","★ Each number is the sum of the two numbers above it. The edges are all 1.","⚙ Row 4: 1, 4, 6, 4, 1. Row 5: 1, 5, 10, 10, 5, 1. Row 6: 1, 6, 15, 20, 15, 6, 1.","★ Coloring the odd and even numbers makes a Sierpinski gasket pattern.","⚙ Row n adds up to $2^{n}$. Each row reads the same both ways. Shallow diagonals add up to Fibonacci numbers."],"notes":["PASCAL'S TRIANGLE","⚙ Row 9: 1, 9, 36, 84, 126, 126, 84, 36, 9, 1 ($8 + 28 = 36$, $28 + 56 = 84$, $56 + 70 = 126$)","⚙ Row 10: 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1 ($9 + 36 = 45$, $36 + 84 = 120$, $84 + 126 = 210$, $126 + 126 = 252$)","★ Sierpinski property: if all the even numbers are colored white and all the odd numbers are colored black, a pattern similar to the Sierpinski gasket (a triangle made of smaller and smaller triangles) appears.","The slides ask you to discover other interesting properties of Pascal's triangle yourself. Here are some, all added and checked.","Added example: Symmetry. Each row reads the same forward and backward, such as 1, 4, 6, 4, 1."]}
 },
 {
 "q": "Which formula gives the nth term of an arithmetic sequence with first term $a_{1}$ and common difference d?",
@@ -285,7 +308,8 @@
 ],
 "answer": 2,
 "explanation": "The first term is increased by d exactly n - 1 times. Test with 15, 32, 49, where $a_{1}$ is 15 and d is 17:\n$a_{3} = 15 + 17(2) = 49$\nThe other formulas miss 49:\n$a_{1} + dn = 15 + 51 = 66$\n$a_{1} \\cdot d^{n-1} = 15 \\cdot 289 = 4335$\n$d + a_{1}(n - 1) = 17 + 30 = 47$",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SEQUENCES","★ Number sequence: an ordered list of numbers. Each number is a term.","★ $a_{n}$ means the nth term, where n is its position.","★ Arithmetic sequence: add the same number each time. That number is the common difference d.","★ Geometric sequence: multiply by the same number each time. That number is the common ratio r.","⚙ Find d by subtracting:"],"notes":["COMMON MISTAKES","Putting the exponent on the whole product. The formula $2  \\cdot  2^{n-1}$ is not the same as $(2  \\cdot  2)^{n-1}$.","Mixing up d and r. Use subtraction for d and division for r.","Using the arithmetic formula on a geometric sequence, or the other way around. Always test for a common difference and a common ratio first.","Forgetting that a negative d or a negative r is allowed.","Calling a quadratic sequence arithmetic. If the first differences are not constant, it is not arithmetic."]}
 },
 {
 "q": "What is the correct order of steps for finding the explicit formula of a quadratic sequence?",
@@ -297,7 +321,8 @@
 ],
 "answer": 0,
 "explanation": "The value a is needed before $a \\cdot n^{2}$ can be subtracted, and a comes from half of the second difference, so the differences must be taken first. Example with 5, 12, 23, 38: the first differences are 7, 11, 15 and the second difference is 4, so a is 2. Subtracting $2n^{2}$ leaves 3, 4, 5, 6, which is n + 2:\n$a_{n} = 2n^{2} + n + 2$\nCheck with the 4th term:\n$2(4^{2}) + 4 + 2 = 38$\nThe other orders subtract before a is known or halve the wrong difference.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["QUADRATIC SEQUENCES","⚙ Form: $a_{n} = an^{2} + bn + c$","★ The number a is half the second difference.","⚙ Steps: find the second difference, halve it for a, subtract $an^{2}$ from each term, then use the leftover.","⚙ 4, 13, 28 has first differences 9 and 15, and second difference 6, so a is 3.","⚙ Subtracting $3n^{2}$ leaves 1 every time:"],"notes":["EXAM TIPS","Always find $a_{1}$ and d (or $a_{1}$ and r) first, then substitute, then simplify.","Always check your formula by putting in a term number you already know, such as 1 or 3.","For a quadratic sequence, find the second difference first and halve it to get a.","When you build Pascal's triangle, check each row by adding it: row n should sum to $2^{n}$.","Write out the powers one by one instead of guessing when you double check a big term like this: $a_{8} = 3 \\cdot 6^{7}$"]}
 },
 {
 "q": "Which order of steps correctly finds the 8th term of this geometric sequence?\n$a_{n} = 3 \\cdot 6^{n-1}$",
@@ -309,7 +334,8 @@
 ],
 "answer": 1,
 "explanation": "Substitute 8 for n, simplify the exponent to 7, evaluate $6^{7}$, then multiply by 3:\n$3 \\cdot 6^{8-1} = 3 \\cdot 6^{7} = 3 \\cdot 279936 = 839808$\nMultiplying 3 by 6 first puts the exponent on the whole product and gives $18^{7}$, which is 612220032. Computing $6^{8}$ and then subtracting 1 misplaces the - 1, and adding 3 instead of multiplying gives 279939.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["EXAMPLE: GEOMETRIC","⚙ 3, 18, 108, 648 has first term 3 and r of 6.","⚙ $a_{n} = 3 \\cdot 6^{n-1}$","⚙ The 8th term:","⚙ $a_{8} = 3 \\cdot 6^{7} = 839808$"],"notes":["EXAMPLE: FIND THE 8TH TERM WHEN $a_{n} = 3  \\cdot  6^{n-1}$","⚙ Substitute $n = 8$ into $a_{n} = 3  \\cdot  6^{n-1}$.","⚙ $a_{8} = 3  \\cdot  6^{8-1}$","⚙ Simplify the exponent: $8 - 1 = 7$, so $a_{8} = 3  \\cdot  6^{7}$","⚙ Powers of 6: $6^{1} = 6$, $6^{2} = 36$, $6^{3} = 216$, $6^{4} = 1296$, $6^{5} = 7776$, $6^{6} = 46656$, $6^{7} = 279936$.","⚙ $a_{8} = 3  \\cdot  279936$"]}
 },
 {
 "q": "Which statement about Pascal's triangle is NOT true?",
@@ -321,7 +347,8 @@
 ],
 "answer": 3,
 "explanation": "The powers-of-11 pattern works only for early rows, before any entry reaches 10. Row 5 is 1, 5, 10, 10, 5, 1, which does not match:\n$11^{5} = 161051$\nSo the statement fails. Symmetry, the counting-number diagonal, and the triangular-number diagonal are all true properties.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["PASCAL'S TRIANGLE","★ Named after Blaise Pascal, a French mathematician and philosopher.","★ Each number is the sum of the two numbers above it. The edges are all 1.","⚙ Row 4: 1, 4, 6, 4, 1. Row 5: 1, 5, 10, 10, 5, 1. Row 6: 1, 6, 15, 20, 15, 6, 1.","★ Coloring the odd and even numbers makes a Sierpinski gasket pattern.","⚙ Row n adds up to $2^{n}$. Each row reads the same both ways. Shallow diagonals add up to Fibonacci numbers."],"notes":["PASCAL'S TRIANGLE","Added example: Symmetry. Each row reads the same forward and backward, such as 1, 4, 6, 4, 1.","Added example: Row sums. Each row adds to a power of 2. Row 3: $1 + 3 + 3 + 1 = 8 = 2^{3}$. Row 4: $1 + 4 + 6 + 4 + 1 = 16 = 2^{4}$. Row 5: $1 + 5 + 10 + 10 + 5 + 1 = 32 = 2^{5}$.","Added example: Diagonals. The diagonal next to the edge is the counting numbers 1, 2, 3, 4, 5, ... The next diagonal is the triangular numbers 1, 3, 6, 10, 15, ...","Added example: Powers of 11. Rows 2, 3 and 4 read as powers of 11: $121 = 11^{2}$, $1331 = 11^{3}$, $14641 = 11^{4}$. This works only for the early rows, before any entry reaches 10.","Added example: Fibonacci in the triangle. Add numbers along the shallow diagonals. The first two are 1 and 1. Next: $1 + 1 = 2$, then $1 + 2 = 3$, then $1 + 3 + 1 = 5$, then $1 + 4 + 3 = 8$. These are Fibonacci numbers."]}
 },
 {
 "q": "A student finds the 10th term of the sequence 4, 10, 16, 22, ... in three steps:\n$\\text{Step 1: } d = 10 - 4 = 6$\n$\\text{Step 2: } a_{n} = 4 + 6n$\n$\\text{Step 3: } a_{10} = 4 + 6(10) = 64$\nWhich statement correctly identifies the error and the correct 10th term?",
@@ -333,7 +360,8 @@
 ],
 "answer": 2,
 "explanation": "Step 1 is correct, since 10 - 4 is 6. Step 2 is the error: the first term takes n - 1 steps of size d, so:\n$a_{n} = 4 + 6(n - 1) = 6n - 2$\n$a_{10} = 6(10) - 2 = 58$\nCheck by listing: 4, 10, 16, 22, 28, 34, 40, 46, 52, 58. The value 64 is actually the 11th term, 166 uses a wrong common difference, and 40310784 uses the geometric idea of repeated multiplication.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIGURATE NUMBERS","★ Figurate numbers: counts of dots that form regular shapes.","⚙ Triangular: 1, 3, 6, 10, 15. Square: 1, 4, 9, 16, 25. Pentagonal: 1, 5, 12, 22, 35.","⚙ Triangular: $T(n) = \\dfrac{n(n + 1)}{2}$","⚙ Square: $S(n) = n^{2}$","⚙ Pentagonal: $P(n) = \\dfrac{n(3n - 1)}{2}$"],"notes":["EXAMPLE: ARITHMETIC SEQUENCE 2, 4, 6, 8, 10 (FIND THE EXPLICIT FORMULA)","⚙ The terms, each 2 more than the last: $a_{1} = 2$, $a_{2} = 4$, $a_{3} = 6$, $a_{4} = 8$, $a_{5} = 10$","⚙ Step 1: Find the first term and the common difference. $a_{1} = 2$ and $d = 4 - 2 = 2$.","⚙ Confirm d is constant: $6 - 4 = 2$, $8 - 6 = 2$, $10 - 8 = 2$. The differences match, so the sequence is arithmetic.","⚙ Step 2: Substitute into $a_{n} = a_{1} + d(n - 1)$.","⚙ $a_{n} = 2 + 2(n - 1)$"]}
 },
 {
 "q": "The terms 6, 15, 28, 45 have constant second differences. What is the 10th term of the sequence?",
@@ -345,7 +373,8 @@
 ],
 "answer": 0,
 "explanation": "First differences are 9, 13, 17 and the second difference is 4, so:\n$a = \\dfrac{4}{2} = 2$\nSubtracting $2n^{2}$ leaves 4, 7, 10, 13, which is 3n + 1, so:\n$a_{n} = 2n^{2} + 3n + 1$\n$a_{10} = 200 + 30 + 1 = 231$\nCheck by extending the differences 21, 25, 29, 33, 37, 41: 45 + 21 gives 66, then 91, 120, 153, 190, 231. The value 190 is the 9th term, 201 assumes the leftover is the constant 1, and 431 forgets to halve the second difference.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["QUADRATIC SEQUENCES","★ The number a is half the second difference.","⚙ Steps: find the second difference, halve it for a, subtract $an^{2}$ from each term, then use the leftover.","⚙ 4, 13, 28 has first differences 9 and 15, and second difference 6, so a is 3.","⚙ Subtracting $3n^{2}$ leaves 1 every time:","⚙ $a_{n} = 3n^{2} + 1$"],"notes":["FIGURATE NUMBERS","Square numbers: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, ...","Pentagonal numbers: 1, 5, 12, 22, 35, 51, 70, 92, 117, 145, ...","Hexagonal numbers: 1, 6, 15, 28, 45, 66, 91, 120, 153, 190, ...","Heptagonal numbers: 1, 7, 18, 34, 55, 81, 112, 148, 189, 235, ...","Octagonal numbers: 1, 8, 21, 40, 65, 96, 133, 176, 225, 280, ..."]}
 },
 {
 "q": "Which term of the arithmetic sequence 7, 12, 17, 22, ... equals 102?",
@@ -357,6 +386,7 @@
 ],
 "answer": 1,
 "explanation": "Here $a_{1}$ is 7 and d is 5, so:\n$a_{n} = 7 + 5(n - 1) = 5n + 2$\nSet it equal to 102 and solve:\n$5n + 2 = 102$, $n = 20$\nCheck: $a_{20} = 7 + 5(19) = 102$\nThe value 19 comes from stopping at n - 1 or from using $a_{1} + dn$, 21 adds the extra 1 twice, and 95 stops after subtracting $a_{1}$ without dividing by d.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FIGURATE NUMBERS","★ Figurate numbers: counts of dots that form regular shapes.","⚙ Triangular: 1, 3, 6, 10, 15. Square: 1, 4, 9, 16, 25. Pentagonal: 1, 5, 12, 22, 35.","⚙ Triangular: $T(n) = \\dfrac{n(n + 1)}{2}$","⚙ Square: $S(n) = n^{2}$","⚙ Pentagonal: $P(n) = \\dfrac{n(3n - 1)}{2}$"],"notes":["SELF-TEST","Q: Find the explicit formula of the sequence 7, 12, 17, 22, ... and the 10th term.","★ $d = 12 - 7 = 5$. $a_{n} = 7 + 5(n - 1) = 7 + 5n - 5 = 5n + 2$. The 10th term is $5(10) + 2 = 52$. Check: $7 + 5(9) = 52$.","Q: Find the 6th term of the geometric sequence 4, 12, 36, ...","★ $r = 12/4 = 3$. $a_{6} = 4  \\cdot  3^{5} = 4  \\cdot  243 = 972$. Check: $36  \\cdot  3 = 108$, $108  \\cdot  3 = 324$, $324  \\cdot  3 = 972$.","Q: Is 2, 6, 10, 14 arithmetic or geometric, and what is the common value?"]}
 }
 ]

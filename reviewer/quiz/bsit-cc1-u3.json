@@ -9,7 +9,8 @@
 ],
 "answer": 2,
 "explanation": "Software is programs and related instructions that direct hardware and coordinate computing work. Hardware is the physical components, firmware is software stored in a device for startup, and a system utility is a maintenance tool.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOFTWARE","★ Software: programs and instructions that direct hardware and coordinate computing work.","★ System software: runs the computer itself and gives shared services to programs (OS, drivers, firmware, utilities).","★ Application software: helps a person do one task (word processor, browser, video editor, game).","⚙ A video editor is application software. Its audio driver is system software.","★ Firmware: software stored in a device that handles basic operation and startup."],"notes":["SOFTWARE LAYERS","A visible application depends on software beneath it.","★ Software: programs and related instructions that direct hardware and coordinate computing work.","Examples of software: operating system, device driver, photo editor, web browser, spreadsheet, and utility.","EASIER: Hardware is the body of the computer, and software is the set of instructions that tells the body what to do.","★ Hardware: physical components such as memory, processor, screen, storage, and network adapter."]}
 },
 {
 "q": "Which term refers to software that runs and coordinates the computer itself and provides common services to programs?",
@@ -21,7 +22,8 @@
 ],
 "answer": 0,
 "explanation": "System software runs and coordinates the computer and provides common services to programs. Application software helps a user carry out a particular task, while drivers and firmware are specific kinds of system software, not the general category.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOFTWARE","★ Software: programs and instructions that direct hardware and coordinate computing work.","★ System software: runs the computer itself and gives shared services to programs (OS, drivers, firmware, utilities).","★ Application software: helps a person do one task (word processor, browser, video editor, game).","⚙ A video editor is application software. Its audio driver is system software.","★ Firmware: software stored in a device that handles basic operation and startup."],"notes":["SYSTEM SOFTWARE AND APPLICATION SOFTWARE","★ System software: software that runs and coordinates the computer itself and provides common services to programs.","Examples of system software: operating system, device drivers, firmware interfaces, and system utilities.","★ Application software: software that helps a user carry out a particular task.","Examples of application software: word processor, web browser, video editor, game, and learning management app.","★ System software provides shared facilities: file access, process execution, hardware control, and the user interface."]}
 },
 {
 "q": "What is firmware?",
@@ -33,7 +35,8 @@
 ],
 "answer": 3,
 "explanation": "Firmware is software stored in a device that supports basic operation and startup, and it may initialize hardware before the operating system takes control. The other options define a device driver, a system utility, and a software update.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOFTWARE","★ Application software: helps a person do one task (word processor, browser, video editor, game).","⚙ A video editor is application software. Its audio driver is system software.","★ Firmware: software stored in a device that handles basic operation and startup.","★ Device driver: lets the OS talk to one kind of hardware, like a printer driver.","★ System utility: a tool to maintain, configure, or protect the computer (file manager, backup tool, process viewer)."],"notes":["FIRMWARE, DRIVERS, AND UTILITIES","★ Firmware: software stored in a device that supports basic operation and startup.","Example: device firmware may initialize (prepare) hardware before the operating system takes control.","EASIER: Firmware is the small built-in program that wakes the device up before the main operating system loads.","★ Device driver: software that lets the operating system communicate with a particular class of hardware device.","Example: a printer driver helps the operating system send a print job in a form the printer can use."]}
 },
 {
 "q": "Which term refers to software that lets the operating system communicate with a particular class of hardware device?",
@@ -45,7 +48,8 @@
 ],
 "answer": 1,
 "explanation": "A device driver lets the operating system communicate with a class of hardware, such as a printer driver sending a print job in a usable form. The kernel manages protected resources, firmware handles startup, and a process viewer lists processes.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOFTWARE","⚙ A video editor is application software. Its audio driver is system software.","★ Firmware: software stored in a device that handles basic operation and startup.","★ Device driver: lets the OS talk to one kind of hardware, like a printer driver.","★ System utility: a tool to maintain, configure, or protect the computer (file manager, backup tool, process viewer).","★ A web app may use remote servers, but the browser is still a local application."],"notes":["FIRMWARE, DRIVERS, AND UTILITIES","Example: device firmware may initialize (prepare) hardware before the operating system takes control.","EASIER: Firmware is the small built-in program that wakes the device up before the main operating system loads.","★ Device driver: software that lets the operating system communicate with a particular class of hardware device.","Example: a printer driver helps the operating system send a print job in a form the printer can use.","EASIER: A driver is a translator between the operating system and one kind of hardware."]}
 },
 {
 "q": "What is a system utility?",
@@ -57,7 +61,8 @@
 ],
 "answer": 0,
 "explanation": "A system utility is a tool for maintaining, configuring, observing, or protecting a computer, such as a file manager, storage tool, backup tool, or process viewer. The other options define application software, the kernel, and firmware.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOFTWARE","★ Firmware: software stored in a device that handles basic operation and startup.","★ Device driver: lets the OS talk to one kind of hardware, like a printer driver.","★ System utility: a tool to maintain, configure, or protect the computer (file manager, backup tool, process viewer).","★ A web app may use remote servers, but the browser is still a local application.","⚙ Photo editor layers: Person chooses Open, Editor requests the file, OS reads it, Storage supplies the bytes."],"notes":["FIRMWARE, DRIVERS, AND UTILITIES","Example: a printer driver helps the operating system send a print job in a form the printer can use.","EASIER: A driver is a translator between the operating system and one kind of hardware.","★ System utility: a tool for maintaining, configuring, observing, or protecting a computer.","Examples of system utilities: file manager, storage tool, backup tool, and process viewer.","Difference: firmware lives in the device and handles startup; a driver lets the operating system talk to a device; a utility is a tool the person uses to look after the computer."]}
 },
 {
 "q": "Which term refers to a running instance of a program together with the resources and state it uses?",
@@ -69,7 +74,8 @@
 ],
 "answer": 2,
 "explanation": "A process is a running instance of a program with its resources and state. A program file is stored instructions that can be launched later, a version is a state of a document, and a default application is the app the OS chooses for a file.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","⚙ OS families: Windows, macOS, Linux, Android, iOS.","⚙ Four core services in order: Processes (RUN), Memory (MEM), Files (FILE), Devices (DEV).","★ Process: a running instance of a program with its resources and state.","★ Program file: stored instructions. It stays after the process ends.","EASIER: A program file is a recipe. A process is someone cooking it right now."],"notes":["PROCESSES AND PROGRAMS","★ Process: a running instance of a program together with the resources and state it uses.","Example: opening an editor creates a running process or several related processes.","★ Program file: stored instructions that can be launched again later.","★ Running process: active execution with state and resources, visible to an operating system process viewer.","EASIER: A program file is a recipe in a book; a process is someone actually cooking from that recipe right now."]}
 },
 {
 "q": "Which term refers to the central operating system component that manages protected system resources?",
@@ -81,7 +87,8 @@
 ],
 "answer": 1,
 "explanation": "The kernel is the central OS component that manages protected system resources. A shell is where commands are typed, firmware supports startup, and the file system is the OS method for organizing stored files.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","★ File management: the OS names, organizes, stores, finds, and controls access to files.","★ User interface: how a person talks to the system. Graphical (click what you see) or command (type commands in a shell).","★ Kernel: the central part of the OS that manages protected resources.","★ Apps run in user space with limits. They must ask the OS. Clicking Save asks the OS to write the file.","★ Permission: a rule that allows or denies an action, like access to the camera or a folder."],"notes":["KERNEL, PROTECTED SERVICES, AND PERMISSION","★ Kernel: the central operating system component that manages protected system resources.","Applications use operating system interfaces to request access to files and devices.","★ Application space (user space): ordinary applications run with limits on direct access to protected resources.","★ Protected OS services: the system handles requests for device and memory operations under operating system rules.","EASIER: Apps are customers at a bank counter; they ask, and only the kernel behind the counter touches the vault."]}
 },
 {
 "q": "What is a permission?",
@@ -93,7 +100,8 @@
 ],
 "answer": 3,
 "explanation": "A permission is a rule that allows or denies a requested action on a resource, such as a program's access to a file, camera, microphone, or folder. The other options describe association, metadata, and a file extension.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","★ Kernel: the central part of the OS that manages protected resources.","★ Apps run in user space with limits. They must ask the OS. Clicking Save asks the OS to write the file.","★ Permission: a rule that allows or denies an action, like access to the camera or a folder.","⚙ Opening a saved document: Click Open, App request, OS service, App view.","⚙ Four things you can observe: Platform (OS), Application, Process, File."],"notes":["KERNEL, PROTECTED SERVICES, AND PERMISSION","★ Protected OS services: the system handles requests for device and memory operations under operating system rules.","EASIER: Apps are customers at a bank counter; they ask, and only the kernel behind the counter touches the vault.","Clicking Save does not bypass the operating system; the app asks the OS, which writes the file to storage.","★ Permission: a rule that allows or denies a requested action on a resource.","Example: a program may need access to a file, camera, microphone, or folder."]}
 },
 {
 "q": "Which term refers to the operating system's method for organizing and retrieving stored files and folders?",
@@ -105,7 +113,8 @@
 ],
 "answer": 0,
 "explanation": "The file system is the OS method for organizing and retrieving stored files and folders. A folder is a container inside it, a path is a written location, and a file manager is a utility that shows a usable view of the file system.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FILES AND FOLDERS","★ File: a named collection of stored data.","★ Folder: a container for files and other folders.","★ File system: the OS method for organizing and finding files and folders.","★ Path: the written location of a file, like CC1 / Week3 / notes / brief.txt.","★ Filename: the item's name. Two folders can hold files with the same name."],"notes":["FILES AND FOLDERS","★ Folder: a container used to organize files and other folders within a file system.","Example: a course folder can contain readings, data, and submissions.","★ File system: the operating system's method for organizing and retrieving stored files and folders.","Observation: a file manager shows a usable view of file system locations and names.","Difference: a file holds data; a folder holds files and other folders; the file system is the OS method that organizes all of them."]}
 },
 {
 "q": "Which term refers to a written location that identifies a file or folder within a folder hierarchy?",
@@ -117,7 +126,8 @@
 ],
 "answer": 1,
 "explanation": "A path, such as CC1 / Week3 / notes / brief.txt, names the folder chain and the item. A filename only identifies an item within its current folder, metadata is information about a file, and an extension is a name suffix.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FILES AND FOLDERS","★ Folder: a container for files and other folders.","★ File system: the OS method for organizing and finding files and folders.","★ Path: the written location of a file, like CC1 / Week3 / notes / brief.txt.","★ Filename: the item's name. Two folders can hold files with the same name.","★ File extension: a suffix like .txt or .png. It's a clue, not proof of what's inside."],"notes":["PATHS AND FILENAMES","★ Path: a written location that identifies a file or folder within a folder hierarchy.","Example: CC1 / Week3 / notes / brief.txt names the folder chain and the file.","EASIER: A path is like a full home address: province, city, street, then house.","★ Filename: identifies an item within its current folder; two folders may contain files with the same name.","★ Location: the path identifies the folder chain; moving an item changes its location."]}
 },
 {
 "q": "Which term refers to information about a file, such as its name, type, size, modified time, or location?",
@@ -129,7 +139,8 @@
 ],
 "answer": 2,
 "explanation": "Metadata is information about a file, and a file manager can show several metadata fields without opening the file. Plain text is a storage form, a version is a state of a document, and resource use is the processor time or memory shown for a running task.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FILES AND FOLDERS","★ Plain text: characters with no rich formatting.","★ CSV (comma-separated values): a table stored as plain text. Each line is a row, commas split the columns.","★ Metadata: data about a file (name, type, size, modified time, location).","★ Copy makes a second item. Move changes where the one item is.","★ Version: a state of a file at a point in the work."],"notes":["METADATA","★ Metadata: information about a file, such as its name, type, size, modified time, or location.","Observation: a file manager can show several metadata fields without opening the file.","EASIER: Metadata is data about data, like the label on a box instead of the things inside."]}
 },
 {
 "q": "Which term refers to the app an operating system chooses for a file or action when the user has not specified another choice?",
@@ -141,7 +152,8 @@
 ],
 "answer": 3,
 "explanation": "The default application is the app the OS chooses when the user has not chosen another, such as the configured text editor for a .txt file. Association is the link between a suffix and an app, not the app itself; a system utility and application software are broader categories.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LIVE WORKFLOW","★ One app can run several processes. Process names may differ from the app title.","★ Resource use changes, so one screenshot is just one moment.","★ Default application: the app the OS picks for a file type.","★ Association links an extension to an app. The format decides if the app can actually read it.","★ Software update: a released change to fix defects, improve security, or add features."],"notes":["DEFAULT APPLICATIONS AND ASSOCIATION","★ Default application: the app an operating system chooses for a file or action when the user has not specified another choice.","Example: opening a .txt file often starts the configured text editor.","★ Association: the system may link a filename suffix with an application.","★ Format: the actual bytes still determine whether that application can interpret the content.","Difference: association decides which app tries to open the file; format decides whether that app can actually read it."]}
 },
 {
 "q": "Which list gives the shared facilities that system software provides?",
@@ -153,7 +165,8 @@
 ],
 "answer": 1,
 "explanation": "System software provides file access, process execution, hardware control, and the user interface. Photo editing, word processing, browsing, spreadsheets, games, and learning management apps are application software tasks.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","★ Process scheduling: the OS decides which tasks get processor time. That's how several apps seem to run at once.","★ Device management: the OS works with hardware through drivers.","★ File management: the OS names, organizes, stores, finds, and controls access to files.","★ User interface: how a person talks to the system. Graphical (click what you see) or command (type commands in a shell).","★ Kernel: the central part of the OS that manages protected resources."],"notes":["SYSTEM SOFTWARE AND APPLICATION SOFTWARE","★ Application software: software that helps a user carry out a particular task.","Examples of application software: word processor, web browser, video editor, game, and learning management app.","★ System software provides shared facilities: file access, process execution, hardware control, and the user interface.","★ Application software uses those facilities to help a person perform a task, such as editing a photo.","EASIER: System software is the building's electricity and plumbing; application software is the shop that uses them to serve customers."]}
 },
 {
 "q": "Which list contains only operating system families named in this unit?",
@@ -165,7 +178,8 @@
 ],
 "answer": 0,
 "explanation": "The OS families named are Windows, macOS, Linux, Android, and iOS. Task Manager and Activity Monitor are process viewers, and firmware is device startup software, not an operating system family.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","★ Operating system: system software that manages hardware and gives common services to programs and users.","⚙ OS families: Windows, macOS, Linux, Android, iOS.","⚙ Four core services in order: Processes (RUN), Memory (MEM), Files (FILE), Devices (DEV).","★ Process: a running instance of a program with its resources and state.","★ Program file: stored instructions. It stays after the process ends."],"notes":["OPERATING SYSTEM SERVICES","The operating system coordinates resources shared by programs.","★ Operating system (OS): system software that manages hardware resources and provides common services and interfaces for programs and users.","★ Windows, macOS, Linux, Android, and iOS are operating system families.","EASIER: The operating system is the manager of the computer; every app has to go through it to use the hardware."]}
 },
 {
 "q": "Which set lists the four things you can observe in a software and file workflow?",
@@ -177,7 +191,8 @@
 ],
 "answer": 2,
 "explanation": "The four observable things are the platform (OS name and version), the application used for the task, the process shown in a process viewer, and the file shown in the file manager. The other sets mix internal components, hardware, or file details.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","★ Kernel: the central part of the OS that manages protected resources.","★ Apps run in user space with limits. They must ask the OS. Clicking Save asks the OS to write the file.","★ Permission: a rule that allows or denies an action, like access to the camera or a folder.","⚙ Opening a saved document: Click Open, App request, OS service, App view.","⚙ Four things you can observe: Platform (OS), Application, Process, File."],"notes":["FOUR THINGS YOU CAN OBSERVE","★ Platform (OS): operating system name and version.","★ Application (APP): the program used for the task.","★ Process (PROC): an active instance in a process viewer.","★ File (FILE): a named item in the file manager.","Key point: the operating system supplies shared services to running applications."]}
 },
 {
 "q": "Which list gives platform examples of a process viewer?",
@@ -189,7 +204,8 @@
 ],
 "answer": 3,
 "explanation": "A process viewer is a system utility that lists processes, with platform examples Task Manager, Activity Monitor, and a Linux system monitor. File managers show files, Windows, macOS, and Linux are OS families, and drivers, firmware, and the kernel are not process viewers.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LIVE WORKFLOW","★ Process viewer: lists running processes (Task Manager, Activity Monitor, Linux system monitor).","★ One app can run several processes. Process names may differ from the app title.","★ Resource use changes, so one screenshot is just one moment.","★ Default application: the app the OS picks for a file type.","★ Association links an extension to an app. The format decides if the app can actually read it."],"notes":["SOFTWARE IN A LIVE WORKFLOW","Visible behavior gives clues about underlying services.","★ Process viewer: a system utility that lists processes and often shows resource use.","★ Platform examples of process viewers: Task Manager (Windows), Activity Monitor (macOS), and a Linux system monitor.","★ Visible app: the window or icon that the student recognizes.","★ Process list: one or more entries tied to running work; an entry name may differ from the app title."]}
 },
 {
 "q": "Which statement correctly describes a comma-separated values (CSV) file?",
@@ -201,7 +217,8 @@
 ],
 "answer": 0,
 "explanation": "CSV is plain text that records tabular values in rows with commas between fields, such as name,role followed by Ana,editor. A spreadsheet program is the application that may display it; opening a .csv does not turn the data file into an app.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FILES AND FOLDERS","⚙ Renaming scene.txt to scene.png doesn't make it a picture.","★ Plain text: characters with no rich formatting.","★ CSV (comma-separated values): a table stored as plain text. Each line is a row, commas split the columns.","★ Metadata: data about a file (name, type, size, modified time, location).","★ Copy makes a second item. Move changes where the one item is."],"notes":["PLAIN TEXT AND CSV","★ Plain text: text stored as characters without a document's rich formatting.","Example: a .txt file can be read by many text editors.","★ Comma-separated values (CSV): plain text that records tabular values in rows with commas between fields under the chosen CSV convention.","Example: the line name,role followed by Ana,editor on a new line.","EASIER: A CSV is a table written as plain text, where each line is a row and commas split the columns."]}
 },
 {
 "q": "Which list gives the possible purposes of a software update?",
@@ -213,7 +230,8 @@
 ],
 "answer": 1,
 "explanation": "A software update is a released change to a program or system component that may fix defects, improve security, or add behavior. The other lists describe file tasks, data protection tasks, or core OS services.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LIVE WORKFLOW","★ Default application: the app the OS picks for a file type.","★ Association links an extension to an app. The format decides if the app can actually read it.","★ Software update: a released change to fix defects, improve security, or add features.","★ Backup: a separate copy kept for recovery.","★ Cloud file: a remote copy kept in sync. A local copy can exist too."],"notes":["UPDATES, BACKUPS, AND CLOUD FILES","★ Software update: a released change to a program or system component.","⚙ Possible purposes of an update: fix defects, improve security, or add behavior.","★ Backup: a separate recoverable copy of data retained in case the working copy is lost or damaged.","Example: a separate copy of course work helps recover from accidental deletion.","★ Local file: data may be stored on the device's own storage."]}
 },
 {
 "q": "What is the correct order of the layers when a photo editor opens a saved image?",
@@ -225,7 +243,8 @@
 ],
 "answer": 3,
 "explanation": "The person chooses Open, the editor requests file access, the operating system locates and reads, and storage supplies the bytes. The editor must ask the OS before the OS can read storage, and the reversed order runs the chain backward.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOFTWARE","★ Firmware: software stored in a device that handles basic operation and startup.","★ Device driver: lets the OS talk to one kind of hardware, like a printer driver.","★ System utility: a tool to maintain, configure, or protect the computer (file manager, backup tool, process viewer).","★ A web app may use remote servers, but the browser is still a local application.","⚙ Photo editor layers: Person chooses Open, Editor requests the file, OS reads it, Storage supplies the bytes."],"notes":["EXAMPLE: A PHOTO EDITOR DEPENDS ON LAYERS","⚙ Step 2: Editor requests file access.","⚙ Step 3: Operating system locates and reads the file.","⚙ Step 4: Storage supplies the bytes.","The editor uses an operating system service to reach stored data.","Example: when you open a saved photograph, the application is the photo viewer or editor, the operating system service is file management, and the hardware resource is storage (and the screen that shows the picture)."]}
 },
 {
 "q": "What is the correct order of steps when opening a saved document?",
@@ -237,7 +256,8 @@
 ],
 "answer": 2,
 "explanation": "The user clicks Open, the app requests the selected file, the OS service checks and reads it, and the app view displays the content. The content cannot be displayed before the OS reads it.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","★ Kernel: the central part of the OS that manages protected resources.","★ Apps run in user space with limits. They must ask the OS. Clicking Save asks the OS to write the file.","★ Permission: a rule that allows or denies an action, like access to the camera or a folder.","⚙ Opening a saved document: Click Open, App request, OS service, App view.","⚙ Four things you can observe: Platform (OS), Application, Process, File."],"notes":["EXAMPLE: OPENING A SAVED DOCUMENT","⚙ Step 1: Click Open (user action).","⚙ Step 2: App request (select the file).","⚙ Step 3: OS service (check and read).","⚙ Step 4: App view (display content).","The document is stored data; the editor is a running application."]}
 },
 {
 "q": "What is the correct order when a document edit crosses software layers?",
@@ -249,7 +269,8 @@
 ],
 "answer": 0,
 "explanation": "The editor first holds the edit in working memory, the OS service handles the save, the file system updates the stored file, and the file manager then shows the modified item. A screenshot captures only the visible result, not every internal step.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LIVE WORKFLOW","★ Software update: a released change to fix defects, improve security, or add features.","★ Backup: a separate copy kept for recovery.","★ Cloud file: a remote copy kept in sync. A local copy can exist too.","⚙ Document edit: Editor holds the edit, OS handles the save, File system updates, File manager shows it.","⚙ Lab steps: Identify (NAME), Observe (STATE), Locate (PATH), Explain (WHY)."],"notes":["EXAMPLE: A DOCUMENT EDIT CROSSES SOFTWARE LAYERS","⚙ Step 1: Editor holds an edit.","⚙ Step 2: OS service handles the save.","⚙ Step 3: File system updates the stored file.","⚙ Step 4: File manager shows the modified item.","A screenshot captures the visible result, not every internal step."]}
 },
 {
 "q": "What is the correct order of a useful lab observation?",
@@ -261,7 +282,8 @@
 ],
 "answer": 1,
 "explanation": "Identify records the exact application and process name, observe captures current process and file views, locate records the file path before and after a move, and explain names the OS service behind the change.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LIVE WORKFLOW","★ Software update: a released change to fix defects, improve security, or add features.","★ Backup: a separate copy kept for recovery.","★ Cloud file: a remote copy kept in sync. A local copy can exist too.","⚙ Document edit: Editor holds the edit, OS handles the save, File system updates, File manager shows it.","⚙ Lab steps: Identify (NAME), Observe (STATE), Locate (PATH), Explain (WHY)."],"notes":["A USEFUL LAB OBSERVATION","⚙ Step 1, Identify (NAME): record the exact application and process name.","⚙ Step 2, Observe (STATE): capture current process and file views.","⚙ Step 3, Locate (PATH): record the file path before and after a move.","⚙ Step 4, Explain (WHY): name the OS service behind the change.","Example: when a photo editor opens an image and saves a revision, the photo editor and the operating system are software, and the image file is data."]}
 },
 {
 "q": "Which pairing of a core operating system service and its job is mismatched?",
@@ -273,7 +295,8 @@
 ],
 "answer": 3,
 "explanation": "The devices service coordinates input, output, and communication. Choosing which runnable tasks receive processor time is process scheduling. The other three pairings are correct.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","★ Operating system: system software that manages hardware and gives common services to programs and users.","⚙ OS families: Windows, macOS, Linux, Android, iOS.","⚙ Four core services in order: Processes (RUN), Memory (MEM), Files (FILE), Devices (DEV).","★ Process: a running instance of a program with its resources and state.","★ Program file: stored instructions. It stays after the process ends."],"notes":["CORE OPERATING SYSTEM SERVICES","⚙ Processes (RUN): starts and coordinates running programs.","⚙ Memory (MEM): assigns working space to processes.","⚙ Files (FILE): organizes and provides stored data.","⚙ Devices (DEV): coordinates input, output, and communication.","EASIER: Remember the four as Run, Mem, File, Dev: run programs, give them memory, keep their files, and connect them to devices."]}
 },
 {
 "q": "Which statement about files and extensions is NOT true?",
@@ -285,7 +308,8 @@
 ],
 "answer": 0,
 "explanation": "Renaming changes only the extension; the bytes are still text and must match a format an application understands, so the file does not become a picture. The other statements are true.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FILES AND FOLDERS","★ Path: the written location of a file, like CC1 / Week3 / notes / brief.txt.","★ Filename: the item's name. Two folders can hold files with the same name.","★ File extension: a suffix like .txt or .png. It's a clue, not proof of what's inside.","⚙ Renaming scene.txt to scene.png doesn't make it a picture.","★ Plain text: characters with no rich formatting."],"notes":["FILE EXTENSIONS AND CONTENT","★ File extension: a suffix in a filename, commonly used as a clue to file format or associated application.","Examples of extensions: brief.txt, attendance.csv, photo.png.","The suffix alone does not prove what the bytes contain.","★ Extension: a name suffix that may guide how software opens a file.","★ Content: the data inside must match a format an application understands."]}
 },
 {
 "q": "Which pairing of a term and its meaning is mismatched?",
@@ -297,7 +321,8 @@
 ],
 "answer": 2,
 "explanation": "A distinguishable state of a file at a point in a workflow is a version. An archive folder is a named location that keeps older or completed items separate from active work. The copy, backup, and move pairings are correct.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["FILES AND FOLDERS","★ CSV (comma-separated values): a table stored as plain text. Each line is a row, commas split the columns.","★ Metadata: data about a file (name, type, size, modified time, location).","★ Copy makes a second item. Move changes where the one item is.","★ Version: a state of a file at a point in the work.","★ Unsaved changes live in working memory. Saving writes them to storage."],"notes":["COPY, MOVE, ARCHIVE, AND VERSION","★ Copy: creates another item containing the data at a chosen destination.","★ Move: changes where an existing item appears in the folder hierarchy.","Difference: after a copy there are two items; after a move there is still one item, now in a new place.","★ Archive folder: a named location people use to keep older or completed items separate from active work.","Example: move the final handoff note from docs to archive when work closes."]}
 },
 {
 "q": "Which statement about programs and processes is NOT true?",
@@ -309,7 +334,8 @@
 ],
 "answer": 1,
 "explanation": "Closing an editor ends or changes its process, but the saved document stays in storage. The other statements correctly describe a program file, application space, and opening an app.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","⚙ Four core services in order: Processes (RUN), Memory (MEM), Files (FILE), Devices (DEV).","★ Process: a running instance of a program with its resources and state.","★ Program file: stored instructions. It stays after the process ends.","EASIER: A program file is a recipe. A process is someone cooking it right now.","★ Memory management: the OS hands out working memory."],"notes":["PROCESSES AND PROGRAMS","★ Process: a running instance of a program together with the resources and state it uses.","Example: opening an editor creates a running process or several related processes.","★ Program file: stored instructions that can be launched again later.","★ Running process: active execution with state and resources, visible to an operating system process viewer.","EASIER: A program file is a recipe in a book; a process is someone actually cooking from that recipe right now."]}
 },
 {
 "q": "Which statement about local, remote, and cloud files is NOT true?",
@@ -321,7 +347,8 @@
 ],
 "answer": 3,
 "explanation": "A cloud service may keep a remote copy, but a local copy can also be present because the app and OS manage sync, so a cloud icon does not prove the file exists only on a server. The other statements are true.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOFTWARE","★ Firmware: software stored in a device that handles basic operation and startup.","★ Device driver: lets the OS talk to one kind of hardware, like a printer driver.","★ System utility: a tool to maintain, configure, or protect the computer (file manager, backup tool, process viewer).","★ A web app may use remote servers, but the browser is still a local application.","⚙ Photo editor layers: Person chooses Open, Editor requests the file, OS reads it, Storage supplies the bytes."],"notes":["UPDATES, BACKUPS, AND CLOUD FILES","Example: a separate copy of course work helps recover from accidental deletion.","★ Local file: data may be stored on the device's own storage.","★ Cloud file: a service may keep a remote copy; the app and OS still manage local interactions and sync.","A cloud icon does not tell you every file exists only on a server; a local copy and a remote copy can both be present because sync keeps them matched.","Difference: a backup is a copy kept for recovery; a cloud file is a remote copy kept in sync with the device."]}
 },
 {
 "q": "A student classifies a video editor and the audio driver it uses. Which classification is correct?",
@@ -333,7 +360,8 @@
 ],
 "answer": 0,
 "explanation": "The video editor helps a person carry out a task, so it is application software. The audio driver lets the OS communicate with the sound hardware, so it is system software. Firmware is stored in a device and supports startup.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SOFTWARE","★ System software: runs the computer itself and gives shared services to programs (OS, drivers, firmware, utilities).","★ Application software: helps a person do one task (word processor, browser, video editor, game).","⚙ A video editor is application software. Its audio driver is system software.","★ Firmware: software stored in a device that handles basic operation and startup.","★ Device driver: lets the OS talk to one kind of hardware, like a printer driver."],"notes":["SYSTEM SOFTWARE AND APPLICATION SOFTWARE","★ System software provides shared facilities: file access, process execution, hardware control, and the user interface.","★ Application software uses those facilities to help a person perform a task, such as editing a photo.","EASIER: System software is the building's electricity and plumbing; application software is the shop that uses them to serve customers.","Difference: system software serves the computer and all programs; application software serves the person doing one task.","Example: a video editor is application software because it helps a person edit videos, while its audio driver is system software because it lets the operating system control the sound hardware."]}
 },
 {
 "q": "A process viewer shows six entries for one browser that a student opened once. Which explanation is correct?",
@@ -345,7 +373,8 @@
 ],
 "answer": 1,
 "explanation": "Opening an app can create one or several related processes, and the process list may show names that differ from the visible app. Processes are running work, not separate browser copies, devices, or saved files.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["LIVE WORKFLOW","★ Process viewer: lists running processes (Task Manager, Activity Monitor, Linux system monitor).","★ One app can run several processes. Process names may differ from the app title.","★ Resource use changes, so one screenshot is just one moment.","★ Default application: the app the OS picks for a file type.","★ Association links an extension to an app. The format decides if the app can actually read it."],"notes":["SOFTWARE IN A LIVE WORKFLOW","★ Platform examples of process viewers: Task Manager (Windows), Activity Monitor (macOS), and a Linux system monitor.","★ Visible app: the window or icon that the student recognizes.","★ Process list: one or more entries tied to running work; an entry name may differ from the app title.","A browser showing six processes does not mean six separate browsers were started; one application can run several related processes.","★ Resource use: the amount of processor time, memory, or other resources shown for a running task."]}
 },
 {
 "q": "One student lists a folder by typing a command in a shell, and another opens the same folder by clicking its icon. Which statement is correct?",
@@ -357,6 +386,7 @@
 ],
 "answer": 2,
 "explanation": "Typing commands in a shell is a command interface; selecting visual controls is a graphical interface. Both routes request operating system services, and neither bypasses the OS.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["OPERATING SYSTEM","★ Device management: the OS works with hardware through drivers.","★ File management: the OS names, organizes, stores, finds, and controls access to files.","★ User interface: how a person talks to the system. Graphical (click what you see) or command (type commands in a shell).","★ Kernel: the central part of the OS that manages protected resources.","★ Apps run in user space with limits. They must ask the OS. Clicking Save asks the OS to write the file."],"notes":["USER INTERFACE","Examples of user interfaces: desktop, touch controls, accessibility tools, and command interface.","★ Graphical interface: people select visual controls, windows, and files.","★ Command interface: people type commands in a shell.","Both routes, graphical and command, request operating system services.","Difference: in a graphical interface you click or tap what you see; in a command interface you type text commands."]}
 }
 ]

@@ -9,7 +9,8 @@
 ],
 "answer": 2,
 "explanation": "1110 has sign bit 1 and magnitude 110 (6), so it reads as -6 instead of 0. Signed magnitude needs special sign rules in hardware.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SIGNED MAGNITUDE","★ The leftmost bit (MSB) is the sign: 0 positive, 1 negative. The other bits are the size.","⚙ In 4 bits, +3 is 0011 and -3 is 1011.","⚙ Why it fails, 3 + (-3):","⚙ 0011 + 1011 = 1110","⚙ That reads as -6, not 0."],"notes":["SIGNED MAGNITUDE (THE FIRST ATTEMPT)","Why it fails: try 3 - 3, which is 3 + (-3), by plain binary addition.","⚙ 0011 (+3) + 1011 (-3) = 1110","⚙ 1110 in signed magnitude means sign 1 (negative) and size 110 = 6, so the result is -6.","The answer should be 0, but we get garbage.","The hardware would need special rules for signs, which is complicated and slow."]}
 },
 {
 "q": "Which pair of 4-bit patterns represents zero in 1's complement?",
@@ -21,7 +22,8 @@
 ],
 "answer": 0,
 "explanation": "+0 is 0000, and flipping every bit gives 1111 as -0, so 1's complement has two zeros.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["1'S COMPLEMENT","⚙ 5 + (-3), with -3 as 1100:","⚙ 0101 + 1100 = 1 0001","⚙ Add the carry back:","⚙ 0001 + 1 = 0010","★ Still fails: two zeros, 0000 (+0) and 1111 (-0)."],"notes":["1'S COMPLEMENT","Why it still fails: it has two zeros.","⚙ +0 = 0000","⚙ -0 = 1111 (flip all bits of 0000)","Zero should have one representation.","Two zeros waste a pattern and force the computer to check both when comparing to zero."]}
 },
 {
 "q": "What is -5 in 4-bit 2's complement?",
@@ -33,7 +35,8 @@
 ],
 "answer": 1,
 "explanation": "5 is 0101. Flip it to get 1010, then add 1 to get 1011. The pattern 1010 is only the 1's complement.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Flip every bit, then add 1.","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):"],"notes":["EXAMPLE: FIND -5 IN 4 BITS","⚙ Step 1: write +5 = 0101","⚙ Step 2: flip the bits = 1010 (this is the 1's complement)","⚙ Step 3: add 1 = 1011 (this is the 2's complement)","⚙ Answer: -5 = 1011"]}
 },
 {
 "q": "What is the range of values that 8-bit 2's complement can represent?",
@@ -45,7 +48,8 @@
 ],
 "answer": 3,
 "explanation": "The range is $-2^{n-1}$ to $+(2^{n-1} - 1)$. When n is 8, that is -128 to +127.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RANGE","★ With n bits: $-2^{n-1}$ to $2^{n-1} - 1$","⚙ 4 bits: -8 to +7. 8 bits: -128 to +127. 16 bits: -32,768 to +32,767.","⚙ There is one more negative than positive. In 4 bits, 1000 is -8 and has no positive partner."],"notes":["RANGE OF VALUES (VERY COMMON EXAM QUESTION)","★ With n bits, 2's complement represents $-2^{n-1}$ to +$(2^{n-1} - 1)$.","⚙ 4 bits: -8 to +7","⚙ 8 bits: -128 to +127","⚙ 16 bits: -32,768 to +32,767","⚙ Added example: 5 bits: $-2^{4} = -16$ to +$(2^{4} - 1) = +15$"]}
 },
 {
 "q": "What is the decimal value of the 8-bit 2's complement number 11111000?",
@@ -57,7 +61,8 @@
 ],
 "answer": 0,
 "explanation": "The MSB is 1, so it is negative. Flip to get 00000111, then add 1 to get 00001000, which is 8. So the value is -8.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RANGE","★ With n bits: $-2^{n-1}$ to $2^{n-1} - 1$","⚙ 4 bits: -8 to +7. 8 bits: -128 to +127. 16 bits: -32,768 to +32,767.","⚙ There is one more negative than positive. In 4 bits, 1000 is -8 and has no positive partner."],"notes":["QUICK SELF-TEST","⚙ +6 = 0110, flip = 1001, add 1 = 1010.","★ Answer: 1010","Q: What decimal number is 11101100 in 8-bit 2's complement?","⚙ MSB is 1, so it is negative. Flip = 00010011, add 1 = 00010100 = 20.","★ Answer: -20"]}
 },
 {
 "q": "Using the shortcut (copy bits from the right up to and including the first 1, then flip the rest), what is the 2's complement of 0110100?",
@@ -69,7 +74,8 @@
 ],
 "answer": 2,
 "explanation": "From the right, copy 100, then flip the remaining bits 0110 to 1001, giving 1001100. The pattern 1001011 is only the 1's complement.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["READING A 2'S COMPLEMENT NUMBER","★ MSB 0: positive, read it normally. MSB 1: negative, take the 2's complement again and put a minus sign in front.","⚙ 1110: flip to 0001, add 1 to get 0010 (2), so 1110 is -2.","★ Shortcut: from the right, copy up to and including the first 1, then flip every bit to its left."],"notes":["SHORTCUT FOR FINDING THE 2'S COMPLEMENT","★ Starting from the right, copy the bits up to and including the first 1, then flip all the bits to the left of it.","⚙ Why: from the right, copy 1 0 0 (the first 1 and the zeros before it). The remaining bits 0110 become 1001. Together: 1001100.","⚙ Added example: find -5 in 4 bits with the shortcut. 0101: copy the first 1 from the right, which is the last bit. Flip the rest, 010 becomes 101. Answer: 1011 ✓"]}
 },
 {
 "q": "Which statement about 4-bit 2's complement is NOT true?",
@@ -81,7 +87,8 @@
 ],
 "answer": 3,
 "explanation": "The range -8 to +7 is asymmetric, with one more negative value than positive values.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RANGE","★ With n bits: $-2^{n-1}$ to $2^{n-1} - 1$","⚙ 4 bits: -8 to +7. 8 bits: -128 to +127. 16 bits: -32,768 to +32,767.","⚙ There is one more negative than positive. In 4 bits, 1000 is -8 and has no positive partner."],"notes":["RANGE OF VALUES (VERY COMMON EXAM QUESTION)","⚙ 16 bits: -32,768 to +32,767","⚙ Added example: 5 bits: $-2^{4} = -16$ to +$(2^{4} - 1) = +15$","Using one bit for the sign means you lose the \"all positive\" range (4 bits unsigned would be 0 to 15), but you gain negatives.","The range is also asymmetric: there is one more negative number than positive.","⚙ Added example: in 4 bits, the pattern 1000 is -8. Its flip is 0111, add 1 gives 1000 again, so -8 has no positive partner in 4 bits."]}
 },
 {
 "q": "What is the 1's complement of the 8-bit number 00101101?",
@@ -93,7 +100,8 @@
 ],
 "answer": 0,
 "explanation": "Flipping every bit of 00101101 gives 11010010. Adding 1 would give the 2's complement, 11010011.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ Don't forget to add 1. Flipping alone is the 1's complement.","⚙ Drop the final carry in 2's complement addition.","⚙ Always state the number of bits. -5 is 1011 in 4 bits but 11111011 in 8 bits.","⚙ Overflow: in 4 bits, 7 + 1 gives 1000, which reads as -8."],"notes":["COMMON MISTAKES","Do not forget the \"add 1\" step. Flipping alone gives the 1's complement.","Do not keep the carry out of the leftmost bit in 2's complement addition.","Do not forget that the range has one more negative number than positive."]}
 },
 {
 "q": "Finding -0 in 4-bit 2's complement gives 0000 -> flip -> 1111 -> add 1 -> 10000. Why does this leave only one zero?",
@@ -105,7 +113,8 @@
 ],
 "answer": 2,
 "explanation": "Discarding the carry out of the leftmost bit leaves 0000, the same pattern as +0.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Flip every bit, then add 1.","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):","⚙ 0101 + 1101 = 1 0010"],"notes":["EXAMPLE: THE ZERO PROBLEM IS SOLVED","The carry out of the leftmost bit is discarded, leaving 0000.","So there is only one zero."]}
 },
 {
 "q": "Which representation needs an extra 'end-around carry' step for addition to work?",
@@ -117,7 +126,8 @@
 ],
 "answer": 3,
 "explanation": "In the comparison table, 1's complement addition works only with the end-around carry step.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["1'S COMPLEMENT","★ Flip every bit (0 becomes 1, 1 becomes 0).","⚙ +5 is 0101, so -5 is 1010.","★ Addition needs an end-around carry: add the carry out back at the right.","⚙ 5 + (-3), with -3 as 1100:","⚙ 0101 + 1100 = 1 0001"],"notes":["1'S COMPLEMENT","⚙ Example (4 bits): +5 = 0101","⚙ Flip all bits: -5 = 1010","Why it is better: addition mostly works, with an extra \"end-around carry\" step.","⚙ Added example: 5 + (-3) in 1's complement. +3 = 0011, so -3 = 1100.","⚙ 0101 + 1100 = 1 0001. There is a carry out of the leftmost bit."]}
 },
 {
 "q": "In 4-bit signed magnitude, +6 is 0110. What is -6?",
@@ -129,7 +139,8 @@
 ],
 "answer": 0,
 "explanation": "Signed magnitude negates by flipping only the sign bit, so 0110 becomes 1110. The patterns 1001 and 1010 are the 1's and 2's complement forms.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SIGNED MAGNITUDE","★ The leftmost bit (MSB) is the sign: 0 positive, 1 negative. The other bits are the size.","⚙ In 4 bits, +3 is 0011 and -3 is 1011.","⚙ Why it fails, 3 + (-3):","⚙ 0011 + 1011 = 1110","⚙ That reads as -6, not 0."],"notes":["SIGNED MAGNITUDE (THE FIRST ATTEMPT)","Why it fails: try 3 - 3, which is 3 + (-3), by plain binary addition.","⚙ 0011 (+3) + 1011 (-3) = 1110","⚙ 1110 in signed magnitude means sign 1 (negative) and size 110 = 6, so the result is -6.","The answer should be 0, but we get garbage.","The hardware would need special rules for signs, which is complicated and slow."]}
 },
 {
 "q": "What is -5 in 8-bit 2's complement?",
@@ -141,7 +152,8 @@
 ],
 "answer": 2,
 "explanation": "5 is 00000101. Flip it to 11111010, then add 1 to get 11111011. Answers depend on the number of bits used.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ Don't forget to add 1. Flipping alone is the 1's complement.","⚙ Drop the final carry in 2's complement addition.","⚙ Always state the number of bits. -5 is 1011 in 4 bits but 11111011 in 8 bits.","⚙ Overflow: in 4 bits, 7 + 1 gives 1000, which reads as -8."],"notes":["BITS MATTER","⚙ Added example: -5 in 8 bits: +5 = 00000101, flip = 11111010, add 1 = 11111011.","The same number needs more bits when the word is longer. 1011 (4 bits) and 11111011 (8 bits) both mean -5.","⚙ Added example: overflow. In 4 bits, 7 + 1 = 0111 + 0001 = 1000, which reads as -8. The true answer, +8, does not fit in 4 bits."]}
 },
 {
 "q": "Which of the following is NOT one of the reasons 2's complement is the standard today?",
@@ -153,7 +165,8 @@
 ],
 "answer": 3,
 "explanation": "2's complement removes the need for a separate subtractor, because subtraction is done as addition of the 2's complement.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):","⚙ 0101 + 1101 = 1 0010","⚙ Drop the carry: 0010, which is +2.","★ The computer needs only an adder, no separate subtractor circuit."],"notes":["EXAMPLE: 5 - 3 USING 2'S COMPLEMENT","⚙ Step 3: find -3. +3 = 0011, flip = 1100, add 1 = 1101","⚙ Step 4: add 0101 + 1101 = 1 0010","⚙ Step 5: discard the carry out of the leftmost bit, leaving 0010","⚙ Answer: 0010 = +2 ✓","The computer needs only an adder, with no separate subtractor circuit. That is why every modern computer uses 2's complement."]}
 },
 {
 "q": "What is 3 - 5 in 4-bit 2's complement, computed as 0011 + (2's complement of 0101)?",
@@ -165,7 +178,8 @@
 ],
 "answer": 1,
 "explanation": "In 4 bits, -5 is 1011. The sum has no carry out:\n$0011 + 1011 = 1110$\n1110 reads as -2, which is correct.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):","⚙ 0101 + 1101 = 1 0010"],"notes":["EXAMPLE: READ 1110 (4 BITS)","⚙ Step 1: the MSB is 1, so it is negative.","⚙ Step 2: flip 1110 = 0001","⚙ Step 3: add 1 = 0010 = 2","⚙ Answer: 1110 = -2","⚙ Added example: read 1101 (4 bits). MSB is 1. Flip = 0010, add 1 = 0011 = 3. So 1101 = -3 ✓"],"fixed":true}
 },
 {
 "q": "Why does 2's complement need only an adder to perform subtraction?",
@@ -177,7 +191,8 @@
 ],
 "answer": 1,
 "explanation": "Subtraction becomes addition of the negated number, so the same adder circuit handles both operations.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):","⚙ 0101 + 1101 = 1 0010","⚙ Drop the carry: 0010, which is +2.","★ The computer needs only an adder, no separate subtractor circuit."],"notes":["EXAMPLE: 5 - 3 USING 2'S COMPLEMENT","⚙ Step 3: find -3. +3 = 0011, flip = 1100, add 1 = 1101","⚙ Step 4: add 0101 + 1101 = 1 0010","⚙ Step 5: discard the carry out of the leftmost bit, leaving 0010","⚙ Answer: 0010 = +2 ✓","The computer needs only an adder, with no separate subtractor circuit. That is why every modern computer uses 2's complement."]}
 },
 {
 "q": "A student finds -6 in 4-bit 2's complement by flipping 0110 and writes 1001. What went wrong and what is the correct answer?",
@@ -189,7 +204,8 @@
 ],
 "answer": 1,
 "explanation": "Flipping bits gives only the 1's complement. Adding 1 gives 1010, which is the 2's complement and equals -6.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Flip every bit, then add 1.","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):"],"notes":["EXAMPLE: FIND -5 IN 4 BITS","⚙ Step 1: write +5 = 0101","⚙ Step 2: flip the bits = 1010 (this is the 1's complement)","⚙ Step 3: add 1 = 1011 (this is the 2's complement)","⚙ Answer: -5 = 1011"]}
 },
 {
 "q": "What does the 4-bit 2's complement pattern 1000 represent?",
@@ -201,7 +217,8 @@
 ],
 "answer": 0,
 "explanation": "The MSB is 1, so flip 1000 to 0111 and add 1 to get 1000, which is 8. The value is -8, the most negative 4-bit number.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RANGE","★ With n bits: $-2^{n-1}$ to $2^{n-1} - 1$","⚙ 4 bits: -8 to +7. 8 bits: -128 to +127. 16 bits: -32,768 to +32,767."],"notes":["RANGE OF VALUES (VERY COMMON EXAM QUESTION)","★ With n bits, 2's complement represents $-2^{n-1}$ to +$(2^{n-1} - 1)$.","⚙ 4 bits: -8 to +7","⚙ 8 bits: -128 to +127","⚙ 16 bits: -32,768 to +32,767","⚙ Added example: 5 bits: $-2^{4} = -16$ to +$(2^{4} - 1) = +15$"]}
 },
 {
 "q": "Which choice correctly matches each method with how it negates a number?",
@@ -213,7 +230,8 @@
 ],
 "answer": 0,
 "explanation": "The comparison table lists these rules: flip sign bit, flip all bits, and flip all bits then add 1.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THE THREE METHODS","⚙ Signed magnitude: flip the sign bit. 2 zeros. Addition doesn't work simply.","⚙ 1's complement: flip all bits. 2 zeros. Needs an end-around carry.","⚙ 2's complement: flip all bits and add 1. 1 zero. Simple addition."],"notes":["QUICK COMPARISON OF THE THREE METHODS","★ Signed magnitude: negate by flipping the sign bit. It has 2 zeros. Addition does not work simply. It is rarely used.","★ 1's complement: negate by flipping all bits. It has 2 zeros. Addition needs an end-around carry. It is not used today.","★ 2's complement: negate by flipping all bits and adding 1. It has 1 zero. Addition works simply. It is used today."]}
 },
 {
 "q": "What is the decimal value of the 4-bit 2's complement number 1100?",
@@ -225,7 +243,8 @@
 ],
 "answer": 3,
 "explanation": "The MSB is 1, so flip 1100 to 0011 and add 1 to get 0100, which is 4. The value is -4.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Flip every bit, then add 1.","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):"],"notes":["EXAMPLE: READ 1110 (4 BITS)","⚙ Step 1: the MSB is 1, so it is negative.","⚙ Step 2: flip 1110 = 0001","⚙ Step 3: add 1 = 0010 = 2","⚙ Answer: 1110 = -2","⚙ Added example: read 1101 (4 bits). MSB is 1. Flip = 0010, add 1 = 0011 = 3. So 1101 = -3 ✓"]}
 },
 {
 "q": "How does 4-bit 2's complement compare with 4-bit unsigned binary?",
@@ -237,7 +256,8 @@
 ],
 "answer": 0,
 "explanation": "Using the MSB for sign gives up the 'all positive' range of 0 to 15 and gains negatives, but the number of patterns stays at 16.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RANGE","★ With n bits: $-2^{n-1}$ to $2^{n-1} - 1$","⚙ 4 bits: -8 to +7. 8 bits: -128 to +127. 16 bits: -32,768 to +32,767.","⚙ There is one more negative than positive. In 4 bits, 1000 is -8 and has no positive partner."],"notes":["RANGE OF VALUES (VERY COMMON EXAM QUESTION)","⚙ 16 bits: -32,768 to +32,767","⚙ Added example: 5 bits: $-2^{4} = -16$ to +$(2^{4} - 1) = +15$","Using one bit for the sign means you lose the \"all positive\" range (4 bits unsigned would be 0 to 15), but you gain negatives.","The range is also asymmetric: there is one more negative number than positive.","⚙ Added example: in 4 bits, the pattern 1000 is -8. Its flip is 0111, add 1 gives 1000 again, so -8 has no positive partner in 4 bits."]}
 },
 {
 "q": "Compute 7 - 4 in 4-bit 2's complement as 0111 + (2's complement of 0100). What is the final 4-bit result?",
@@ -249,7 +269,8 @@
 ],
 "answer": 1,
 "explanation": "-4 is 1100 (0100 flips to 1011, plus 1 gives 1100). Add, then discard the carry:\n$0111 + 1100 = 10011$\nThat leaves 0011, which is +3.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["SIGNED MAGNITUDE","★ The leftmost bit (MSB) is the sign: 0 positive, 1 negative. The other bits are the size.","⚙ In 4 bits, +3 is 0011 and -3 is 1011.","⚙ Why it fails, 3 + (-3):","⚙ 0011 + 1011 = 1110","⚙ That reads as -6, not 0."],"notes":["EXAMPLE: 5 - 3 USING 2'S COMPLEMENT","⚙ Step 1: 5 - 3 = 5 + (-3)","⚙ Step 2: +5 = 0101","⚙ Step 3: find -3. +3 = 0011, flip = 1100, add 1 = 1101","⚙ Step 4: add 0101 + 1101 = 1 0010","⚙ Step 5: discard the carry out of the leftmost bit, leaving 0010"]}
 },
 {
 "q": "Why does the exam advice say to always state the number of bits?",
@@ -261,7 +282,8 @@
 ],
 "answer": 2,
 "explanation": "The same value is written with different patterns at different widths, and the range changes with n.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ Don't forget to add 1. Flipping alone is the 1's complement.","⚙ Drop the final carry in 2's complement addition.","⚙ Always state the number of bits. -5 is 1011 in 4 bits but 11111011 in 8 bits.","⚙ Overflow: in 4 bits, 7 + 1 gives 1000, which reads as -8."],"notes":["EXAM TIPS","Always state the number of bits. Answers depend on it (0101 vs 00000101).","Discard the final carry in 2's complement addition.","Memorize the range formula and the 2's complement steps.","Check your work: a number plus its negative should equal 0.","Know the three reasons 2's complement wins: one zero, simple addition and subtraction, and no extra hardware."]}
 },
 {
 "q": "Which check best confirms that 1101 is -3 in 4-bit 2's complement?",
@@ -273,7 +295,8 @@
 ],
 "answer": 3,
 "explanation": "A number plus its negative should equal 0. The 4-bit sum is 10000, and discarding the carry leaves 0000.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Flip every bit, then add 1.","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):"],"notes":["EXAMPLE: THE ZERO PROBLEM IS SOLVED","Find -0 in 4 bits:","⚙ 0000 → flip → 1111 → add 1 → 1 0000","The carry out of the leftmost bit is discarded, leaving 0000.","So there is only one zero."]}
 },
 {
 "q": "What happens if you take the 2's complement of the 4-bit number 0110 and then take the 2's complement of the result?",
@@ -285,7 +308,8 @@
 ],
 "answer": 0,
 "explanation": "0110 becomes 1010 (-6), and negating that gives flip 0101, plus 1 equals 0110. Negating twice returns the original number.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Flip every bit, then add 1.","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):"],"notes":["QUICK SELF-TEST","Q: Find -6 in 4 bits.","⚙ +6 = 0110, flip = 1001, add 1 = 1010.","★ Answer: 1010","Q: What decimal number is 11101100 in 8-bit 2's complement?","⚙ MSB is 1, so it is negative. Flip = 00010011, add 1 = 00010100 = 20."]}
 },
 {
 "q": "What is -7 in 4-bit 1's complement?",
@@ -297,7 +321,8 @@
 ],
 "answer": 2,
 "explanation": "+7 is 0111, and flipping every bit gives 1000. The pattern 1001 would be the 2's complement.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["WATCH OUT","⚙ Don't forget to add 1. Flipping alone is the 1's complement.","⚙ Drop the final carry in 2's complement addition.","⚙ Always state the number of bits. -5 is 1011 in 4 bits but 11111011 in 8 bits.","⚙ Overflow: in 4 bits, 7 + 1 gives 1000, which reads as -8."],"notes":["RANGE OF VALUES (VERY COMMON EXAM QUESTION)","⚙ 16 bits: -32,768 to +32,767","⚙ Added example: 5 bits: $-2^{4} = -16$ to +$(2^{4} - 1) = +15$","Using one bit for the sign means you lose the \"all positive\" range (4 bits unsigned would be 0 to 15), but you gain negatives.","The range is also asymmetric: there is one more negative number than positive.","⚙ Added example: in 4 bits, the pattern 1000 is -8. Its flip is 0111, add 1 gives 1000 again, so -8 has no positive partner in 4 bits."]}
 },
 {
 "q": "In 8-bit 2's complement, how many nonzero positive values and how many negative values are there?",
@@ -309,7 +334,8 @@
 ],
 "answer": 1,
 "explanation": "The range -128 to +127 has 127 values from +1 to +127, one zero, and 128 negative values. This is the asymmetry of 2's complement.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["RANGE","★ With n bits: $-2^{n-1}$ to $2^{n-1} - 1$","⚙ 4 bits: -8 to +7. 8 bits: -128 to +127. 16 bits: -32,768 to +32,767.","⚙ There is one more negative than positive. In 4 bits, 1000 is -8 and has no positive partner."],"notes":["RANGE OF VALUES (VERY COMMON EXAM QUESTION)","★ With n bits, 2's complement represents $-2^{n-1}$ to +$(2^{n-1} - 1)$.","⚙ 4 bits: -8 to +7","⚙ 8 bits: -128 to +127","⚙ 16 bits: -32,768 to +32,767","⚙ Added example: 5 bits: $-2^{4} = -16$ to +$(2^{4} - 1) = +15$"]}
 },
 {
 "q": "A student says 1111 is the largest 4-bit 2's complement number because all its bits are 1. Which statement is correct?",
@@ -321,7 +347,8 @@
 ],
 "answer": 2,
 "explanation": "1111 has MSB 1, so flip to 0000 and add 1 to get 1, meaning -1. The largest value is 0111 = +7.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Flip every bit, then add 1.","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):"],"notes":["EXAMPLE: THE ZERO PROBLEM IS SOLVED","Find -0 in 4 bits:","⚙ 0000 → flip → 1111 → add 1 → 1 0000","The carry out of the leftmost bit is discarded, leaving 0000.","So there is only one zero."]}
 },
 {
 "q": "Which flaw of 1's complement is directly fixed by adding 1 in 2's complement?",
@@ -333,7 +360,8 @@
 ],
 "answer": 3,
 "explanation": "In 2's complement, 1111 plus 1 gives 10000 and the carry is discarded, leaving 0000. There is only one zero.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["2'S COMPLEMENT (USED TODAY)","★ Flip every bit, then add 1.","⚙ -5 in 4 bits: 0101, flip to 1010, add 1 to get 1011.","⚙ -0: 0000, flip to 1111, add 1 to get 1 0000. Drop the carry and it's 0000 again, so there is only one zero.","★ Subtraction is adding the 2's complement. Discard the carry out of the leftmost bit.","⚙ 5 - 3 becomes 5 + (-3):"],"notes":["EXAMPLE: THE ZERO PROBLEM IS SOLVED","Find -0 in 4 bits:","⚙ 0000 → flip → 1111 → add 1 → 1 0000","The carry out of the leftmost bit is discarded, leaving 0000.","So there is only one zero."]}
 },
 {
 "q": "Which statement about 1's complement is NOT true?",
@@ -345,7 +373,8 @@
 ],
 "answer": 1,
 "explanation": "Modern computers use 2's complement. The comparison table says 1's complement is not used today.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["THE THREE METHODS","⚙ Signed magnitude: flip the sign bit. 2 zeros. Addition doesn't work simply.","⚙ 1's complement: flip all bits. 2 zeros. Needs an end-around carry.","⚙ 2's complement: flip all bits and add 1. 1 zero. Simple addition."],"notes":["QUICK COMPARISON OF THE THREE METHODS","★ Signed magnitude: negate by flipping the sign bit. It has 2 zeros. Addition does not work simply. It is rarely used.","★ 1's complement: negate by flipping all bits. It has 2 zeros. Addition needs an end-around carry. It is not used today.","★ 2's complement: negate by flipping all bits and adding 1. It has 1 zero. Addition works simply. It is used today."]}
 },
 {
 "q": "A student reads 8-bit 11110110 as follows. Which reading is correct?",
@@ -357,6 +386,7 @@
 ],
 "answer": 1,
 "explanation": "For a negative 2's complement number, apply the 2's complement again: flip then add 1 gives 00001010, which is 10. So the value is -10.",
-"source": "notes"
+"source": "notes",
+"hint": {"exam":["READING A 2'S COMPLEMENT NUMBER","★ MSB 0: positive, read it normally. MSB 1: negative, take the 2's complement again and put a minus sign in front.","⚙ 1110: flip to 0001, add 1 to get 0010 (2), so 1110 is -2.","★ Shortcut: from the right, copy up to and including the first 1, then flip every bit to its left.","⚙ 0110100 becomes 1001100."],"notes":["READING A 2'S COMPLEMENT NUMBER","★ MSB = 0: the number is positive. Read it normally.","★ MSB = 1: the number is negative. To find its value, apply the 2's complement again and put a minus sign in front."]}
 }
 ]
