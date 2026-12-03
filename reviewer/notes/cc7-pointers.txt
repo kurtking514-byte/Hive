@@ -84,13 +84,67 @@ HOW TO WRITE THE ESSAY
 ⚙ End with one or two sentences on why it matters to users.
 EASIER: Define, explain, give examples, conclude. Examples earn the most points.
 
-LIKELY ESSAY TOPICS
-⚙ UI vs UX: define both, say UI is part of UX, then use one app (a bottom navigation bar or a signup form) to show a UI decision and a UX decision.
-⚙ Learnability, flexibility, robustness: define each, name its factors, give one example per factor (slider dots, floppy icon, spell checker, progress bar, undo).
-⚙ How to measure an app's UX: performance metrics (task success, time on task, errors), self-reports (Likert scale, SUS), behavior (eye tracking), and how to avoid bias (anonymous surveys, separate data collector).
-⚙ Types of testing: define functional, usability, performance, accessibility, and regression testing, then explain why testing matters (quality, user experience, cost, risk).
-⚙ Types of maintenance: define corrective, perfective, adaptive, and preventive, each with an example (fixing a crash, adding dark mode, updating for a new Android version, cleaning old code).
-⚙ QA vs QC, TQM, or Six Sigma: define, compare, and walk through DMAIC with a simple problem (slow app login).
+ESSAY TOPIC 1: UI VS UX
+★ UI: the look, feel, presentation, and interactivity of the system. Its goal is intuitive use.
+★ UX: how the user interacts with the system, like reaching pages, moving between them, and using it without help. Its goal is a pleasant experience.
+⚙ UI is a part of UX. UI is the graphic design side; UX is the system analysis side.
+⚙ Bottom navigation, UX decisions: find the most used actions, make them easy to reach, and make sure they can't be pressed by accident.
+⚙ Bottom navigation, UI decisions: icons that represent each action with text labels (Home, History, Profile), small but still big enough to tap.
+⚙ Signup form, UX decisions: one-line textboxes for short answers, sample answers, and steps arranged from top to bottom.
+⚙ Signup form, UI decisions: textboxes of equal width, each label on the left, and a blue "Save" button.
+EASIER: UX decides what the user needs and where it goes. UI decides how it looks.
+
+ESSAY TOPIC 2: LEARNABILITY, FLEXIBILITY, ROBUSTNESS
+★ Learnability: how easily new users can start using the system well.
+⚙ Predictability: the user can tell what can be done next. Example: dots on an image slider show how many items there are.
+⚙ Synthesizability: the user can see what past actions changed. Example: pasted files are highlighted in the new folder.
+⚙ Familiarity: real-world knowledge carries over. Example: the floppy disk save icon.
+⚙ Generalizability: what you know from one app works in a similar app. Example: Enter opens the chat in most online games.
+⚙ Consistency: the same terms, layout, and behavior everywhere. Example: Facebook's navigation on mobile and desktop.
+★ Flexibility: the many ways the user and the system exchange information.
+⚙ Multithreading: more than one task at a time. Example: a Discord call while gaming.
+⚙ Task migratability: tasks pass between the user and the system. Example: a spell checker suggests, and the user decides.
+⚙ Task substitutivity: equal inputs can replace each other. Example: typing line coordinates or drawing the line.
+⚙ Customizability: the user or the system can change the interface. Example: themes and font size.
+★ Robustness: the support that lets users reach their goals on their own.
+⚙ Observability: the screen shows what the system is doing inside. Example: a progress bar.
+⚙ Recoverability: the user can fix an error and still reach the goal. Example: the undo button.
+⚙ Responsiveness: how fast the system answers. Example: touch animations.
+
+ESSAY TOPIC 3: MEASURING AN APP'S UX
+★ Usability: how well a specific user in a specific context can use the product to reach a goal. It is measured with metrics throughout development.
+⚙ Performance metrics: task success (did they finish), time on task (how long it took), and errors (wrong actions). They show how big an issue is and how many users will meet it.
+⚙ Self-reported metrics: the user's own view. A Likert scale asks how much they agree with a statement; the SUS is 10 questions answered from 1 to 5.
+⚙ Non-verbal behavior: what users do, not what they say. Eye tracking and scan paths show where they look on the screen.
+⚙ Avoiding bias: make surveys anonymous, and have someone other than the test monitor collect the data, so the observer-expectancy effect doesn't sway the results.
+
+ESSAY TOPIC 4: TYPES OF TESTING
+⚙ Functional testing: each feature works as intended. Example: clicking "Save" really saves the file.
+⚙ Usability testing: how easy and intuitive the interface is, tested with users and a moderator.
+⚙ Performance testing: how the app runs under load and stress, to find bottlenecks.
+⚙ Accessibility testing: people with disabilities can use it, checked against WCAG.
+⚙ Regression testing: new changes don't break features that already worked.
+⚙ Why testing matters: quality (it meets the requirements), user experience (it is easy to use), cost (early fixes are cheaper), and risk (fewer failures after release).
+
+ESSAY TOPIC 5: TYPES OF MAINTENANCE
+★ Software maintenance: changing software after release to fix faults, improve performance, or adapt to change.
+⚙ Corrective: fixes bugs after they are reported. Example: fixing a crash when users upload photos.
+⚙ Perfective: improves features based on user feedback. Example: adding dark mode because users asked.
+⚙ Adaptive: adjusts the software to a new environment or technology. Example: updating the app for a new Android version.
+⚙ Preventive: stops problems before they happen. Example: cleaning up old code so it won't fail later.
+EASIER: Corrective fixes, perfective improves, adaptive adjusts, preventive prevents.
+
+ESSAY TOPIC 6: QA VS QC, TQM, AND SIX SIGMA
+⚙ QA: checks the process, to prevent defects. QC: tests and inspects the finished product, to find defects.
+⚙ TQM: the whole organization improves quality continuously, with every employee involved.
+⚙ Six Sigma: a data-driven method that cuts defects down to 3.4 per million.
+⚙ Compared: QA and QC look after one product's process and output; TQM covers the whole organization; Six Sigma uses numbers to cut defects step by step.
+Added example: DMAIC on a slow app login.
+⚙ Define: users say logging in takes too long, so the goal is a faster login.
+⚙ Measure: time the login for many users and get the average.
+⚙ Analyze: find what slows it down, such as a slow server check.
+⚙ Improve: fix that cause, then test that the login is faster.
+⚙ Control: keep timing the login so it stays fast.
 
 SELF-TEST
 Q: Which is part of the other, UI or UX?
