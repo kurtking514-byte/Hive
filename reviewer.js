@@ -279,6 +279,17 @@ function kind(t, i) {
   if (/^\d+\.\s/.test(t) && t.length <= 70 && !/[.:;]$/.test(t)) return 'h';
   return 'p';
 }
+function lineHtml(t, k) {
+  if (k === 'h') return `<h3 class="n-h">${txt(t, false)}</h3>`;
+  if (k === 'def') return `<p class="n-def">${txt(t.replace(/^★\s*/, ''), 'own')}</p>`;
+  if (k === 'prac') {
+    /* spaces after "⚙ " are code indentation (Python blocks, nested tags), so keep them visible */
+    const ind = (t.match(/^⚙ ( +)/) || ['', ''])[1].length;
+    return `<p class="n-prac">${ind ? `<span class="ind" style="width:${ind / 2}em"></span>` : ''}${txt(t.replace(/^⚙\s*/, ''), 'own')}</p>`;
+  }
+  if (k === 'easy') return `<p class="n-easy"><b>Easier:</b> ${txt(t.replace(/^EASIER:\s*/i, ''), 'own')}</p>`;
+  return `<p>${txt(t, 'own')}</p>`;
+}
 function notesHtml(text, lesson) {
   let h = '', lastSp = true;
   text.replace(/\r\n?/g, '\n').split('\n').forEach((raw, i) => {
@@ -286,15 +297,7 @@ function notesHtml(text, lesson) {
     if (k === 'skip') return;
     if (k === 'sp') { if (!lastSp) h += '<div class="sp"></div>'; lastSp = true; return; }
     lastSp = false;
-    if (k === 'h') h += `<h3 class="n-h">${txt(t, false)}</h3>`;
-    else if (k === 'def') h += `<p class="n-def">${txt(t.replace(/^★\s*/, ''), 'own')}</p>`;
-    else if (k === 'prac') {
-      /* spaces after "⚙ " are code indentation (Python blocks, nested tags), so keep them visible */
-      const ind = (t.match(/^⚙ ( +)/) || ['', ''])[1].length;
-      h += `<p class="n-prac">${ind ? `<span class="ind" style="width:${ind / 2}em"></span>` : ''}${txt(t.replace(/^⚙\s*/, ''), 'own')}</p>`;
-    }
-    else if (k === 'easy') h += `<p class="n-easy"><b>Easier:</b> ${txt(t.replace(/^EASIER:\s*/i, ''), 'own')}</p>`;
-    else h += `<p>${txt(t, 'own')}</p>`;
+    h += lineHtml(t, k);
   });
   return `<article class="notes">${h}</article>` +
     (lesson.quiz ? `<a class="primary hand doodle btn-block" href="#/s/${encodeURIComponent(lesson.subject)}/${encodeURIComponent(lesson.id)}/quiz">Take the quiz</a>` : '');
@@ -531,6 +534,7 @@ function renderQuiz(qs, lesson, fresh) {
     <div class="bar"><i style="width:${q.at / qs.length * 100}%"></i></div>
     <p class="q-text">${rich(item.q, 'own')}</p>
     ${item.code ? codeBlock(item.code) : ''}
+    ${item.hint && !answered ? hintButton(q.hint) + `<div id="qHint">${q.hint ? hintHtml(item.hint) : ''}</div>` : ''}
     <div class="opts">${q.perm.map((i, pos) => {
       const o = item.options[i], cls = !answered ? '' : i === item.answer ? ' right' : i === q.picked ? ' wrong' : ' dim';
       return `<button type="button" class="opt${cls}" data-opt="${i}" ${answered ? 'disabled' : ''}><span class="opt-l">${'ABCDEF'[pos]}</span><span>${rich(o, 'own')}</span></button>`;
@@ -541,6 +545,14 @@ function renderQuiz(qs, lesson, fresh) {
   renderMath(box);
   if (answered) box.querySelector('[data-q=next]').focus({ preventScroll: true });
 }
+/* Hint: the part of the For Exam notes and the full notes that covers this question, drawn like the
+   Notes tab (saved in the question as "hint" by tools/hints.js). It's free: opening it costs nothing. */
+const hintButton = open => `<button type="button" class="q-hint-btn" data-q="hint" aria-expanded="${!!open}" aria-controls="qHint">${open ? 'Hide hint' : 'Show hint'}</button>`;
+function hintHtml(hint) {
+  const part = (label, lines) => lines && lines.length ? `<div class="q-hint-part"><p class="q-hint-l">${label}</p><div class="notes">${
+    lines.map((l, i) => { const t = l.trim(); return lineHtml(t, i ? kind(t, 1) : 'h'); }).join('')}</div></div>` : '';
+  return `<div class="q-hint">${part('For Exam', hint.exam)}${part('Notes', hint.notes)}</div>`;
+}
 $('#lessonBody').addEventListener('click', async e => {
   if (cur.tab !== 'quiz') return;
   const L = (await lessons()).find(l => l.id === cur.lesson); if (!L) return;
@@ -549,8 +561,17 @@ $('#lessonBody').addEventListener('click', async e => {
   if (opt && q && q.picked == null) {
     q.picked = +opt.dataset.opt;
     if (q.picked === qs[q.order[q.at]].answer) q.score++;
+  } else if (act === 'hint' && q && q.picked == null) {
+    /* only the hint changes, so the question and options stay exactly where they are */
+    q.hint = !q.hint; save();
+    const box = $('#qHint'), item = qs[q.order[q.at]];
+    box.innerHTML = q.hint ? hintHtml(item.hint) : '';
+    e.target.closest('[data-q]').outerHTML = hintButton(q.hint);
+    $('#lessonBody [data-q=hint]').focus({ preventScroll: true });
+    if (q.hint) renderMath(box);
+    return;
   } else if (act === 'next') {
-    q.at++; q.picked = null; q.perm = null;
+    q.at++; q.picked = null; q.perm = null; q.hint = false;
     if (q.at >= qs.length) {
       const pct = Math.round(q.score / qs.length * 100);
       st.best[L.id] = Math.max(st.best[L.id] ?? 0, pct);
