@@ -1,0 +1,64 @@
+HOW TO WRITE QUIZ TIPS (one per question, shown behind "Show hint" in Hive)
+
+Read first, for lesson <id>:
+- reviewer/quiz/<id>.json        the questions ("q", "code", "options", "answer" = index of the right option, "explanation")
+- reviewer/short/<id>.txt        the For Exam notes (may not exist)
+- reviewer/notes/<id>.txt        the full notes
+
+Write one tip for every question, in the same order as the quiz file.
+
+WHAT A TIP IS
+A tip is a nudge. It points the student at the idea, rule, step, or memory trick from the notes that leads to the
+right option, so they can work it out themselves. After reading it they should still have to think.
+
+RULES
+1. Short: one or two short sentences, at most 160 characters. Aim for 8 to 20 words.
+2. Never give the answer away:
+   - don't use the right option's key words unless the question already uses them
+   - don't copy or paraphrase any option, and don't name options by letter
+   - don't say which options are wrong
+   - never use the word "answer"
+   - no one-to-one synonym of the right option either: "the look" for Appearance, "weigh things up and decide"
+     for "make judgments", "overrule" for "override". If the tip maps straight onto one option, it's too much.
+     Point at something next to it instead: what it's contrasted with, the group it belongs to, or where it
+     sits in the lesson's order.
+   But every tip must still give one real clue from the notes. "Check it against the lecture" or "this comes
+   from the lesson's list" is too vague. Slide pictures with no caption ("shown with a kitten") are not clues.
+3. Calculations: give the method or the first step ("Write +5 in 8 bits, flip every bit, then add 1."), never the
+   result. Don't finish the work with the question's own numbers.
+4. Definitions and terms: give a clue that leads to the term without naming it: what it is contrasted with in the
+   notes, which group it belongs to, or the notes' own memory trick (EASIER lines are good sources).
+5. "Which is NOT / EXCEPT / FALSE / mismatched" questions: remind what the true items have in common or where they
+   come from ("The lecture's four kinds of constraints are all limits on what you can do with an object."), so the
+   odd one stands out. Don't name the odd one.
+6. Order / first / last questions: give the logic of the order ("You need the facts before you can teach others
+   or negotiate."), not the list.
+7. Only use facts from this lesson's notes. Don't add outside facts, dates, or examples.
+8. Plain, simple words for a first-year student. No filler: no "Remember that", "Think carefully", "Hint:",
+   "Great question", "Don't forget", "Key idea:". Don't start every tip the same way; vary them, and don't
+   reuse a stock phrase like "The true facts all ..." in many tips.
+   Don't talk about the notes' markers ("the EASIER line", "the ★ line"); just use what they say.
+9. Code: put code in `backticks`. Math: only if words can't say it, inline with $...$ like the notes
+   (for example $2^{n}$). No equation chains.
+
+GOOD
+Q: What is the first step of nonviolent action?
+   Tip: Before you can teach others or negotiate, you need the facts about the problem.
+Q: What is -5 in 8-bit 2's complement?
+   Tip: Write +5 in 8 bits, flip every bit, then add 1.
+Q: What does the behavioral level of emotion-based processing focus on?
+   Tip: The three levels go: how it looks, how it works when you use it, and what it says about you.
+
+BAD
+   Tip: The first step is information gathering.             (gives the answer)
+   Tip: It's not negotiation, because that comes later.      (rules out an option)
+   Tip: Remember the key concept from the lesson!            (filler, no help)
+
+HOW TO SAVE AND CHECK
+1. Write the tips as a JSON list of strings, one per question in quiz order, to a file of your own
+   (for example <scratch folder>/tips/<id>.json).
+2. node tools/hints.js tips <id> <that file>
+3. node tools/hints.js tipcheck <id>
+   Fix every tip it lists (rewrite it in your file, then run steps 2 and 3 again) until it says "all tips ok".
+   The checker is strict on purpose: if a key word is unavoidable, rephrase around it.
+Only change reviewer/quiz/<id>.json through these commands. Don't edit any other file.

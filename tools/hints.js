@@ -1,7 +1,7 @@
 /* Quiz hints: for each quiz question, find the part of the lesson's notes that covers it, from
    both the For Exam notes (reviewer/short/<id>.txt) and the full notes (reviewer/notes/<id>.txt),
-   and save it in the question as  "hint": {"exam": [heading, line, ...], "notes": [heading, line, ...]}.
-   The quiz shows it behind a "Show hint" button.
+   and save it in the question as  "hint": {"tip": "...", "exam": [heading, line, ...], "notes": [heading, line, ...]}.
+   The quiz shows the tip (a short written nudge) behind a "Show hint" button, and the notes behind "See notes".
 
    node tools/hints.js build [id ...]      add hints to questions that have none (all lessons if no id)
    node tools/hints.js build --redo [id]   replace the hints the script made before (hand-fixed ones stay)
@@ -9,13 +9,22 @@
    node tools/hints.js set <id> <question number> <exam|notes> "<words from a line>"
                                            point one hint at the line holding those words (marks it fixed)
    node tools/hints.js report [id ...]     list hints where another line of the notes fits better, to check by hand
+   node tools/hints.js tips <id> <file>    save written tips: the file is a JSON list, one tip per question in quiz order
+   node tools/hints.js tipcheck [id ...]   every question needs a tip that is short and doesn't give the answer away
+   node tools/hints.js tipcopy             give a question the tip of the same question in another lesson
+   How to write tips: tools/tip-rules.txt
 
    A hint you fix by hand: add "fixed": true inside it, so --redo and report leave it alone.
    The quiz files are edited in place as text, so their own formatting stays as it was. */
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', 'reviewer');
-const MAX_LINES = 5;   // a hint shows at most this many lines of a section, around the best one
+const MAX_LINES = 4;   // a hint shows at most this many lines of a section, around the best one
+/* sections that only list or drill things: fine as a hint when nothing else fits, but a rule line is better */
+const DRILL = /^(EXAMPLE|WATCH OUT|COMMON MISTAKES|SELF[- ]TEST|EXAM TIPS|TRY THIS|LECTURE PROBLEMS)/i;
+/* outline sections never make a hint */
+const OUTLINE = /^(LECTURE TOPICS|MODULE OVERVIEW|OBJECTIVES|LEARNING OBJECTIVES|WHAT THE EXAM HAS)/i;
+const isRule = l => /^\s*(★|EASIER:)/i.test(l);
 
 /* ---------- notes: the same line kinds as reviewer.js ---------- */
 const MATH = /\$([^\s$](?:[^$\n]*?[^\s$])?)\$(?!\d)/g;
@@ -93,16 +102,23 @@ function queryOf(item) {
   return q;
 }
 function matcher(secs) {
-  const lines = []; secs.forEach((s, si) => s.lines.forEach((l, li) => lines.push({ si, li, text: s.head + ' ' + l })));
+  const lines = [];
+  secs.forEach((s, si) => { if (!OUTLINE.test(s.head)) s.lines.forEach((l, li) => lines.push({ si, li, text: s.head + ' ' + l, rule: isRule(l) && !DRILL.test(s.head) })); });
   const byLine = bm25(lines.map(l => l.text)), bySec = bm25(secs.map(s => s.head + ' ' + s.lines.join(' ')));
   return item => {
     if (!lines.length) return null;
     const q = queryOf(item), ls = byLine(q), ss = bySec(q), top = Math.max(...ss) || 1;
-    let best = 0, score = -1;
+    /* the best line overall, and the best rule line (★ or Easier, not in an example or drill section);
+       the rule line wins unless it fits much worse, so the card explains instead of only showing an example */
+    let best = -1, score = -1, rule = -1, rscore = -1;
     lines.forEach((l, i) => {
       if (solves(item, l.text)) return;
-      const s = ls[i] + 0.25 * (ss[l.si] / top) * Math.max(...ls); if (s > score) { score = s; best = i; }
+      const s = ls[i] + 0.25 * (ss[l.si] / top) * Math.max(...ls);
+      if (s > score) { score = s; best = i; }
+      if (l.rule && s > rscore) { rscore = s; rule = i; }
     });
+    if (best < 0) return null;
+    if (rule >= 0 && rscore >= 0.4 * score) best = rule;
     return { hint: around(secs[lines[best].si], lines[best].li, item) };
   };
 }
@@ -192,6 +208,7 @@ function run(cmd, args) {
     const out = qs.map((it, n) => {
       if (cmd === 'build' && it.hint && (!redo || it.hint.fixed)) return null;
       const h = {};
+      if (it.hint?.tip) h.tip = it.hint.tip;   // a rebuild keeps the written tip
       for (const k of ['exam', 'notes']) { const r = m[k](it); if (r) h[k] = r.hint; }
       if (cmd === 'report') {
         /* weak: some other line of the same notes holds clearly more of the answer than the hint does */
@@ -239,7 +256,65 @@ function set(id, n, k, find) {
   throw new Error(`"${find}" is not in ${id} ${k}`);
 }
 
+/* ---------- tips: one short written nudge per question, shown before the notes ---------- */
+/* what's wrong with a tip, if anything: missing, too long, or it gives the answer away */
+const TIP_MAX = 160;
+function tipProblems(it) {
+  const tip = it.hint?.tip, out = [];
+  if (!tip || !String(tip).trim()) return ['no tip'];
+  if (tip.length > TIP_MAX) out.push(`too long (${tip.length} characters, max ${TIP_MAX})`);
+  if (/\b(answer|correct option|hint:)/i.test(tip)) out.push('talks about "the answer" instead of the idea');
+  const ans = it.options[it.answer], others = it.options.filter((_, i) => i !== it.answer);
+  /* the answer's own words: in the right option but not in the question or any wrong option */
+  const common = new Set(words(it.q + ' ' + others.join(' '))), have = new Set(words(tip));
+  const own = [...new Set(words(ans))].filter(w => !common.has(w));
+  if (own.length && own.filter(w => have.has(w)).length / own.length >= 0.6) out.push(`names the answer (${own.join(', ')})`);
+  const an = nums(ans), qn = new Set([...nums(it.q), ...nums(it.code)]);
+  if (an.length && an.some(n => !qn.has(n)) && an.every(n => nums(tip).includes(n))) out.push(`gives the answer's number (${an.join(', ')})`);
+  for (const o of it.options) if (o.length >= 8 && tip.toLowerCase().includes(o.toLowerCase().replace(/\.$/, ''))) out.push('copies an option word for word');
+  return out;
+}
+/* save tips from a JSON file: an array with one tip per question, in quiz order */
+function tipsIn(id, from) {
+  const file = path.join(ROOT, 'quiz', id + '.json'), qs = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const tips = JSON.parse(fs.readFileSync(from, 'utf8'));
+  if (!Array.isArray(tips) || tips.length !== qs.length) throw new Error(`${id}: need ${qs.length} tips, got ${Array.isArray(tips) ? tips.length : 'no list'}`);
+  writeHints(file, qs.map((it, i) => { const { tip, ...rest } = it.hint || {}; return { tip: String(tips[i] || '').trim(), ...rest }; }));
+  console.log(`${id}: ${tips.length} tips saved`);
+}
+/* the same question in two lessons (a BSIT copy of a BSCS lesson, a pointers lesson) shares its tip */
+function tipCopy() {
+  const key = it => it.q + '\n' + it.options[it.answer], known = new Map(), all = lessonIds().map(id => {
+    const file = path.join(ROOT, 'quiz', id + '.json');
+    return { id, file, qs: JSON.parse(fs.readFileSync(file, 'utf8')) };
+  });
+  all.forEach(l => l.qs.forEach(it => { if (it.hint?.tip && !known.has(key(it))) known.set(key(it), it.hint.tip); }));
+  let n = 0;
+  for (const l of all) {
+    const out = l.qs.map(it => {
+      if (it.hint?.tip || !known.has(key(it))) return null;
+      n++; const { tip, ...rest } = it.hint || {}; return { tip: known.get(key(it)), ...rest };
+    });
+    if (out.some(Boolean)) writeHints(l.file, out);
+  }
+  console.log(`tips copied: ${n}`);
+}
+function tipCheck(ids) {
+  let bad = 0;
+  for (const id of ids.length ? ids : lessonIds()) {
+    JSON.parse(fs.readFileSync(path.join(ROOT, 'quiz', id + '.json'), 'utf8')).forEach((it, n) => {
+      const p = tipProblems(it);
+      if (p.length) { bad++; console.log(`${id} #${n + 1}: ${p.join('; ')}\n  Q: ${it.q.slice(0, 120)}\n  A: ${it.options[it.answer].slice(0, 80)}\n  tip: ${it.hint?.tip || ''}`); }
+    });
+  }
+  console.log(bad ? `${bad} tip(s) to fix` : 'all tips ok');
+  process.exitCode = bad ? 1 : 0;
+}
+
 const [cmd, ...args] = process.argv.slice(2);
 if (cmd === 'set') set(args[0], +args[1], args[2], args[3]);
+else if (cmd === 'tips') tipsIn(args[0], args[1]);
+else if (cmd === 'tipcheck') tipCheck(args);
+else if (cmd === 'tipcopy') tipCopy();
 else if (['build', 'check', 'report'].includes(cmd)) run(cmd, args);
-else { console.log('use: node tools/hints.js build|check|report [--redo] [id ...], or set <id> <n> <exam|notes> "<words>"'); process.exit(1); }
+else { console.log('use: node tools/hints.js build|check|report [--redo] [id ...], set <id> <n> <exam|notes> "<words>", tips <id> <file.json>, tipcheck [id ...]'); process.exit(1); }
