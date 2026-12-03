@@ -10,7 +10,7 @@
 "answer": 0,
 "explanation": "Hexadecimal is base 16, so it needs sixteen symbols: 0 to 9 plus A to F for the values 10 to 15.",
 "source": "notes",
-"hint": {"exam":["THE BASES","★ Binary: base 2, digits 0 and 1.","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15."],"notes":["NUMBER SYSTEM BASICS","★ Binary: base 2, uses the digits 0 and 1.","★ Octal: base 8, uses the digits 0 to 7.","★ Decimal: base 10, uses the digits 0 to 9.","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F.","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$."]}
+"hint": {"tip":"Base 16 needs sixteen symbols, but we only have ten number digits, so some letters are borrowed.","exam":["THE BASES","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15."],"notes":["NUMBER SYSTEM BASICS","★ Octal: base 8, uses the digits 0 to 7.","★ Decimal: base 10, uses the digits 0 to 9.","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F.","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$."]}
 },
 {
 "q": "What are the decimal values of the hex digits D and B, in that order?",
@@ -23,7 +23,7 @@
 "answer": 0,
 "explanation": "A is 10, B is 11, C is 12, D is 13, E is 14 and F is 15, so D is 13 and B is 11.",
 "source": "notes",
-"hint": {"exam":["THE BASES","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15.","⚙ Powers of 8: 1, 8, 64, 512. Powers of 16: 1, 16, 256, 4096."],"notes":["NUMBER SYSTEM BASICS","★ Decimal: base 10, uses the digits 0 to 9.","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F.","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16."]}
+"hint": {"tip":"Hex letters count up from A, which stands for 10; count forward from there.","exam":["THE BASES","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15.","⚙ Powers of 8: 1, 8, 64, 512. Powers of 16: 1, 16, 256, 4096."],"notes":["NUMBER SYSTEM BASICS","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F.","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16."]}
 },
 {
 "q": "Why does exactly one octal digit correspond to exactly 3 binary digits?",
@@ -36,7 +36,7 @@
 "answer": 0,
 "explanation": "Octal is base 8, and 8 is $2^{3}$, so each octal digit holds exactly 3 bits.",
 "source": "notes",
-"hint": {"exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.","⚙ Answer:"],"notes":["BINARY AND OCTAL","★ Why it works: $8 = 2^{3}$. So 1 octal digit is exactly 3 binary digits.","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111","EASIER: Think of 3 bits as a tiny scale with weights 4, 2, and 1. Switch on the weights you need. For 5, switch on 4 and 1, which gives 101."]}
+"hint": {"tip":"Think about how many different patterns 3 bits can make, and compare that with the octal digits.","exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6."],"notes":["BINARY AND OCTAL","★ Why it works: $8 = 2^{3}$. So 1 octal digit is exactly 3 binary digits.","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111"]}
 },
 {
 "q": "Which statement correctly describes the origin of the word 'hexadecimal'?",
@@ -49,7 +49,7 @@
 "answer": 1,
 "explanation": "The word combines Greek hexa (six) and Latin decem (ten), and 6 + 10 gives 16.",
 "source": "notes",
-"hint": {"exam":["THE BASES","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15.","⚙ Powers of 8: 1, 8, 64, 512. Powers of 16: 1, 16, 256, 4096."],"notes":["NUMBER SYSTEM BASICS","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0.","⚙ Powers of 8: $8^{0} = 1$, $8^{1} = 8$, $8^{2} = 64$, $8^{3} = 512$."]}
+"hint": {"tip":"The six part and the ten part come from different languages, and together they make the base.","exam":["THE BASES","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15.","⚙ Powers of 8: 1, 8, 64, 512. Powers of 16: 1, 16, 256, 4096."],"notes":["NUMBER SYSTEM BASICS","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0."]}
 },
 {
 "q": "Why is hexadecimal commonly used to write long binary values?",
@@ -62,7 +62,7 @@
 "answer": 3,
 "explanation": "Because 16 is $2^{4}$, one hex digit replaces exactly 4 bits, which makes long binary values compact and easy to convert.",
 "source": "extra",
-"hint": {"exam":["BINARY AND HEXADECIMAL","★ $16 = 2^{4}$","★ So one hex digit is exactly 4 bits, with weights 8, 4, 2, 1.","⚙ Binary to hex: group in fours from the right, pad the left.","⚙ 1010 0001 0011 1101 becomes A, 1, 3, D.","⚙ Answer:"],"notes":["BINARY AND HEXADECIMAL","★ Why it works: $16 = 2^{4}$. So 1 hex digit is exactly 4 binary digits.","The weights in each 4-bit group are 8, 4, 2, 1.","⚙ Hex digit to 4 bits: 0 = 0000, 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 6 = 0110, 7 = 0111","⚙ Hex digit to 4 bits: 8 = 1000, 9 = 1001, $\\mathrm{A} = 1010$, $\\mathrm{B} = 1011$, $\\mathrm{C} = 1100$, $\\mathrm{D} = 1101$, $\\mathrm{E} = 1110$, $\\mathrm{F} = 1111$"]}
+"hint": {"tip":"Binary-to-hex is a shortcut because 16 is a power of 2; think about how the bits line up.","exam":["BINARY AND HEXADECIMAL","★ $16 = 2^{4}$","★ So one hex digit is exactly 4 bits, with weights 8, 4, 2, 1.","⚙ Binary to hex: group in fours from the right, pad the left.","⚙ 1010 0001 0011 1101 becomes A, 1, 3, D."],"notes":["BINARY AND HEXADECIMAL","★ Why it works: $16 = 2^{4}$. So 1 hex digit is exactly 4 binary digits.","The weights in each 4-bit group are 8, 4, 2, 1.","⚙ Hex digit to 4 bits: 0 = 0000, 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 6 = 0110, 7 = 0111","⚙ Hex digit to 4 bits: 8 = 1000, 9 = 1001, $\\mathrm{A} = 1010$, $\\mathrm{B} = 1011$, $\\mathrm{C} = 1100$, $\\mathrm{D} = 1101$, $\\mathrm{E} = 1110$, $\\mathrm{F} = 1111$"]}
 },
 {
 "q": "Why should the base be written with an answer, for example $11_{8}$ or $11_{16}$?",
@@ -75,7 +75,7 @@
 "answer": 1,
 "explanation": "The digits 11 equal 9 in base 8 and 17 in base 16, so the base is needed to avoid ambiguity.",
 "source": "notes",
-"hint": {"exam":["THE BASES","★ Binary: base 2, digits 0 and 1.","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15."],"notes":["NUMBER SYSTEM BASICS","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F.","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0."]}
+"hint": {"tip":"Work out what $11_{8}$ and $11_{16}$ each equal in decimal, then compare.","exam":["THE BASES","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15."],"notes":["NUMBER SYSTEM BASICS","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0."]}
 },
 {
 "q": "When converting a 4-bit group to a hex digit, what are the bit weights from left to right?",
@@ -88,7 +88,7 @@
 "answer": 3,
 "explanation": "A 4-bit group uses the weights 8, 4, 2, 1 from left to right, because 16 is $2^{4}$.",
 "source": "notes",
-"hint": {"exam":["WATCH OUT","⚙ Octal groups are 3 bits (4, 2, 1). Hex groups are 4 bits (8, 4, 2, 1).","⚙ Always group from the right and pad on the left.","⚙ $8^{2}$ is 64, not 16.","⚙ Read division remainders bottom to top.","⚙ Check by converting both numbers to decimal."],"notes":["COMMON MISTAKES","Do not mix up the weights. Octal groups use 4, 2, 1. Hex groups use 8, 4, 2, 1.","Do not group from the left. Always start from the right.","Do not forget that $8^{2} = 64$, not 16.","Do not forget that hex letters stand for values: $\\mathrm{A} = 10$ up to $\\mathrm{F} = 15$."]}
+"hint": {"tip":"Each weight is a power of 2, and the biggest one sits on the left, just as in a 3-bit octal group.","exam":["BINARY AND HEXADECIMAL","★ $16 = 2^{4}$","★ So one hex digit is exactly 4 bits, with weights 8, 4, 2, 1.","⚙ Binary to hex: group in fours from the right, pad the left.","⚙ 1010 0001 0011 1101 becomes A, 1, 3, D."],"notes":["BINARY AND HEXADECIMAL","★ Why it works: $16 = 2^{4}$. So 1 hex digit is exactly 4 binary digits.","The weights in each 4-bit group are 8, 4, 2, 1.","⚙ Hex digit to 4 bits: 0 = 0000, 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 6 = 0110, 7 = 0111","⚙ Hex digit to 4 bits: 8 = 1000, 9 = 1001, $\\mathrm{A} = 1010$, $\\mathrm{B} = 1011$, $\\mathrm{C} = 1100$, $\\mathrm{D} = 1101$, $\\mathrm{E} = 1110$, $\\mathrm{F} = 1111$"]}
 },
 {
 "q": "In a 3-digit hexadecimal number, what is the place value of the leftmost digit?",
@@ -101,7 +101,7 @@
 "answer": 3,
 "explanation": "Positions count from the right starting at 0, so the leftmost of 3 digits has this weight:\n$16^{2} = 256$\nThe value 4096 is $16^{3}$, which belongs to a 4-digit number.",
 "source": "notes",
-"hint": {"exam":["TO DECIMAL","★ Multiply each digit by the base raised to its position (from the right, starting at 0), then add.","⚙ Octal 472:","⚙ $472_{8} = 4×64 + 7×8 + 2 = 314$","⚙ Hex ABC:","⚙ $\\mathrm{ABC}_{16} = 10×256 + 11×16 + 12 = 2748$"],"notes":["NUMBER SYSTEM BASICS","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0.","⚙ Powers of 8: $8^{0} = 1$, $8^{1} = 8$, $8^{2} = 64$, $8^{3} = 512$.","⚙ Powers of 16: $16^{0} = 1$, $16^{1} = 16$, $16^{2} = 256$, $16^{3} = 4096$."]}
+"hint": {"tip":"Count positions from the right starting at 0, then raise 16 to that position.","exam":["TO DECIMAL","★ Multiply each digit by the base raised to its position (from the right, starting at 0), then add.","⚙ Octal 472:","⚙ $472_{8} = 4×64 + 7×8 + 2 = 314$","⚙ Hex ABC:"],"notes":["NUMBER SYSTEM BASICS","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0.","⚙ Powers of 8: $8^{0} = 1$, $8^{1} = 8$, $8^{2} = 64$, $8^{3} = 512$.","⚙ Powers of 16: $16^{0} = 1$, $16^{1} = 16$, $16^{2} = 256$, $16^{3} = 4096$."]}
 },
 {
 "q": "How many hexadecimal digits are needed to write one full byte (8 bits)?",
@@ -114,7 +114,7 @@
 "answer": 1,
 "explanation": "One hex digit holds 4 bits, so a byte of 8 bits needs exactly 2 hex digits.",
 "source": "extra",
-"hint": {"exam":["BINARY AND HEXADECIMAL","★ $16 = 2^{4}$","★ So one hex digit is exactly 4 bits, with weights 8, 4, 2, 1.","⚙ Binary to hex: group in fours from the right, pad the left.","⚙ 1010 0001 0011 1101 becomes A, 1, 3, D.","⚙ Answer:"],"notes":["BINARY AND HEXADECIMAL","★ Why it works: $16 = 2^{4}$. So 1 hex digit is exactly 4 binary digits.","The weights in each 4-bit group are 8, 4, 2, 1.","⚙ Hex digit to 4 bits: 0 = 0000, 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 6 = 0110, 7 = 0111","⚙ Hex digit to 4 bits: 8 = 1000, 9 = 1001, $\\mathrm{A} = 1010$, $\\mathrm{B} = 1011$, $\\mathrm{C} = 1100$, $\\mathrm{D} = 1101$, $\\mathrm{E} = 1110$, $\\mathrm{F} = 1111$"]}
+"hint": {"tip":"One hex digit covers a fixed number of bits; divide the byte's 8 bits by that group size.","exam":["BINARY AND HEXADECIMAL","★ $16 = 2^{4}$","★ So one hex digit is exactly 4 bits, with weights 8, 4, 2, 1.","⚙ Binary to hex: group in fours from the right, pad the left.","⚙ 1010 0001 0011 1101 becomes A, 1, 3, D."],"notes":["BINARY AND HEXADECIMAL","★ Why it works: $16 = 2^{4}$. So 1 hex digit is exactly 4 binary digits.","The weights in each 4-bit group are 8, 4, 2, 1.","⚙ Hex digit to 4 bits: 0 = 0000, 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 6 = 0110, 7 = 0111","⚙ Hex digit to 4 bits: 8 = 1000, 9 = 1001, $\\mathrm{A} = 1010$, $\\mathrm{B} = 1011$, $\\mathrm{C} = 1100$, $\\mathrm{D} = 1101$, $\\mathrm{E} = 1110$, $\\mathrm{F} = 1111$"]}
 },
 {
 "q": "What is the largest decimal value that two hexadecimal digits can represent?",
@@ -127,7 +127,7 @@
 "answer": 3,
 "explanation": "The largest two-digit hex number is FF:\n$\\mathrm{FF} = 15×16 + 15 = 255$\nThe value 256 needs a third digit (100 in hex).",
 "source": "extra",
-"hint": {"exam":["FROM DECIMAL","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3","⚙ Read upward:","⚙ $31 = 37_{8}$","⚙ 255 to hex: remainders 15 and 15, so FF."],"notes":["PRACTICE PROBLEMS WITH ANSWERS","★ Answer: $144_{8}$","Q: Convert decimal 255 to hexadecimal.","⚙ 255 ÷ 16 = 15 remainder 15; 15 ÷ 16 = 0 remainder 15","⚙ 15 is F, and 15 is F","★ Answer: $\\mathrm{FF}_{16}$"]}
+"hint": {"tip":"Write the biggest hex digit twice, then multiply out with place values 16 and 1 and add.","exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3"],"notes":["NUMBER SYSTEM BASICS","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0."]}
 },
 {
 "q": "To check that $56_{8}$ equals $101110_{2}$, both are converted to decimal. What value should both give?",
@@ -140,7 +140,7 @@
 "answer": 1,
 "explanation": "$56_{8} = 5×8 + 6 = 46$, and $101110_{2} = 32 + 8 + 4 + 2 = 46$.",
 "source": "notes",
-"hint": {"exam":["WATCH OUT","⚙ Octal groups are 3 bits (4, 2, 1). Hex groups are 4 bits (8, 4, 2, 1).","⚙ Always group from the right and pad on the left.","⚙ $8^{2}$ is 64, not 16.","⚙ Read division remainders bottom to top.","⚙ Check by converting both numbers to decimal."],"notes":["EXAMPLE: 56 (BASE 8)","⚙ 5 = 4 + 1 → 101, and 6 = 4 + 2 → 110","⚙ Answer: $101110_{2}$"]}
+"hint": {"tip":"Turn $56_{8}$ into decimal with place values 8 and 1, then check the bits with weights 32 down to 1.","exam":["BINARY AND HEXADECIMAL","★ $16 = 2^{4}$","★ So one hex digit is exactly 4 bits, with weights 8, 4, 2, 1.","⚙ Binary to hex: group in fours from the right, pad the left.","⚙ 1010 0001 0011 1101 becomes A, 1, 3, D."],"notes":["BINARY AND OCTAL","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111","EASIER: Think of 3 bits as a tiny scale with weights 4, 2, and 1. Switch on the weights you need. For 5, switch on 4 and 1, which gives 101."]}
 },
 {
 "q": "Which description of the repeated division method for converting decimal to another base is correct?",
@@ -153,7 +153,7 @@
 "answer": 1,
 "explanation": "You keep dividing by the target base until the quotient reaches 0, and the remainders read from the last one to the first give the answer.",
 "source": "notes",
-"hint": {"exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3","⚙ Read upward:"],"notes":["EXAM TIPS","Octal digits stop at 7. If you see an 8 or 9, it is not octal.","Always read division remainders bottom to top.","Group binary from the right, not the left. Pad the left side.","Octal uses groups of 3 bits; hex uses groups of 4 bits.","Write the base after your answers, such as (base 2), (base 8), (base 10), (base 16), so answers are not ambiguous."]}
+"hint": {"tip":"In the 31-to-octal example the last step is 3 ÷ 8; look at what it leaves and which way the arrow reads.","exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3"],"notes":["EXAM TIPS","Octal digits stop at 7. If you see an 8 or 9, it is not octal.","Always read division remainders bottom to top.","Group binary from the right, not the left. Pad the left side.","Octal uses groups of 3 bits; hex uses groups of 4 bits."]}
 },
 {
 "q": "When grouping binary digits from the right leaves an incomplete group, where are the zeros added?",
@@ -166,7 +166,7 @@
 "answer": 0,
 "explanation": "Grouping starts from the right, so only the leftmost group can be short, and it is padded with leading zeros.",
 "source": "notes",
-"hint": {"exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.","⚙ Answer:"],"notes":["BINARY TO OCTAL","⚙ Step 1: Group the bits in threes, starting from the right.","⚙ Step 2: If the leftmost group has fewer than 3 bits, pad it with leading zeros. You always pad the leftmost group, because you start grouping from the right.","⚙ Step 3: Convert each group using weights 4, 2, 1.","⚙ Step 4: Write the digits in order."]}
+"hint": {"tip":"Grouping starts from the right, so the short group ends up wherever you finish.","exam":["TO DECIMAL","★ Multiply each digit by the base raised to its position (from the right, starting at 0), then add.","⚙ Octal 472:","⚙ $472_{8} = 4×64 + 7×8 + 2 = 314$","⚙ Hex ABC:"],"notes":["BINARY TO OCTAL","⚙ Step 1: Group the bits in threes, starting from the right.","⚙ Step 2: If the leftmost group has fewer than 3 bits, pad it with leading zeros. You always pad the leftmost group, because you start grouping from the right.","⚙ Step 3: Convert each group using weights 4, 2, 1.","⚙ Step 4: Write the digits in order."]}
 },
 {
 "q": "Dividing decimal 45 by 16 repeatedly gives remainders 13 first and then 2. What is 45 in hexadecimal?",
@@ -179,7 +179,7 @@
 "answer": 0,
 "explanation": "Remainders are read from the last to the first, so 2 then D, giving $\\mathrm{2D}_{16}$.\nCheck: $2×16 + 13 = 45$",
 "source": "notes",
-"hint": {"exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3","⚙ Read upward:"],"notes":["DECIMAL TO OCTAL OR HEXADECIMAL","⚙ Step 2: Write down the remainder.","⚙ Step 3: Divide the quotient by the base again.","⚙ Step 4: Stop when the quotient reaches 0.","⚙ Step 5: Read the remainders from the bottom up. This is what the red arrow in the images means.","⚙ If a remainder in hex is 10 to 15, write it as the letter A to F."]}
+"hint": {"tip":"Turn the 13 into its hex letter, then read the remainders from the last one back to the first.","exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3"],"notes":["NUMBER SYSTEM BASICS","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0."]}
 },
 {
 "q": "Repeated division of decimal 439 by 16 gives remainders 7, 11, 1 in that order. What is 439 in hexadecimal?",
@@ -192,7 +192,7 @@
 "answer": 2,
 "explanation": "Remainders are read from the last to the first, so 1, then 11 (B), then 7, giving 1B7.\nCheck: $256 + 176 + 7 = 439$",
 "source": "notes",
-"hint": {"exam":["WATCH OUT","⚙ Octal groups are 3 bits (4, 2, 1). Hex groups are 4 bits (8, 4, 2, 1).","⚙ Always group from the right and pad on the left.","⚙ $8^{2}$ is 64, not 16.","⚙ Read division remainders bottom to top.","⚙ Check by converting both numbers to decimal."],"notes":["EXAM TIPS","Octal digits stop at 7. If you see an 8 or 9, it is not octal.","Always read division remainders bottom to top.","Group binary from the right, not the left. Pad the left side.","Octal uses groups of 3 bits; hex uses groups of 4 bits.","Write the base after your answers, such as (base 2), (base 8), (base 10), (base 16), so answers are not ambiguous."]}
+"hint": {"tip":"Write 11 as a hex letter, then read the remainders in the opposite order they appeared.","exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3"],"notes":["NUMBER SYSTEM BASICS","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0."]}
 },
 {
 "q": "Which of the following is NOT a valid octal number?",
@@ -205,7 +205,7 @@
 "answer": 2,
 "explanation": "Octal digits stop at 7, so 3082 is invalid because it contains the digit 8.",
 "source": "notes",
-"hint": {"exam":["WATCH OUT","⚙ Octal groups are 3 bits (4, 2, 1). Hex groups are 4 bits (8, 4, 2, 1).","⚙ Always group from the right and pad on the left.","⚙ $8^{2}$ is 64, not 16.","⚙ Read division remainders bottom to top.","⚙ Check by converting both numbers to decimal."],"notes":["NUMBER SYSTEM BASICS","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16.","★ Key idea: each digit's position is a power of the base, counting from the right starting at 0.","⚙ Powers of 8: $8^{0} = 1$, $8^{1} = 8$, $8^{2} = 64$, $8^{3} = 512$.","⚙ Powers of 16: $16^{0} = 1$, $16^{1} = 16$, $16^{2} = 256$, $16^{3} = 4096$.","Octal digits stop at 7. If you see an 8 or 9, the number is not octal."]}
+"hint": {"tip":"Octal digits run only from 0 to 7, so scan every digit of each number.","exam":["THE BASES","★ Binary: base 2, digits 0 and 1.","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F."],"notes":["NUMBER SYSTEM BASICS","★ Binary: base 2, uses the digits 0 and 1.","★ Octal: base 8, uses the digits 0 to 7.","★ Decimal: base 10, uses the digits 0 to 9.","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F."]}
 },
 {
 "q": "Which statement about octal counting is NOT true?",
@@ -218,7 +218,7 @@
 "answer": 3,
 "explanation": "Decimal 24 is 3×8, so it is written 30 in octal. $40_{8}$ is decimal 32.",
 "source": "notes",
-"hint": {"exam":["THE BASES","★ Binary: base 2, digits 0 and 1.","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15."],"notes":["EXAMPLE: ADDED CONVERSION OF 2748 TO HEXADECIMAL","⚙ 171 ÷ 16 = 10, remainder 11, which is B","⚙ 10 ÷ 16 = 0, remainder 10, which is A","⚙ Read upward: $\\mathrm{ABC}_{16}$, which matches the earlier example ✓","EASIER: Octal counting skips 8 and 9. After 7 comes $10_{8}$, which is decimal 8.","⚙ Decimal-to-octal table: decimal 8 = 10, decimal 16 = 20, decimal 24 = 30, decimal 32 = 40 (all in base 8)."]}
+"hint": {"tip":"Each step of $10_{8}$ adds 8 in decimal, so multiply the first digit by 8 to check each claim.","exam":["THE BASES","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15."],"notes":["NUMBER SYSTEM BASICS","★ Octal: base 8, uses the digits 0 to 7.","★ Decimal: base 10, uses the digits 0 to 9.","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F.","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$."]}
 },
 {
 "q": "Which statement is NOT true?",
@@ -231,7 +231,7 @@
 "answer": 2,
 "explanation": "Decimal 16 is 1×16 + 0, so it is written 10 in hexadecimal. The number $16_{16}$ equals decimal 22.",
 "source": "notes",
-"hint": {"exam":["THE BASES","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15.","⚙ Powers of 8: 1, 8, 64, 512. Powers of 16: 1, 16, 256, 4096."],"notes":["EXAMPLE: 11 (BASE 16)","⚙ 1×16 + 1×1 = 17"]}
+"hint": {"tip":"Hex letters cover the values ten to fifteen, and a two-digit hex number starts at the base itself; test each line.","exam":["THE BASES","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F.","★ A is 10, B is 11, C is 12, D is 13, E is 14, F is 15.","⚙ Powers of 8: 1, 8, 64, 512. Powers of 16: 1, 16, 256, 4096."],"notes":["NUMBER SYSTEM BASICS","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F.","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15.","Word origins: \"Octal\" comes from Latin octo (eight). \"Hexadecimal\" combines Greek hexa (six) and Latin decem (ten), which gives 16."]}
 },
 {
 "q": "Which pair gives the decimal values of $35_{8}$ and $35_{16}$, in that order?",
@@ -244,7 +244,7 @@
 "answer": 2,
 "explanation": "$35_{8} = 3×8 + 5 = 29$ and $35_{16} = 3×16 + 5 = 53$. The same digits give different values in different bases.",
 "source": "notes",
-"hint": {"exam":["FROM DECIMAL","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3","⚙ Read upward:","⚙ $31 = 37_{8}$"],"notes":["EXAMPLE: 35 (BASE 16)","⚙ 3×16 + 5×1 = 48 + 5 = 53"]}
+"hint": {"tip":"Same digits, different bases: the 3 is worth 3 eights in one and 3 sixteens in the other.","exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3"],"notes":["EXAMPLE: 35 (BASE 16)","⚙ 3×16 + 5×1 = 48 + 5 = 53"]}
 },
 {
 "q": "A student converts $1101101_{2}$ to octal. Which result is correct?",
@@ -257,7 +257,7 @@
 "answer": 3,
 "explanation": "Group from the right: 1 | 101 | 101. Pad the leftmost group to 001, which gives the digits 1, 5, 5:\n$1101101_{2} = 155_{8}$\nGrouping from the left gives the wrong answer 664.",
 "source": "notes",
-"hint": {"exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.","⚙ Answer:"],"notes":["BINARY TO OCTAL","⚙ Step 1: Group the bits in threes, starting from the right.","⚙ Step 2: If the leftmost group has fewer than 3 bits, pad it with leading zeros. You always pad the leftmost group, because you start grouping from the right.","⚙ Step 3: Convert each group using weights 4, 2, 1.","⚙ Step 4: Write the digits in order."]}
+"hint": {"tip":"Group the bits in threes from the right and pad the leftover group with zeros.","exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6."],"notes":["BINARY AND OCTAL","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111","EASIER: Think of 3 bits as a tiny scale with weights 4, 2, and 1. Switch on the weights you need. For 5, switch on 4 and 1, which gives 101."]}
 },
 {
 "q": "A student converts $643_{8}$ to binary and writes 110 100 11, joined as 11010011. What is the mistake?",
@@ -270,7 +270,7 @@
 "answer": 1,
 "explanation": "Every octal digit must be written as exactly 3 bits, so 3 becomes 011 and the correct answer is 110100011.",
 "source": "notes",
-"hint": {"exam":["BINARY AND OCTAL","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.","⚙ Answer:","⚙ $1111110_{2} = 176_{8}$","⚙ Octal to binary: write each digit as 3 bits. 56 becomes 101 110."],"notes":["BINARY AND OCTAL","★ Why it works: $8 = 2^{3}$. So 1 octal digit is exactly 3 binary digits.","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111","EASIER: Think of 3 bits as a tiny scale with weights 4, 2, and 1. Switch on the weights you need. For 5, switch on 4 and 1, which gives 101."]}
+"hint": {"tip":"Every octal digit must turn into a full group of three bits; count the bits in each group.","exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6."],"notes":["BINARY AND OCTAL","★ Why it works: $8 = 2^{3}$. So 1 octal digit is exactly 3 binary digits.","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111"]}
 },
 {
 "q": "Convert $\\mathrm{3F}_{16}$ to octal using binary as the middle step.",
@@ -283,7 +283,7 @@
 "answer": 2,
 "explanation": "3F is 0011 1111, which is 111111 without the leading zeros. Regrouped in threes, 111 | 111 is 77 in octal:\n$\\mathrm{3F}_{16} = 111111_{2} = 77_{8}$\nAll three equal decimal 63.",
 "source": "notes",
-"hint": {"exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.","⚙ Answer:"],"notes":["BINARY TO OCTAL","⚙ Step 1: Group the bits in threes, starting from the right.","⚙ Step 2: If the leftmost group has fewer than 3 bits, pad it with leading zeros. You always pad the leftmost group, because you start grouping from the right.","⚙ Step 3: Convert each group using weights 4, 2, 1.","⚙ Step 4: Write the digits in order."]}
+"hint": {"tip":"Write each hex digit as 4 bits, then regroup the bits in threes from the right.","exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6."],"notes":["BINARY AND OCTAL","★ Why it works: $8 = 2^{3}$. So 1 octal digit is exactly 3 binary digits.","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111"]}
 },
 {
 "q": "Convert $53_{8}$ to hexadecimal using binary as the middle step.",
@@ -296,7 +296,7 @@
 "answer": 1,
 "explanation": "5 is 101 and 3 is 011, giving 101011. Regrouped in fours, 0010 | 1011 is 2B:\n$53_{8} = 101011_{2} = \\mathrm{2B}_{16}$\nCheck: $5×8 + 3 = 43$, $2×16 + 11 = 43$",
 "source": "notes",
-"hint": {"exam":["BINARY AND OCTAL","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.","⚙ Answer:","⚙ $1111110_{2} = 176_{8}$","⚙ Octal to binary: write each digit as 3 bits. 56 becomes 101 110."],"notes":["EXAMPLE: 35 (BASE 8)","⚙ 3 → 011, and 5 → 101, giving 011101","⚙ Remove the leading zero: $11101_{2}$","⚙ Check: $35_{8} = 29$ and $11101_{2} = 16 + 8 + 4 + 1 = 29$ ✓"]}
+"hint": {"tip":"Write each octal digit as 3 bits, then regroup in fours from the right, padding on the left.","exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6."],"notes":["BINARY AND OCTAL","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111","EASIER: Think of 3 bits as a tiny scale with weights 4, 2, and 1. Switch on the weights you need. For 5, switch on 4 and 1, which gives 101."]}
 },
 {
 "q": "Convert decimal 200 to hexadecimal.",
@@ -309,7 +309,7 @@
 "answer": 1,
 "explanation": "Divide by 16 and read the remainders upward:\n$200 ÷ 16 = 12$, remainder 8\n$12 ÷ 16 = 0$, remainder 12\nThat gives C then 8, so $\\mathrm{C8}_{16}$.",
 "source": "notes",
-"hint": {"exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3","⚙ Read upward:"],"notes":["EXAMPLE: DECIMAL 37 TO HEXADECIMAL","⚙ 37 ÷ 16 = 2, remainder 5","⚙ 2 ÷ 16 = 0, remainder 2","⚙ Read upward: $25_{16}$","⚙ Check: 2×16 + 5 = 32 + 5 = 37 ✓","In the notes' images, \"$37_{8}$\" and \"$25_{16}$\" are the answers, not the starting numbers. The starting numbers are decimal 31 and decimal 37."]}
+"hint": {"tip":"Divide 200 by 16, keep the remainder, then divide the quotient again until it reaches 0.","exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3"],"notes":["EXAMPLE: DECIMAL 37 TO HEXADECIMAL","⚙ 2 ÷ 16 = 0, remainder 2","⚙ Read upward: $25_{16}$","⚙ Check: 2×16 + 5 = 32 + 5 = 37 ✓","In the notes' images, \"$37_{8}$\" and \"$25_{16}$\" are the answers, not the starting numbers. The starting numbers are decimal 31 and decimal 37."]}
 },
 {
 "q": "Convert decimal 1000 to hexadecimal.",
@@ -322,7 +322,7 @@
 "answer": 2,
 "explanation": "Divide by 16 and read the remainders upward:\n$1000 ÷ 16 = 62$, remainder 8\n$62 ÷ 16 = 3$, remainder 14 (E)\n$3 ÷ 16 = 0$, remainder 3\nThat gives 3E8.\nCheck: $768 + 224 + 8 = 1000$",
 "source": "notes",
-"hint": {"exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3","⚙ Read upward:"],"notes":["EXAMPLE: DECIMAL 37 TO HEXADECIMAL","⚙ 37 ÷ 16 = 2, remainder 5","⚙ 2 ÷ 16 = 0, remainder 2","⚙ Read upward: $25_{16}$","⚙ Check: 2×16 + 5 = 32 + 5 = 37 ✓","In the notes' images, \"$37_{8}$\" and \"$25_{16}$\" are the answers, not the starting numbers. The starting numbers are decimal 31 and decimal 37."]}
+"hint": {"tip":"Divide by 16 again and again, turn any remainder from 10 to 15 into a letter, and read the remainders upward.","exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3"],"notes":["NUMBER SYSTEM BASICS","★ Decimal: base 10, uses the digits 0 to 9.","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F.","★ Hex letter values: $\\mathrm{A} = 10$, $\\mathrm{B} = 11$, $\\mathrm{C} = 12$, $\\mathrm{D} = 13$, $\\mathrm{E} = 14$, $\\mathrm{F} = 15$.","EASIER: Hexadecimal needs 16 symbols, but we only have ten digits. So we borrow the first six letters of the alphabet for the values 10 to 15."]}
 },
 {
 "q": "Convert $4071_{8}$ to binary.",
@@ -335,7 +335,7 @@
 "answer": 3,
 "explanation": "Write each octal digit as 3 bits, giving 100000111001:\n$4_{8} = 100_{2}$, $0_{8} = 000_{2}$, $7_{8} = 111_{2}$, $1_{8} = 001_{2}$",
 "source": "notes",
-"hint": {"exam":["BINARY AND OCTAL","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.","⚙ Answer:","⚙ $1111110_{2} = 176_{8}$"],"notes":["BINARY AND OCTAL","★ Why it works: $8 = 2^{3}$. So 1 octal digit is exactly 3 binary digits.","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111","EASIER: Think of 3 bits as a tiny scale with weights 4, 2, and 1. Switch on the weights you need. For 5, switch on 4 and 1, which gives 101."]}
+"hint": {"tip":"Write every octal digit as exactly 3 bits, the 0 included, using weights 4, 2, 1.","exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6."],"notes":["BINARY AND OCTAL","★ Why it works: $8 = 2^{3}$. So 1 octal digit is exactly 3 binary digits.","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111"]}
 },
 {
 "q": "Convert $1110\\,0010\\,1001\\,1111_{2}$ to hexadecimal.",
@@ -348,7 +348,7 @@
 "answer": 0,
 "explanation": "Each group of 4 bits is one hex digit, giving E29F:\n$1110_{2} = 14 = \\mathrm{E}$\n$0010_{2} = 2$\n$1001_{2} = 9$\n$1111_{2} = 15 = \\mathrm{F}$",
 "source": "notes",
-"hint": {"exam":["BINARY AND HEXADECIMAL","⚙ Binary to hex: group in fours from the right, pad the left.","⚙ 1010 0001 0011 1101 becomes A, 1, 3, D.","⚙ Answer:","⚙ $1010000100111101_{2} = \\mathrm{A13D}_{16}$","⚙ Hex to binary: write each digit as 4 bits. A9 becomes 1010 1001."],"notes":["BINARY AND HEXADECIMAL","★ Why it works: $16 = 2^{4}$. So 1 hex digit is exactly 4 binary digits.","The weights in each 4-bit group are 8, 4, 2, 1.","⚙ Hex digit to 4 bits: 0 = 0000, 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 6 = 0110, 7 = 0111","⚙ Hex digit to 4 bits: 8 = 1000, 9 = 1001, $\\mathrm{A} = 1010$, $\\mathrm{B} = 1011$, $\\mathrm{C} = 1100$, $\\mathrm{D} = 1101$, $\\mathrm{E} = 1110$, $\\mathrm{F} = 1111$"]}
+"hint": {"tip":"The bits already sit in groups of four; add the weights 8, 4, 2, 1 inside each group.","exam":["BINARY AND HEXADECIMAL","★ $16 = 2^{4}$","★ So one hex digit is exactly 4 bits, with weights 8, 4, 2, 1.","⚙ Binary to hex: group in fours from the right, pad the left.","⚙ 1010 0001 0011 1101 becomes A, 1, 3, D."],"notes":["BINARY AND HEXADECIMAL","★ Why it works: $16 = 2^{4}$. So 1 hex digit is exactly 4 binary digits.","The weights in each 4-bit group are 8, 4, 2, 1.","⚙ Hex digit to 4 bits: 0 = 0000, 1 = 0001, 2 = 0010, 3 = 0011, 4 = 0100, 5 = 0101, 6 = 0110, 7 = 0111","⚙ Hex digit to 4 bits: 8 = 1000, 9 = 1001, $\\mathrm{A} = 1010$, $\\mathrm{B} = 1011$, $\\mathrm{C} = 1100$, $\\mathrm{D} = 1101$, $\\mathrm{E} = 1110$, $\\mathrm{F} = 1111$"]}
 },
 {
 "q": "Which pair correctly gives $11111111_{2}$ in octal and in hexadecimal?",
@@ -361,7 +361,7 @@
 "answer": 0,
 "explanation": "For octal, group in threes: 011 | 111 | 111 gives 377. For hex, group in fours: 1111 | 1111 gives FF.\n$11111111_{2} = 377_{8} = \\mathrm{FF}_{16}$\nAll three equal decimal 255.",
 "source": "notes",
-"hint": {"exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6.","⚙ Answer:"],"notes":["BINARY TO OCTAL","⚙ Step 1: Group the bits in threes, starting from the right.","⚙ Step 2: If the leftmost group has fewer than 3 bits, pad it with leading zeros. You always pad the leftmost group, because you start grouping from the right.","⚙ Step 3: Convert each group using weights 4, 2, 1.","⚙ Step 4: Write the digits in order."]}
+"hint": {"tip":"Group the bits in threes for one base and in fours for the other, always starting from the right.","exam":["BINARY AND OCTAL","★ $8 = 2^{3}$","★ So one octal digit is exactly 3 bits, with weights 4, 2, 1.","⚙ Binary to octal: group in threes from the right, pad the leftmost group with zeros.","⚙ 1111110 becomes 001 | 111 | 110, which is 1, 7, 6."],"notes":["BINARY AND OCTAL","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111","EASIER: Think of 3 bits as a tiny scale with weights 4, 2, and 1. Switch on the weights you need. For 5, switch on 4 and 1, which gives 101."]}
 },
 {
 "q": "What is $154_{8}$ in decimal?",
@@ -374,7 +374,7 @@
 "answer": 0,
 "explanation": "$1×8^{2} + 5×8^{1} + 4×8^{0} = 64 + 40 + 4 = 108$",
 "source": "notes",
-"hint": {"exam":["TO DECIMAL","★ Multiply each digit by the base raised to its position (from the right, starting at 0), then add.","⚙ Octal 472:","⚙ $472_{8} = 4×64 + 7×8 + 2 = 314$","⚙ Hex ABC:","⚙ $\\mathrm{ABC}_{16} = 10×256 + 11×16 + 12 = 2748$"],"notes":["EXAMPLE: 472 (BASE 8)","⚙ $4×8^{2} + 7×8^{1} + 2×8^{0} = 4×64 + 7×8 + 2×1 = 256 + 56 + 2 = 314$","Be careful: $8^{2} = 64$, so $4×8^{2} = 4×64 = 256$. A common slip is $4×8^{2} = 64$. It gives a wrong answer such as 122. The correct answer is 314."]}
+"hint": {"tip":"Multiply each digit by its power of 8: 64, 8 and 1 from left to right, then add.","exam":["THE BASES","★ Binary: base 2, digits 0 and 1.","★ Octal (Latin octo, eight): base 8, digits 0 to 7. An 8 or 9 means it's not octal.","★ Decimal: base 10, digits 0 to 9.","★ Hexadecimal (hexa six + decem ten): base 16, digits 0 to 9 and A to F."],"notes":["BINARY AND OCTAL","The weights in each 3-bit group, left to right, are 4, 2, 1.","⚙ Octal digit to 3 bits: 0 = 000, 1 = 001, 2 = 010, 3 = 011","⚙ Octal digit to 3 bits: 4 = 100, 5 = 101, 6 = 110, 7 = 111","EASIER: Think of 3 bits as a tiny scale with weights 4, 2, and 1. Switch on the weights you need. For 5, switch on 4 and 1, which gives 101."]}
 },
 {
 "q": "What is $472_{8}$ in decimal?",
@@ -387,6 +387,6 @@
 "answer": 2,
 "explanation": "$4×8^{2} + 7×8^{1} + 2×8^{0} = 256 + 56 + 2 = 314$\nThe value 1138 is 472 read as a base 16 number.",
 "source": "notes",
-"hint": {"exam":["TO DECIMAL","★ Multiply each digit by the base raised to its position (from the right, starting at 0), then add.","⚙ Hex ABC:","⚙ $\\mathrm{ABC}_{16} = 10×256 + 11×16 + 12 = 2748$"],"notes":["EXAMPLE: 472 (BASE 16)","⚙ 4×256 + 7×16 + 2×1 = 1024 + 112 + 2 = 1138"]}
+"hint": {"tip":"Watch the leftmost digit: its place value is $8^{2}$, which is 64, not 16.","exam":["FROM DECIMAL","★ Divide by the base (8 or 16) and write the remainders. Stop at quotient 0. Read the remainders bottom to top.","★ In hex, a remainder of 10 to 15 becomes A to F.","⚙ 31 ÷ 8 = 3 r 7","⚙ 3 ÷ 8 = 0 r 3"],"notes":["NUMBER SYSTEM BASICS","★ Binary: base 2, uses the digits 0 and 1.","★ Octal: base 8, uses the digits 0 to 7.","★ Decimal: base 10, uses the digits 0 to 9.","★ Hexadecimal: base 16, uses the digits 0 to 9 and the letters A to F."]}
 }
 ]

@@ -10,7 +10,7 @@
 "answer": 2,
 "explanation": "Humans are the product of millions of years of evolution whose guiding principle was survival, not precision. Precision, consistency, and mathematical grounding describe computers.",
 "source": "notes",
-"hint": {"exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["1. Human vs computer","★ Humans are the result of millions of years of evolution","Humans: the guiding principle was survival, not precision","Humans: robust in the face of unexpected circumstances","Humans: have the ability to deceive","★ Computers are less than 100 years old"]}
+"hint": {"tip":"Humans came from millions of years of evolution and stay robust when surprises hit.","exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["1. Human vs computer","★ Humans are the result of millions of years of evolution","Humans: the guiding principle was survival, not precision","Humans: robust in the face of unexpected circumstances","Humans: have the ability to deceive"]}
 },
 {
 "q": "Which pairing correctly describes computer processing?",
@@ -23,7 +23,7 @@
 "answer": 1,
 "explanation": "Computers are fast, high speed, precise, and not fault tolerant. The other pairings describe humans (slow, parallel, error tolerant) or mix up the two.",
 "source": "notes",
-"hint": {"exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["2. Differences in computation","★ Human computation is slow, complex, highly parallel, subject to rapid change, error tolerant, and forgiving","★ Computer computation is fast, high speed, precise, and not fault tolerant","EASIER: People are sloppy but flexible, machines are exact but brittle."]}
+"hint": {"tip":"Computers are built on mathematics, the flip side of forgiving, flexible human thinking.","exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["2. Differences in computation","★ Human computation is slow, complex, highly parallel, subject to rapid change, error tolerant, and forgiving","★ Computer computation is fast, high speed, precise, and not fault tolerant","EASIER: People are sloppy but flexible, machines are exact but brittle."]}
 },
 {
 "q": "How does the age of computing technology compare with the history of human evolution?",
@@ -36,7 +36,7 @@
 "answer": 2,
 "explanation": "Computers are less than 100 years old, while humans are the result of millions of years of evolution.",
 "source": "notes",
-"hint": {"exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["1. Human vs computer","Humans: robust in the face of unexpected circumstances","Humans: have the ability to deceive","★ Computers are less than 100 years old","Computers are reliable, consistent, and based on mathematics","EASIER: People were built to survive surprises, computers were built to be exact."]}
+"hint": {"tip":"Set it against the millions of years humans took to evolve: computers are a very young invention.","exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["1. Human vs computer","Humans: have the ability to deceive","★ Computers are less than 100 years old","Computers are reliable, consistent, and based on mathematics","EASIER: People were built to survive surprises, computers were built to be exact."]}
 },
 {
 "q": "Which description fits human computation as contrasted with computer computation?",
@@ -49,7 +49,7 @@
 "answer": 0,
 "explanation": "Human computation is slow, complex, highly parallel, error tolerant, and forgiving. The other options attach computer traits (fast, precise, not fault tolerant) to humans.",
 "source": "notes",
-"hint": {"exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["2. Differences in computation","★ Human computation is slow, complex, highly parallel, subject to rapid change, error tolerant, and forgiving","★ Computer computation is fast, high speed, precise, and not fault tolerant","EASIER: People are sloppy but flexible, machines are exact but brittle."]}
+"hint": {"tip":"Human thinking is the opposite of a computer's style on almost every point.","exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["2. Differences in computation","★ Human computation is slow, complex, highly parallel, subject to rapid change, error tolerant, and forgiving","★ Computer computation is fast, high speed, precise, and not fault tolerant","EASIER: People are sloppy but flexible, machines are exact but brittle."]}
 },
 {
 "q": "When a computer is given information it cannot process, whom does the conventional view blame?",
@@ -62,7 +62,7 @@
 "answer": 1,
 "explanation": "The computer received information it could not process, and blame is shifted onto the human being. The lecture presents this as the wrong framing.",
 "source": "notes",
-"hint": {"exam":["THE CONCEPT OF ERROR","★ The common computer view: the computer got information it couldn't process, so the human gets blamed.","★ Better view: human and machine cooperate. The job is to finish the task, not assign blame."],"notes":["3. The concept of error","★ Common computer view of error: the computer was given information it could not process","Blame is then shifted onto the human being","⚙ Achieving a goal should be a cooperative endeavor between human and machine","⚙ The task is not to assess blame but to complete the task","EASIER: Stop asking who is at fault and help get the job done."]}
+"hint": {"tip":"The common view says the machine was given information it could not process; ask who gave it that information.","exam":["THE CONCEPT OF ERROR","★ The common computer view: the computer got information it couldn't process, so the human gets blamed.","★ Better view: human and machine cooperate. The job is to finish the task, not assign blame."],"notes":["3. The concept of error","★ Common computer view of error: the computer was given information it could not process","Blame is then shifted onto the human being","⚙ Achieving a goal should be a cooperative endeavor between human and machine","⚙ The task is not to assess blame but to complete the task"]}
 },
 {
 "q": "An application answers every unparseable input with the message 'User error: fix your input.' Which principle does this design violate?",
@@ -75,7 +75,7 @@
 "answer": 0,
 "explanation": "Achieving a goal should be a cooperative endeavor between human and machine. Pinning the fault on the user shifts blame instead of helping complete the task.",
 "source": "notes",
-"hint": {"exam":["THE CONCEPT OF ERROR","★ The common computer view: the computer got information it couldn't process, so the human gets blamed.","★ Better view: human and machine cooperate. The job is to finish the task, not assign blame."],"notes":["3. The concept of error","★ Common computer view of error: the computer was given information it could not process","Blame is then shifted onto the human being","⚙ Achieving a goal should be a cooperative endeavor between human and machine","⚙ The task is not to assess blame but to complete the task","EASIER: Stop asking who is at fault and help get the job done."]}
+"hint": {"tip":"This message follows the common computer view of error, and the lecture argues for the opposite view.","exam":["THE CONCEPT OF ERROR","★ The common computer view: the computer got information it couldn't process, so the human gets blamed.","★ Better view: human and machine cooperate. The job is to finish the task, not assign blame."],"notes":["3. The concept of error","Blame is then shifted onto the human being","⚙ Achieving a goal should be a cooperative endeavor between human and machine","⚙ The task is not to assess blame but to complete the task","EASIER: Stop asking who is at fault and help get the job done."]}
 },
 {
 "q": "What is the origin of a slip?",
@@ -88,7 +88,7 @@
 "answer": 0,
 "explanation": "Slips result from automatic behavior. Conscious deliberation, poor goals, and misclassification are the sources of mistakes.",
 "source": "notes",
-"hint": {"exam":["SLIPS VS MISTAKES","★ Slips come from automatic behavior (autopilot).","★ Mistakes come from conscious deliberation (choosing the wrong goal).","⚙ Six slips: capture, description, data-driven, association activation, loss of activation, mode errors."],"notes":["4. Types of error","★ Slips result from automatic behavior","★ Mistakes stem from conscious deliberation","EASIER: A slip is autopilot going wrong, a mistake is thinking it through and getting it wrong.","Six types of slips: capture, description, data driven, association activation, loss of activation, and mode errors"]}
+"hint": {"tip":"A slip is set against a mistake, which comes from thinking things through.","exam":["SLIPS VS MISTAKES","★ Slips come from automatic behavior (autopilot).","★ Mistakes come from conscious deliberation (choosing the wrong goal).","⚙ Six slips: capture, description, data-driven, association activation, loss of activation, mode errors."],"notes":["4. Types of error","★ Slips result from automatic behavior","★ Mistakes stem from conscious deliberation","EASIER: A slip is autopilot going wrong, a mistake is thinking it through and getting it wrong.","Six types of slips: capture, description, data driven, association activation, loss of activation, and mode errors"]}
 },
 {
 "q": "After careful deliberation, a driver concludes the lane ahead is closed and detours, but the lane was actually open. How is this error classified?",
@@ -101,7 +101,7 @@
 "answer": 1,
 "explanation": "Mistakes stem from conscious deliberation, here a poor decision based on a misjudged situation. An unwanted outcome alone does not make something a slip; slips come from automatic behavior.",
 "source": "notes",
-"hint": {"exam":["SLIPS VS MISTAKES","★ Slips come from automatic behavior (autopilot).","★ Mistakes come from conscious deliberation (choosing the wrong goal).","⚙ Six slips: capture, description, data-driven, association activation, loss of activation, mode errors."],"notes":["4. Types of error","★ Slips result from automatic behavior","★ Mistakes stem from conscious deliberation","EASIER: A slip is autopilot going wrong, a mistake is thinking it through and getting it wrong.","Six types of slips: capture, description, data driven, association activation, loss of activation, and mode errors"]}
+"hint": {"tip":"The driver thought it through before acting; compare that with errors made on autopilot.","exam":["SLIPS VS MISTAKES","★ Slips come from automatic behavior (autopilot).","★ Mistakes come from conscious deliberation (choosing the wrong goal).","⚙ Six slips: capture, description, data-driven, association activation, loss of activation, mode errors."],"notes":["4. Types of error","★ Slips result from automatic behavior","★ Mistakes stem from conscious deliberation","EASIER: A slip is autopilot going wrong, a mistake is thinking it through and getting it wrong.","Six types of slips: capture, description, data driven, association activation, loss of activation, and mode errors"]}
 },
 {
 "q": "Which of these is NOT one of the six types of slips?",
@@ -114,7 +114,7 @@
 "answer": 3,
 "explanation": "The six slip types are capture, description, data driven, association activation, loss of activation, and mode errors. Relevance bias is a factor in failing to detect problems.",
 "source": "notes",
-"hint": {"exam":["SLIPS VS MISTAKES","★ Slips come from automatic behavior (autopilot).","★ Mistakes come from conscious deliberation (choosing the wrong goal).","⚙ Six slips: capture, description, data-driven, association activation, loss of activation, mode errors."],"notes":["4. Types of error","★ Slips result from automatic behavior","★ Mistakes stem from conscious deliberation","EASIER: A slip is autopilot going wrong, a mistake is thinking it through and getting it wrong.","Six types of slips: capture, description, data driven, association activation, loss of activation, and mode errors"]}
+"hint": {"tip":"The six slips are all kinds of action going wrong on autopilot, from habits to modes.","exam":["THE SLIPS","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.","★ Freudian slip: a verbal or memory slip that reveals the subconscious."],"notes":["4. Types of error","★ Slips result from automatic behavior","★ Mistakes stem from conscious deliberation","EASIER: A slip is autopilot going wrong, a mistake is thinking it through and getting it wrong.","Six types of slips: capture, description, data driven, association activation, loss of activation, and mode errors"]}
 },
 {
 "q": "In a capture error, what takes over the intended action?",
@@ -127,7 +127,7 @@
 "answer": 3,
 "explanation": "A frequently done activity captures the one intended. Sensory triggers describe data-driven errors, unconscious wishes describe Freudian slips, and modes describe mode errors.",
 "source": "notes",
-"hint": {"exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on."],"notes":["5. Capture errors","★ Capture error: a frequently done activity captures the one intended","Example: mistakenly dialing telephone numbers with the same prefix","Example: 426-6001 is the Ateneo trunk line and 426-6071 is the DISCS direct line","EASIER: A habit grabs the steering wheel from the thing you meant to do."]}
+"hint": {"tip":"Something grabs the steering wheel from the action you meant; ask what usually does that on autopilot.","exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do."],"notes":["5. Capture errors","★ Capture error: a frequently done activity captures the one intended","Example: mistakenly dialing telephone numbers with the same prefix","Example: 426-6001 is the Ateneo trunk line and 426-6071 is the DISCS direct line","EASIER: A habit grabs the steering wheel from the thing you meant to do."]}
 },
 {
 "q": "A caller means to dial the DISCS direct line (426-6071) but dials the Ateneo trunk line (426-6001), which shares the same prefix. Which slip is this?",
@@ -140,7 +140,7 @@
 "answer": 2,
 "explanation": "Dialing a number with the same prefix as the intended one is the lecture's example of a capture error, where the frequently done activity takes over.",
 "source": "notes",
-"hint": {"exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on."],"notes":["5. Capture errors","★ Capture error: a frequently done activity captures the one intended","Example: mistakenly dialing telephone numbers with the same prefix","Example: 426-6001 is the Ateneo trunk line and 426-6071 is the DISCS direct line","EASIER: A habit grabs the steering wheel from the thing you meant to do."]}
+"hint": {"tip":"The two numbers start the same, so the familiar line pulls the dialing away from the one intended.","exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do."],"notes":["5. Capture errors","★ Capture error: a frequently done activity captures the one intended","Example: mistakenly dialing telephone numbers with the same prefix","Example: 426-6001 is the Ateneo trunk line and 426-6071 is the DISCS direct line","EASIER: A habit grabs the steering wheel from the thing you meant to do."]}
 },
 {
 "q": "Which statement defines a description error?",
@@ -153,7 +153,7 @@
 "answer": 3,
 "explanation": "A description error is an action performed on the wrong artifact. The other options describe mode, loss-of-activation, and capture errors.",
 "source": "notes",
-"hint": {"exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on."],"notes":["6. Description errors","★ Description error: an action is performed on the wrong artifact","EASIER: Right action, wrong object."]}
+"hint": {"tip":"In this slip the action itself is the right one, unlike mode errors, which are about the system's state.","exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do."],"notes":["6. Description errors","★ Description error: an action is performed on the wrong artifact","EASIER: Right action, wrong object."]}
 },
 {
 "q": "You intend to pour milk into your coffee but pour it into the identical-looking mug of tea beside it. Which slip is this?",
@@ -166,7 +166,7 @@
 "answer": 1,
 "explanation": "The action was right but was performed on the wrong artifact, which is a description error.",
 "source": "notes",
-"hint": {"exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on."],"notes":["6. Description errors","★ Description error: an action is performed on the wrong artifact","EASIER: Right action, wrong object."]}
+"hint": {"tip":"The pouring went fine; look at the two mugs that look the same.","exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do."],"notes":["6. Description errors","★ Description error: an action is performed on the wrong artifact","EASIER: Right action, wrong object."]}
 },
 {
 "q": "Data-driven errors are triggered by:",
@@ -179,7 +179,7 @@
 "answer": 0,
 "explanation": "Data-driven errors are triggered by the arrival of sensory data. A habitual activity is capture, a poor goal is a mistake, and the wrong mode is a mode error.",
 "source": "notes",
-"hint": {"exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on."],"notes":["7. Data-driven errors","★ Data-driven error: triggered by the arrival of sensory data","Example: typing what you are thinking, hearing, or seeing and not what is intended","Example: calling someone by the wrong name","Slide-note anecdote under this topic: a thief shouted a stick-up at a bank and the 20-year-old teller told him he was in the wrong line and to wait over there, and he waited until the police arrived","EASIER: What comes in through your senses leaks into what you do."]}
+"hint": {"tip":"Examples are typing what you hear or calling someone by the wrong name.","exam":["THE SLIPS","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on."],"notes":["7. Data-driven errors","★ Data-driven error: triggered by the arrival of sensory data","Example: typing what you are thinking, hearing, or seeing and not what is intended","Example: calling someone by the wrong name","Slide-note anecdote under this topic: a thief shouted a stick-up at a bank and the 20-year-old teller told him he was in the wrong line and to wait over there, and he waited until the police arrived"]}
 },
 {
 "q": "A Freudian slip is:",
@@ -192,7 +192,7 @@
 "answer": 3,
 "explanation": "A Freudian slip is a verbal or memory mistake that usually reveals the subconscious. The others describe capture errors, relevance bias, and mode errors.",
 "source": "notes",
-"hint": {"exam":["THE SLIPS","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.","★ Freudian slip: a verbal or memory slip that reveals the subconscious."],"notes":["8. Freudian slips","★ Freudian slip: a verbal or memory mistake that usually reveals the subconscious"]}
+"hint": {"tip":"This slip shows up in what people say or remember, and it tends to give away more than they meant.","exam":["THE SLIPS","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.","★ Freudian slip: a verbal or memory slip that reveals the subconscious."],"notes":["8. Freudian slips","★ Freudian slip: a verbal or memory mistake that usually reveals the subconscious"]}
 },
 {
 "q": "Loss-of-activation errors are errors of:",
@@ -205,7 +205,7 @@
 "answer": 3,
 "explanation": "A loss-of-activation error is forgetting to do something. Wrong artifact is description, wrong mode is mode error, and inappropriate goals are mistakes.",
 "source": "notes",
-"hint": {"exam":["WATCH OUT","⚙ Slip is automatic. Mistake is deliberate.","⚙ CAPS LOCK password is a mode error.","⚙ Same prefix phone number is a capture error.","⚙ Forgetting to do something is loss of activation."],"notes":["9. Loss-of-activation errors","★ Loss-of-activation error: forgetting to do something","EASIER: The intention faded before you carried it out."]}
+"hint": {"tip":"Unlike the other slips, nothing wrong gets done here; the problem is what never happens.","exam":["THE SLIPS","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.","★ Freudian slip: a verbal or memory slip that reveals the subconscious."],"notes":["9. Loss-of-activation errors","★ Loss-of-activation error: forgetting to do something","EASIER: The intention faded before you carried it out."]}
 },
 {
 "q": "Mode errors are:",
@@ -218,7 +218,7 @@
 "answer": 0,
 "explanation": "A mode error is an action sequence performed in the wrong mode. The other options are description, data-driven, and loss-of-activation errors.",
 "source": "notes",
-"hint": {"exam":["THE SLIPS","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.","★ Freudian slip: a verbal or memory slip that reveals the subconscious."],"notes":["11. Mode errors","★ Mode error: an action sequence performed in the wrong mode","Example: typing in the password with CAPS LOCK on","Slide-note anecdote near this topic: a government secretary mistakenly sent a personal letter to all government offices","EASIER: Right keystrokes, wrong state of the system."]}
+"hint": {"tip":"The lecture's example is typing a password with CAPS LOCK on.","exam":["THE SLIPS","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.","★ Freudian slip: a verbal or memory slip that reveals the subconscious."],"notes":["11. Mode errors","★ Mode error: an action sequence performed in the wrong mode","Example: typing in the password with CAPS LOCK on","Slide-note anecdote near this topic: a government secretary mistakenly sent a personal letter to all government offices","EASIER: Right keystrokes, wrong state of the system."]}
 },
 {
 "q": "A user types the correct password but is rejected because CAPS LOCK is on. Which slip is this?",
@@ -231,7 +231,7 @@
 "answer": 2,
 "explanation": "The right keystrokes were performed while the keyboard was in the wrong mode, the lecture's example of a mode error.",
 "source": "notes",
-"hint": {"exam":["THE SLIPS","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.","★ Freudian slip: a verbal or memory slip that reveals the subconscious."],"notes":["11. Mode errors","★ Mode error: an action sequence performed in the wrong mode","Example: typing in the password with CAPS LOCK on","Slide-note anecdote near this topic: a government secretary mistakenly sent a personal letter to all government offices","EASIER: Right keystrokes, wrong state of the system."]}
+"hint": {"tip":"The keystrokes were right, but the keyboard was in a different state.","exam":["THE SLIPS","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do.","★ Mode error: the right action in the wrong mode. Typing a password with CAPS LOCK on.","★ Freudian slip: a verbal or memory slip that reveals the subconscious."],"notes":["11. Mode errors","★ Mode error: an action sequence performed in the wrong mode","Example: typing in the password with CAPS LOCK on","Slide-note anecdote near this topic: a government secretary mistakenly sent a personal letter to all government offices","EASIER: Right keystrokes, wrong state of the system."]}
 },
 {
 "q": "Which describes a mistake as opposed to a slip?",
@@ -244,7 +244,7 @@
 "answer": 2,
 "explanation": "Mistakes involve choosing an inappropriate goal or a poor decision. The other options are data-driven, loss-of-activation, and capture slips.",
 "source": "notes",
-"hint": {"exam":["MISTAKES","★ Mistake: choosing an inappropriate goal. A poor decision, misjudging a situation, or missing factors.","⚙ Messy human thinking also brings creativity, discovery, and robust behavior."],"notes":["12. Mistakes","★ Mistake: choice of an inappropriate goal","Mistakes include a poor decision, misclassifying a situation, or failing to take all factors into account","Mental thought is not neat and orderly","The disorder leads to creativity, discovery, and great robustness of behavior"]}
+"hint": {"tip":"Mistakes stem from conscious deliberation, while slips stem from autopilot.","exam":["MISTAKES","★ Mistake: choosing an inappropriate goal. A poor decision, misjudging a situation, or missing factors.","⚙ Messy human thinking also brings creativity, discovery, and robust behavior."],"notes":["12. Mistakes","★ Mistake: choice of an inappropriate goal","Mistakes include a poor decision, misclassifying a situation, or failing to take all factors into account","Mental thought is not neat and orderly","The disorder leads to creativity, discovery, and great robustness of behavior"]}
 },
 {
 "q": "An operator misreads a panel, decides the plant is in a normal state when it is in a fault condition, and proceeds accordingly. Which classification fits?",
@@ -257,7 +257,7 @@
 "answer": 0,
 "explanation": "Misclassifying a situation leads to a poor decision, which is a mistake. No habit, forgotten step, or wrong-mode action is described.",
 "source": "notes",
-"hint": {"exam":["MISTAKES","★ Mistake: choosing an inappropriate goal. A poor decision, misjudging a situation, or missing factors.","⚙ Messy human thinking also brings creativity, discovery, and robust behavior."],"notes":["12. Mistakes","★ Mistake: choice of an inappropriate goal","Mistakes include a poor decision, misclassifying a situation, or failing to take all factors into account","Mental thought is not neat and orderly","The disorder leads to creativity, discovery, and great robustness of behavior"]}
+"hint": {"tip":"The operator was thinking, not acting on autopilot, when the error happened.","exam":["MISTAKES","★ Mistake: choosing an inappropriate goal. A poor decision, misjudging a situation, or missing factors.","⚙ Messy human thinking also brings creativity, discovery, and robust behavior."],"notes":["12. Mistakes","★ Mistake: choice of an inappropriate goal","Mistakes include a poor decision, misclassifying a situation, or failing to take all factors into account","Mental thought is not neat and orderly","The disorder leads to creativity, discovery, and great robustness of behavior"]}
 },
 {
 "q": "Human mental thought is not neat and orderly. What does the lecture say follows from this disorder?",
@@ -270,7 +270,7 @@
 "answer": 2,
 "explanation": "The same disorder behind human error also leads to creativity, discovery, and great robustness of behavior.",
 "source": "notes",
-"hint": {"exam":["MISTAKES","★ Mistake: choosing an inappropriate goal. A poor decision, misjudging a situation, or missing factors.","⚙ Messy human thinking also brings creativity, discovery, and robust behavior."],"notes":["12. Mistakes","★ Mistake: choice of an inappropriate goal","Mistakes include a poor decision, misclassifying a situation, or failing to take all factors into account","Mental thought is not neat and orderly","The disorder leads to creativity, discovery, and great robustness of behavior"]}
+"hint": {"tip":"The lecture sees this messiness as having an upside, not just a downside.","exam":["MISTAKES","★ Mistake: choosing an inappropriate goal. A poor decision, misjudging a situation, or missing factors.","⚙ Messy human thinking also brings creativity, discovery, and robust behavior."],"notes":["12. Mistakes","★ Mistake: choice of an inappropriate goal","Mistakes include a poor decision, misclassifying a situation, or failing to take all factors into account","Mental thought is not neat and orderly","The disorder leads to creativity, discovery, and great robustness of behavior"]}
 },
 {
 "q": "Which statement about a user's ability to detect errors is supported?",
@@ -283,7 +283,7 @@
 "answer": 1,
 "explanation": "The user's ability to detect errors is unreliable. Relevance bias, partial explanation, and model-world overlap are given as reasons.",
 "source": "notes",
-"hint": {"exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
+"hint": {"tip":"The three factors in the lecture, like relevance bias, exist to explain failure to detect problems.","exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world"]}
 },
 {
 "q": "Relevance bias means:",
@@ -296,7 +296,7 @@
 "answer": 1,
 "explanation": "Relevance bias is seeking confirmatory evidence when evaluating a hypothesis. The other options describe partial explanation, overlap of model and world, and a made-up factor.",
 "source": "notes",
-"hint": {"exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
+"hint": {"tip":"It concerns what people pay attention to when they already believe something.","exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world"]}
 },
 {
 "q": "Partial explanation refers to:",
@@ -309,7 +309,7 @@
 "answer": 1,
 "explanation": "Partial explanation is a crude agreement between what the user expects and what he sees. A mental model that is only partly consistent with the world is overlap of model and world, and seeking only confirming evidence is relevance bias.",
 "source": "notes",
-"hint": {"exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
+"hint": {"tip":"Unlike relevance bias, which is about seeking proof, this one is about how strict the match must be.","exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
 },
 {
 "q": "Overlap of model and world means:",
@@ -322,7 +322,7 @@
 "answer": 2,
 "explanation": "Overlap of model and world is a mental model that is partially consistent with the world. Seeking confirmatory evidence is relevance bias, and a crude agreement between expectation and observation is partial explanation.",
 "source": "notes",
-"hint": {"exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
+"hint": {"tip":"Think of the model in the user's head and the real world as two circles.","exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
 },
 {
 "q": "Which pairing of factor and description is correct?",
@@ -335,7 +335,7 @@
 "answer": 0,
 "explanation": "Overlap of model and world is a partly consistent mental model. The pairings that give relevance bias the description of partial explanation, or partial explanation the description of relevance bias, are swapped, and a shared-prefix dialing error describes a capture error.",
 "source": "notes",
-"hint": {"exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
+"hint": {"tip":"Each factor explains why users miss errors; think of what an overlap between two things means.","exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
 },
 {
 "q": "The lecture's treatment of errors is drawn from which work?",
@@ -348,7 +348,7 @@
 "answer": 3,
 "explanation": "The material is attributed to Norman, D.A. (1988), The Design of Everyday Things.",
 "source": "notes",
-"hint": {"exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["5. Capture errors","★ Capture error: a frequently done activity captures the one intended","Example: mistakenly dialing telephone numbers with the same prefix","Example: 426-6001 is the Ateneo trunk line and 426-6071 is the DISCS direct line","EASIER: A habit grabs the steering wheel from the thing you meant to do."]}
+"hint": {"tip":"The source came out in the late 1980s and looks at design beyond just computers.","exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["5. Capture errors","★ Capture error: a frequently done activity captures the one intended","Example: mistakenly dialing telephone numbers with the same prefix","Example: 426-6001 is the Ateneo trunk line and 426-6071 is the DISCS direct line","EASIER: A habit grabs the steering wheel from the thing you meant to do."]}
 },
 {
 "q": "Which statement about human and computer computation is NOT true?",
@@ -361,7 +361,7 @@
 "answer": 3,
 "explanation": "Computer computation is fast, high speed, precise, and not fault tolerant. Slow, complex, highly parallel processing describes humans, so the first statement is the false one.",
 "source": "notes",
-"hint": {"exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["2. Differences in computation","★ Human computation is slow, complex, highly parallel, subject to rapid change, error tolerant, and forgiving","★ Computer computation is fast, high speed, precise, and not fault tolerant","EASIER: People are sloppy but flexible, machines are exact but brittle."]}
+"hint": {"tip":"Human thinking is sloppy but flexible, while machine thinking is exact but brittle.","exam":["HUMAN VS COMPUTER","★ Humans: millions of years of evolution, built for survival not precision, robust to surprises, can deceive.","★ Computers: less than 100 years old, reliable, consistent, based on math.","★ Human computation: slow, complex, highly parallel, changes fast, error tolerant, forgiving.","★ Computer computation: fast, precise, not fault tolerant."],"notes":["2. Differences in computation","★ Human computation is slow, complex, highly parallel, subject to rapid change, error tolerant, and forgiving","★ Computer computation is fast, high speed, precise, and not fault tolerant","EASIER: People are sloppy but flexible, machines are exact but brittle."]}
 },
 {
 "q": "Which pairing of slip type and description is mismatched?",
@@ -374,7 +374,7 @@
 "answer": 1,
 "explanation": "A description error is an action performed on the wrong artifact. Being triggered by the arrival of sensory data defines a data-driven error. The other three pairings are correct.",
 "source": "notes",
-"hint": {"exam":["SLIPS VS MISTAKES","★ Slips come from automatic behavior (autopilot).","★ Mistakes come from conscious deliberation (choosing the wrong goal).","⚙ Six slips: capture, description, data-driven, association activation, loss of activation, mode errors."],"notes":["4. Types of error","★ Slips result from automatic behavior","★ Mistakes stem from conscious deliberation","EASIER: A slip is autopilot going wrong, a mistake is thinking it through and getting it wrong.","Six types of slips: capture, description, data driven, association activation, loss of activation, and mode errors"]}
+"hint": {"tip":"Each slip type has one trigger of its own, so check whether a trigger got moved to the wrong name.","exam":["THE SLIPS","★ Capture error: a habit takes over the intended action. Dialing a number with the same prefix as one you dial often.","★ Description error: the right action on the wrong object.","★ Data-driven error: incoming sensory data leaks into what you do. Typing what you hear, calling someone the wrong name.","★ Loss-of-activation error: forgetting what you meant to do."],"notes":["6. Description errors","★ Description error: an action is performed on the wrong artifact","EASIER: Right action, wrong object."]}
 },
 {
 "q": "Which statement about failure to detect problems is NOT true?",
@@ -387,6 +387,6 @@
 "answer": 0,
 "explanation": "Overlap of model and world means the mental model is only partially consistent with the world, not fully consistent. The other three statements are accurate.",
 "source": "notes",
-"hint": {"exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world","EASIER: Users look for proof they are right, accept a rough match, and rely on a model that is only partly true."]}
+"hint": {"tip":"All three factors explain why users miss their own errors, so each one describes a flaw.","exam":["FAILURE TO DETECT PROBLEMS","★ Users are unreliable at spotting their own errors.","★ Relevance bias: looking for evidence that confirms what you think.","★ Partial explanation: accepting a rough match between what you expect and what you see.","★ Overlap of model and world: the user's mental model is only partly right."],"notes":["13. Failure to detect problems","★ The user's ability to detect errors is unreliable","★ Relevance bias: people seek confirmatory evidence when evaluating a hypothesis","★ Partial explanation: crude agreement between what the user expects and what he sees","★ Overlap of model and world: the user's mental model is partially consistent with the world"]}
 }
 ]

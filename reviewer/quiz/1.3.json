@@ -10,7 +10,7 @@
 "answer": 0,
 "explanation": "Data is the raw ingredients; information is the finished meal produced by processing the data.",
 "source": "notes",
-"hint": {"exam":["DATA VS INFORMATION","★ Data: raw facts with no context, like 23, 56, 78, 12.","★ Information: data processed so it means something, like their average, 42.25.","EASIER: Data is the ingredients. Information is the finished meal."],"notes":["QUICK SELF-TEST","Q: What is the difference between data and information?","★ Data is raw facts with no context. Information is data that has been processed so it means something.","Q: How many bits are in the outcome of a fair coin toss?","★ 1 bit.","Q: How many values can 5 bits distinguish?"]}
+"hint": {"tip":"Data is the ingredients; information is the finished meal.","exam":["DATA VS INFORMATION","★ Data: raw facts with no context, like 23, 56, 78, 12.","★ Information: data processed so it means something, like their average, 42.25.","EASIER: Data is the ingredients. Information is the finished meal."],"notes":["QUICK SELF-TEST","Q: What is the difference between data and information?","★ Data is raw facts with no context. Information is data that has been processed so it means something.","Q: How many bits are in the outcome of a fair coin toss?","★ 1 bit."]}
 },
 {
 "q": "A sensor records the readings 14, 18, 22, and 26. A student computes their average, 20. Which description fits the number 20?",
@@ -23,7 +23,7 @@
 "answer": 1,
 "explanation": "The sum is 80, so the average is:\n$80 / 4 = 20$\nProcessing the data into a meaningful summary makes it information.",
 "source": "notes",
-"hint": {"exam":["DATA VS INFORMATION","★ Data: raw facts with no context, like 23, 56, 78, 12.","★ Information: data processed so it means something, like their average, 42.25.","EASIER: Data is the ingredients. Information is the finished meal."],"notes":["DATA VS. INFORMATION","★ Data: raw facts with no context, such as the numbers 23, 56, 78, 12.","★ Information: data that has been processed so it means something.","⚙ Add the numbers: 23 + 56 + 78 + 12 = 169.","⚙ Divide by how many numbers there are: 169 ÷ 4 = 42.25.","⚙ The average, 42.25, is information."]}
+"hint": {"tip":"Compare it with the notes' list 23, 56, 78, 12 and what their average became.","exam":["DATA VS INFORMATION","★ Data: raw facts with no context, like 23, 56, 78, 12.","★ Information: data processed so it means something, like their average, 42.25.","EASIER: Data is the ingredients. Information is the finished meal."],"notes":["DATA VS. INFORMATION","★ Data: raw facts with no context, such as the numbers 23, 56, 78, 12.","★ Information: data that has been processed so it means something.","⚙ Add the numbers: 23 + 56 + 78 + 12 = 169.","⚙ Divide by how many numbers there are: 169 ÷ 4 = 42.25."]}
 },
 {
 "q": "In the way computer scientists measure information, what is one bit?",
@@ -36,7 +36,7 @@
 "answer": 2,
 "explanation": "One bit halves the possibilities, like the answer to an equally likely yes/no question.",
 "source": "notes",
-"hint": {"exam":["THE BIT","★ One bit: the information that cuts the possibilities in half. The answer to one fair yes/no question.","⚙ A coin toss is exactly 1 bit (0 for heads, 1 for tails)."],"notes":["WHAT A BIT IS","Computer scientists measure information by how much it reduces uncertainty.","★ One bit is the amount of information that cuts the possibilities in half.","It is the same as the answer to a yes/no question where both answers were equally likely beforehand.","EASIER: A bit is the answer to one fair yes/no question.","Coin toss example: before you look, there are 2 possibilities (heads or tails). After you learn the result, there is 1."]}
+"hint": {"tip":"Before a coin toss there are two possibilities; after you learn the result there is one.","exam":["THE BIT","★ One bit: the information that cuts the possibilities in half. The answer to one fair yes/no question.","⚙ A coin toss is exactly 1 bit (0 for heads, 1 for tails)."],"notes":["WHAT A BIT IS","Computer scientists measure information by how much it reduces uncertainty.","★ One bit is the amount of information that cuts the possibilities in half.","It is the same as the answer to a yes/no question where both answers were equally likely beforehand.","EASIER: A bit is the answer to one fair yes/no question."]}
 },
 {
 "q": "Which question carries exactly one bit of information when you ask it?",
@@ -49,7 +49,7 @@
 "answer": 3,
 "explanation": "A bit comes from a yes/no question where both answers are equally likely beforehand, as with a fair coin.",
 "source": "notes",
-"hint": {"exam":["THE BIT","★ One bit: the information that cuts the possibilities in half. The answer to one fair yes/no question.","⚙ A coin toss is exactly 1 bit (0 for heads, 1 for tails)."],"notes":["WHAT A BIT IS","Computer scientists measure information by how much it reduces uncertainty.","★ One bit is the amount of information that cuts the possibilities in half.","It is the same as the answer to a yes/no question where both answers were equally likely beforehand.","EASIER: A bit is the answer to one fair yes/no question.","Coin toss example: before you look, there are 2 possibilities (heads or tails). After you learn the result, there is 1."]}
+"hint": {"tip":"Look for a question whose yes and no were equally likely before you asked.","exam":["THE BIT","★ One bit: the information that cuts the possibilities in half. The answer to one fair yes/no question.","⚙ A coin toss is exactly 1 bit (0 for heads, 1 for tails)."],"notes":["WHAT A BIT IS","It is the same as the answer to a yes/no question where both answers were equally likely beforehand.","EASIER: A bit is the answer to one fair yes/no question.","Coin toss example: before you look, there are 2 possibilities (heads or tails). After you learn the result, there is 1.","You used exactly one bit. We write the two values as 0 and 1, for example 0 = heads and 1 = tails."]}
 },
 {
 "q": "Why can a single bit not identify the outcome of a six-sided die roll on its own?",
@@ -62,7 +62,7 @@
 "answer": 3,
 "explanation": "A bit separates 2 possibilities, so identifying one of 6 outcomes needs several yes/no answers.",
 "source": "notes",
-"hint": {"exam":["POWERS OF TWO AND LOGARITHMS","★ n bits can tell apart $2^{n}$ values.","★ k values need $\\log_2 k$ bits. Round up to get whole questions.","⚙ One die roll: $\\log_2 6 \\approx 2.58$ bits.","⚙ 100 values: $\\log_2 100 \\approx 6.64$, so 7 questions.","★ Write \"2.58 bits\" and \"3 questions in the worst case\", never \"2.58 questions\"."],"notes":["THE SIX-SIDED DIE","A die has 6 equally likely outcomes, and one bit can only separate 2 things. So how many yes/no questions do we need?","★ Bad strategy: ask \"Is it 6?\", then \"Is it 5?\", and so on. You need up to 5 questions.","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions.","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely."]}
+"hint": {"tip":"A bit is one halving; ask whether one halving can narrow six faces down to one.","exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$"],"notes":["THE SIX-SIDED DIE","A die has 6 equally likely outcomes, and one bit can only separate 2 things. So how many yes/no questions do we need?","★ Bad strategy: ask \"Is it 6?\", then \"Is it 5?\", and so on. You need up to 5 questions.","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions."]}
 },
 {
 "q": "A player finds a die roll by asking 'Is it 6?', then 'Is it 5?', and so on down the line. What is the maximum number of questions needed?",
@@ -75,7 +75,7 @@
 "answer": 2,
 "explanation": "After 5 'no' answers only one value remains, so no sixth question is needed; the worst case is 5.",
 "source": "notes",
-"hint": {"exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$","⚙ Bad strategy: $\\mathrm{E} = \\dfrac{20}{6} = 3\\tfrac{1}{3}$"],"notes":["THE SIX-SIDED DIE","A die has 6 equally likely outcomes, and one bit can only separate 2 things. So how many yes/no questions do we need?","★ Bad strategy: ask \"Is it 6?\", then \"Is it 5?\", and so on. You need up to 5 questions.","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions.","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely."]}
+"hint": {"tip":"Count down from 6; after enough \"no\" replies the die must be the last face, with no extra question.","exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$"],"notes":["THE SIX-SIDED DIE","A die has 6 equally likely outcomes, and one bit can only separate 2 things. So how many yes/no questions do we need?","★ Bad strategy: ask \"Is it 6?\", then \"Is it 5?\", and so on. You need up to 5 questions.","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions."]}
 },
 {
 "q": "Using the strategy 'Is it 6?', 'Is it 5?', and so on, the outcomes 6, 5, 4, 3, 2, 1 need 1, 2, 3, 4, 5, 5 questions. What is the average number of questions?",
@@ -88,7 +88,7 @@
 "answer": 1,
 "explanation": "Add the values, then divide by 6:\n$1 + 2 + 3 + 4 + 5 + 5 = 20$\n$20 / 6 = 3\\tfrac{1}{3}$",
 "source": "notes",
-"hint": {"exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$","⚙ Bad strategy: $\\mathrm{E} = \\dfrac{20}{6} = 3\\tfrac{1}{3}$"],"notes":["EXPECTED VALUE (THE AVERAGE NUMBER OF QUESTIONS)","It has nothing to do with \"trials\" or \"success\".","EASIER: Expected value is a weighted average. Multiply each outcome's question count by its chance, then add everything up.","⚙ Each die outcome has probability 1/6.","⚙ Good strategy: $\\mathrm{E} = (2 + 3 + 3 + 2 + 3 + 3) × \\frac{1}{6} = \\frac{16}{6} = 2\\tfrac{2}{3}$.","⚙ Bad strategy: $\\mathrm{E} = (1 + 2 + 3 + 4 + 5 + 5) × \\frac{1}{6} = \\frac{20}{6} = 3\\tfrac{1}{3}$."]}
+"hint": {"tip":"Add the six counts together, then divide by 6, since each face has probability 1/6.","exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$"],"notes":["EXPECTED VALUE (THE AVERAGE NUMBER OF QUESTIONS)","It has nothing to do with \"trials\" or \"success\".","EASIER: Expected value is a weighted average. Multiply each outcome's question count by its chance, then add everything up.","⚙ Each die outcome has probability 1/6.","⚙ Good strategy: $\\mathrm{E} = (2 + 3 + 3 + 2 + 3 + 3) × \\frac{1}{6} = \\frac{16}{6} = 2\\tfrac{2}{3}$."]}
 },
 {
 "q": "For the die, why is 'Is it at least 4?' a good first question?",
@@ -101,7 +101,7 @@
 "answer": 0,
 "explanation": "A 3 versus 3 split makes the question close to one full bit of information.",
 "source": "notes",
-"hint": {"exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$","⚙ Bad strategy: $\\mathrm{E} = \\dfrac{20}{6} = 3\\tfrac{1}{3}$"],"notes":["THE SIX-SIDED DIE","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions.","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely.","Start with \"Is it at least 4?\" because that is true for 3 of the 6 values, so it is 50/50.","If yes, the value is 4, 5, or 6. Ask \"Is it 4?\" and, if not, \"Is it 5?\".","If no, the value is 1, 2, or 3. Do the same thing: ask \"Is it 1?\" and, if not, \"Is it 2?\"."]}
+"hint": {"tip":"Count how many of the six faces make that question true.","exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$"],"notes":["THE SIX-SIDED DIE","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely.","Start with \"Is it at least 4?\" because that is true for 3 of the 6 values, so it is 50/50.","If yes, the value is 4, 5, or 6. Ask \"Is it 4?\" and, if not, \"Is it 5?\".","If no, the value is 1, 2, or 3. Do the same thing: ask \"Is it 1?\" and, if not, \"Is it 2?\"."]}
 },
 {
 "q": "Under the good strategy the six outcomes need 2, 3, 3, 2, 3, 3 questions. What is the average?",
@@ -114,7 +114,7 @@
 "answer": 1,
 "explanation": "Add the values, then divide by 6:\n$2 + 3 + 3 + 2 + 3 + 3 = 16$\n$16 / 6 = 2\\tfrac{2}{3}$",
 "source": "notes",
-"hint": {"exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$","⚙ Bad strategy: $\\mathrm{E} = \\dfrac{20}{6} = 3\\tfrac{1}{3}$"],"notes":["EXPECTED VALUE (THE AVERAGE NUMBER OF QUESTIONS)","It has nothing to do with \"trials\" or \"success\".","EASIER: Expected value is a weighted average. Multiply each outcome's question count by its chance, then add everything up.","⚙ Each die outcome has probability 1/6.","⚙ Good strategy: $\\mathrm{E} = (2 + 3 + 3 + 2 + 3 + 3) × \\frac{1}{6} = \\frac{16}{6} = 2\\tfrac{2}{3}$.","⚙ Bad strategy: $\\mathrm{E} = (1 + 2 + 3 + 4 + 5 + 5) × \\frac{1}{6} = \\frac{20}{6} = 3\\tfrac{1}{3}$."]}
+"hint": {"tip":"Expected value is a weighted average: add each count times its 1/6 chance.","exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$"],"notes":["THE SIX-SIDED DIE","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions.","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely.","Start with \"Is it at least 4?\" because that is true for 3 of the 6 values, so it is 50/50.","If yes, the value is 4, 5, or 6. Ask \"Is it 4?\" and, if not, \"Is it 5?\"."]}
 },
 {
 "q": "How many different possibilities can 6 bits distinguish?",
@@ -127,7 +127,7 @@
 "answer": 2,
 "explanation": "With n bits you can distinguish $2^{n}$ possibilities. For 6 bits:\n$2^{6} = 64$",
 "source": "notes",
-"hint": {"exam":["THE BIT","★ One bit: the information that cuts the possibilities in half. The answer to one fair yes/no question.","⚙ A coin toss is exactly 1 bit (0 for heads, 1 for tails)."],"notes":["POWERS OF TWO AND LOGARITHMS","⚙ For the die: $\\log_2 6 ≈ 2.58$. Too small: $2^{2} = 4$. Too big: $2^{3} = 8$.","Since you can't ask 0.58 of a question, you round up to 3 questions for a single roll.","⚙ Added example: 100 values need 7 questions. $\\log_2 100 ≈ 6.64$. Too small: $2^{6} = 64$. Enough: $2^{7} = 128$.","⚙ Added example: 10 values need 4 questions. $\\log_2 10 ≈ 3.32$. Too small: $2^{3} = 8$. Enough: $2^{4} = 16$.","★ Bits vs. questions: the die roll contains about 2.58 bits of information, which is the theoretical minimum."]}
+"hint": {"tip":"Each extra bit doubles the possibilities, so start at 2 and keep doubling.","exam":["THE BIT","★ One bit: the information that cuts the possibilities in half. The answer to one fair yes/no question.","⚙ A coin toss is exactly 1 bit (0 for heads, 1 for tails)."],"notes":["POWERS OF TWO AND LOGARITHMS","★ With n bits you can distinguish $2^{n}$ possibilities.","⚙ 3 bits: 2 × 2 × 2 = 8 possibilities.","⚙ Added example: 5 bits: 2 × 2 × 2 × 2 × 2 = 32 possibilities.","★ To distinguish k possibilities you need $\\log_2 k$ bits."]}
 },
 {
 "q": "What is the smallest whole number of well-chosen yes/no questions that is guaranteed to identify one of 20 equally likely values?",
@@ -140,7 +140,7 @@
 "answer": 3,
 "explanation": "$\\log_2 20$ is about 4.32, so round up to 5. Four bits are not enough, since 16 is less than 20:\n$2^{4} = 16$",
 "source": "notes",
-"hint": {"exam":["POWERS OF TWO AND LOGARITHMS","★ n bits can tell apart $2^{n}$ values.","★ k values need $\\log_2 k$ bits. Round up to get whole questions.","⚙ One die roll: $\\log_2 6 \\approx 2.58$ bits.","⚙ 100 values: $\\log_2 100 \\approx 6.64$, so 7 questions.","★ Write \"2.58 bits\" and \"3 questions in the worst case\", never \"2.58 questions\"."],"notes":["THE SIX-SIDED DIE","★ Bad strategy: ask \"Is it 6?\", then \"Is it 5?\", and so on. You need up to 5 questions.","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely.","Start with \"Is it at least 4?\" because that is true for 3 of the 6 values, so it is 50/50.","If yes, the value is 4, 5, or 6. Ask \"Is it 4?\" and, if not, \"Is it 5?\"."]}
+"hint": {"tip":"Find the smallest power of 2 that reaches at least 20.","exam":["POWERS OF TWO AND LOGARITHMS","★ n bits can tell apart $2^{n}$ values.","★ k values need $\\log_2 k$ bits. Round up to get whole questions.","⚙ One die roll: $\\log_2 6 \\approx 2.58$ bits.","⚙ 100 values: $\\log_2 100 \\approx 6.64$, so 7 questions."],"notes":["THE SIX-SIDED DIE","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely.","Start with \"Is it at least 4?\" because that is true for 3 of the 6 values, so it is 50/50.","If yes, the value is 4, 5, or 6. Ask \"Is it 4?\" and, if not, \"Is it 5?\"."]}
 },
 {
 "q": "A die roll holds about 2.58 bits of information ($\\log_2 6$). Why does a single roll need 3 questions in the worst case?",
@@ -153,7 +153,7 @@
 "answer": 3,
 "explanation": "Questions come in whole numbers, so the fractional value 2.58 is rounded up to 3.",
 "source": "notes",
-"hint": {"exam":["POWERS OF TWO AND LOGARITHMS","★ n bits can tell apart $2^{n}$ values.","★ k values need $\\log_2 k$ bits. Round up to get whole questions.","⚙ One die roll: $\\log_2 6 \\approx 2.58$ bits.","⚙ 100 values: $\\log_2 100 \\approx 6.64$, so 7 questions.","★ Write \"2.58 bits\" and \"3 questions in the worst case\", never \"2.58 questions\"."],"notes":["POWERS OF TWO AND LOGARITHMS","EASIER: $\\log_2 k$ answers the question \"2 to what power gives k?\"","⚙ For the die: $\\log_2 6 ≈ 2.58$. Too small: $2^{2} = 4$. Too big: $2^{3} = 8$.","Since you can't ask 0.58 of a question, you round up to 3 questions for a single roll.","⚙ Added example: 100 values need 7 questions. $\\log_2 100 ≈ 6.64$. Too small: $2^{6} = 64$. Enough: $2^{7} = 128$.","⚙ Added example: 10 values need 4 questions. $\\log_2 10 ≈ 3.32$. Too small: $2^{3} = 8$. Enough: $2^{4} = 16$."]}
+"hint": {"tip":"2.58 bits is a theoretical minimum, but a real question either gets asked or it doesn't.","exam":["POWERS OF TWO AND LOGARITHMS","★ n bits can tell apart $2^{n}$ values.","★ k values need $\\log_2 k$ bits. Round up to get whole questions.","⚙ One die roll: $\\log_2 6 \\approx 2.58$ bits.","⚙ 100 values: $\\log_2 100 \\approx 6.64$, so 7 questions."],"notes":["POWERS OF TWO AND LOGARITHMS","⚙ Added example: 10 values need 4 questions. $\\log_2 10 ≈ 3.32$. Too small: $2^{3} = 8$. Enough: $2^{4} = 16$.","★ Bits vs. questions: the die roll contains about 2.58 bits of information, which is the theoretical minimum.","For a single roll, the best strategy averages 2⅔ (about 2.67) questions, and the worst case is 3.","You can only approach 2.58 on average by asking about many rolls together."]}
 },
 {
 "q": "Which statement about binary trees of yes/no questions is NOT true?",
@@ -166,7 +166,7 @@
 "answer": 2,
 "explanation": "Each leaf has exactly one path from the root, so the statement about several paths is false.",
 "source": "notes",
-"hint": {"exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","★ Binary tree: a diagram of yes/no questions.","★ Root: the top of the tree. Leaves: the bottom endpoints. Computer scientists draw trees upside down.","Each leaf has exactly one path from the root.","Reading the answers as bits gives the number.","⚙ No, No, No leads to leaf 0, which is binary 000."]}
+"hint": {"tip":"The true lines are the basic tree facts: names for the top and bottom, and how trees are drawn.","exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","★ Binary tree: a diagram of yes/no questions.","★ Root: the top of the tree. Leaves: the bottom endpoints. Computer scientists draw trees upside down.","Each leaf has exactly one path from the root.","Reading the answers as bits gives the number."]}
 },
 {
 "q": "In a 3-question tree, write Yes as 1 and No as 0. Which leaf number is reached by the answers Yes, No, Yes?",
@@ -179,7 +179,7 @@
 "answer": 1,
 "explanation": "Yes, No, Yes reads as binary 101:\n$101_{2} = 4 + 0 + 1 = 5$",
 "source": "notes",
-"hint": {"exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","Reading the answers as bits gives the number.","⚙ No, No, No leads to leaf 0, which is binary 000.","⚙ Yes, No, Yes leads to leaf 5, which is binary 101.","★ Depth: the longest path from root to leaf. A tree of depth d can distinguish up to 2ᵈ values.","EASIER: Each extra level of the tree doubles how many values you can tell apart."]}
+"hint": {"tip":"Write each Yes as 1 and each No as 0, then read the three digits as a binary number.","exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","⚙ Yes, No, Yes leads to leaf 5, which is binary 101.","★ Depth: the longest path from root to leaf. A tree of depth d can distinguish up to 2ᵈ values.","EASIER: Each extra level of the tree doubles how many values you can tell apart.","⚙ Depth 3 distinguishes $2^{3} = 8$ values. Depth 4 distinguishes $2^{4} = 16$ values."]}
 },
 {
 "q": "A binary tree has depth 5. What is the maximum number of values it can distinguish?",
@@ -192,7 +192,7 @@
 "answer": 0,
 "explanation": "A tree of depth d can distinguish up to $2^{d}$ values. For depth 5:\n$2^{5} = 32$",
 "source": "notes",
-"hint": {"exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["QUICK SELF-TEST","★ 1 bit.","Q: How many values can 5 bits distinguish?","★ 32, because $2^{5} = 32$.","Q: About how many bits does it take to distinguish 10 values?","★ $\\log_2 10$ ≈ 3.32, so 4 whole questions."]}
+"hint": {"tip":"A tree of depth d tells apart up to $2^{d}$ values.","exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["QUICK SELF-TEST","Q: How many values can 5 bits distinguish?","★ 32, because $2^{5} = 32$.","Q: About how many bits does it take to distinguish 10 values?","★ $\\log_2 10$ ≈ 3.32, so 4 whole questions."]}
 },
 {
 "q": "A tree of depth 3 distinguishes 8 numbers. What is the simplest way to extend it to handle 16 numbers?",
@@ -205,7 +205,7 @@
 "answer": 1,
 "explanation": "One extra question splits the 16 numbers into two groups of 8, and the same 8-value tree handles each group.",
 "source": "notes",
-"hint": {"exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","EASIER: Each extra level of the tree doubles how many values you can tell apart.","⚙ Depth 3 distinguishes $2^{3} = 8$ values. Depth 4 distinguishes $2^{4} = 16$ values.","To handle 16 numbers instead of 8, add one more question at the top (\"Is it ≥ 8?\") and reuse the same tree for each half.","⚙ Added example: a text version of the tree for 8 values (0 to 7). Question 1: \"Is it at least 4?\" Question 2: \"Is it in the upper half of the group that is left?\" (for 0 to 3 that means at least 2, for 4 to 7 that means at least 6). Question 3: \"Is it odd?\" Writing No = 0 and Yes = 1, the three answers spell the number in binary.","⚙ Added example: for the number 6, the answers are Yes (at least 4), Yes (at least 6), No (not odd). That reads 110, which is 6."]}
+"hint": {"tip":"Each extra level of a tree doubles what it can tell apart.","exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","★ Binary tree: a diagram of yes/no questions.","★ Root: the top of the tree. Leaves: the bottom endpoints. Computer scientists draw trees upside down.","Each leaf has exactly one path from the root.","Reading the answers as bits gives the number."]}
 },
 {
 "q": "How many different values can one byte distinguish?",
@@ -218,7 +218,7 @@
 "answer": 0,
 "explanation": "One byte is 8 bits, so it can distinguish this many values:\n$2^{8} = 256$",
 "source": "notes",
-"hint": {"exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes.","Traditionally: 1 terabyte (TB) = $2^{40}$ bytes = 1,099,511,627,776 bytes."]}
+"hint": {"tip":"A byte is 8 bits, and n bits tell apart $2^{n}$ values.","exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes."]}
 },
 {
 "q": "A file header uses 2 bytes. How many different values can those 2 bytes distinguish?",
@@ -231,7 +231,7 @@
 "answer": 3,
 "explanation": "2 bytes are 16 bits, so they can distinguish this many values:\n$2^{16} = 65536$",
 "source": "notes",
-"hint": {"exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["QUICK SELF-TEST","★ $\\log_2 10$ ≈ 3.32, so 4 whole questions.","Q: A binary tree has depth 4. What is the most values it can distinguish?","★ 16, because $2^{4} = 16$.","Q: How many bits are in a byte, and how many values can it represent?","★ 8 bits, and 256 values."]}
+"hint": {"tip":"Turn the 2 bytes into bits first, then use $2^{n}$.","exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes."]}
 },
 {
 "q": "Which of these is raw data rather than information?",
@@ -244,7 +244,7 @@
 "answer": 0,
 "explanation": "Raw numbers with no context or processing are data; sums, averages, and statements about them are processed results.",
 "source": "notes",
-"hint": {"exam":["DATA VS INFORMATION","★ Data: raw facts with no context, like 23, 56, 78, 12.","★ Information: data processed so it means something, like their average, 42.25.","EASIER: Data is the ingredients. Information is the finished meal."],"notes":["DATA VS. INFORMATION","★ Data: raw facts with no context, such as the numbers 23, 56, 78, 12.","★ Information: data that has been processed so it means something.","⚙ Add the numbers: 23 + 56 + 78 + 12 = 169.","⚙ Divide by how many numbers there are: 169 ÷ 4 = 42.25.","⚙ The average, 42.25, is information."]}
+"hint": {"tip":"Information comes from working the numbers out; look for where nothing has been computed or labeled.","exam":["DATA VS INFORMATION","★ Data: raw facts with no context, like 23, 56, 78, 12.","★ Information: data processed so it means something, like their average, 42.25.","EASIER: Data is the ingredients. Information is the finished meal."],"notes":["DATA VS. INFORMATION","★ Data: raw facts with no context, such as the numbers 23, 56, 78, 12.","★ Information: data that has been processed so it means something.","⚙ Add the numbers: 23 + 56 + 78 + 12 = 169.","⚙ Divide by how many numbers there are: 169 ÷ 4 = 42.25."]}
 },
 {
 "q": "Why does the good die strategy average fewer questions than asking 'Is it 6?', 'Is it 5?', and so on?",
@@ -257,7 +257,7 @@
 "answer": 2,
 "explanation": "Near 50/50 questions carry almost a full bit each, so fewer questions are needed on average.",
 "source": "notes",
-"hint": {"exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$","⚙ Bad strategy: $\\mathrm{E} = \\dfrac{20}{6} = 3\\tfrac{1}{3}$"],"notes":["THE SIX-SIDED DIE","A die has 6 equally likely outcomes, and one bit can only separate 2 things. So how many yes/no questions do we need?","★ Bad strategy: ask \"Is it 6?\", then \"Is it 5?\", and so on. You need up to 5 questions.","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions.","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely."]}
+"hint": {"tip":"A fair yes/no question is worth a full bit; compare \"Is it 6?\" with \"Is it at least 4?\".","exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$"],"notes":["THE SIX-SIDED DIE","A die has 6 equally likely outcomes, and one bit can only separate 2 things. So how many yes/no questions do we need?","★ Bad strategy: ask \"Is it 6?\", then \"Is it 5?\", and so on. You need up to 5 questions.","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions."]}
 },
 {
 "q": "How many bits are needed to distinguish 1024 equally likely possibilities?",
@@ -270,7 +270,7 @@
 "answer": 3,
 "explanation": "$\\log_2 1024$ is 10 bits, because:\n$2^{10} = 1024$",
 "source": "notes",
-"hint": {"exam":["POWERS OF TWO AND LOGARITHMS","★ n bits can tell apart $2^{n}$ values.","★ k values need $\\log_2 k$ bits. Round up to get whole questions.","⚙ One die roll: $\\log_2 6 \\approx 2.58$ bits.","⚙ 100 values: $\\log_2 100 \\approx 6.64$, so 7 questions.","★ Write \"2.58 bits\" and \"3 questions in the worst case\", never \"2.58 questions\"."],"notes":["QUICK SELF-TEST","Q: How many values can 5 bits distinguish?","★ 32, because $2^{5} = 32$.","Q: About how many bits does it take to distinguish 10 values?","★ $\\log_2 10$ ≈ 3.32, so 4 whole questions.","Q: A binary tree has depth 4. What is the most values it can distinguish?"]}
+"hint": {"tip":"Ask yourself: 2 to what power gives 1024?","exam":["POWERS OF TWO AND LOGARITHMS","★ n bits can tell apart $2^{n}$ values.","★ k values need $\\log_2 k$ bits. Round up to get whole questions.","⚙ One die roll: $\\log_2 6 \\approx 2.58$ bits.","⚙ 100 values: $\\log_2 100 \\approx 6.64$, so 7 questions."],"notes":["POWERS OF TWO AND LOGARITHMS","⚙ Added example: 5 bits: 2 × 2 × 2 × 2 × 2 = 32 possibilities.","★ To distinguish k possibilities you need $\\log_2 k$ bits.","EASIER: $\\log_2 k$ answers the question \"2 to what power gives k?\"","⚙ For the die: $\\log_2 6 ≈ 2.58$. Too small: $2^{2} = 4$. Too big: $2^{3} = 8$."]}
 },
 {
 "q": "Two students disagree: one says 5 yes/no questions always suffice to identify one of 40 equally likely values, the other says 6 are needed. Who is right?",
@@ -283,7 +283,7 @@
 "answer": 1,
 "explanation": "$\\log_2 40$ is about 5.32, so it rounds up to 6; 5 questions can separate only 32 values.",
 "source": "notes",
-"hint": {"exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$","⚙ Bad strategy: $\\mathrm{E} = \\dfrac{20}{6} = 3\\tfrac{1}{3}$"],"notes":["THE SIX-SIDED DIE","A die has 6 equally likely outcomes, and one bit can only separate 2 things. So how many yes/no questions do we need?","★ Bad strategy: ask \"Is it 6?\", then \"Is it 5?\", and so on. You need up to 5 questions.","⚙ Rolling 6 takes 1 question, 5 takes 2, 4 takes 3, 3 takes 4, and both 2 and 1 take 5 (after five \"no\" answers the die must be 1, but the count is still 5).","⚙ Average = (1+2+3+4+5+5) ÷ 6 = 20/6 = 3⅓ questions.","★ Good strategy: ask questions where \"yes\" and \"no\" are equally likely."]}
+"hint": {"tip":"Compare 40 with the powers of 2 just below and just above it.","exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$"],"notes":["QUICK SELF-TEST","Q: How many values can 5 bits distinguish?","★ 32, because $2^{5} = 32$.","Q: About how many bits does it take to distinguish 10 values?","★ $\\log_2 10$ ≈ 3.32, so 4 whole questions."]}
 },
 {
 "q": "How is the depth of a binary tree defined?",
@@ -296,7 +296,7 @@
 "answer": 2,
 "explanation": "Depth is the longest path from root to leaf, and a tree of depth d can distinguish up to $2^{d}$ values.",
 "source": "notes",
-"hint": {"exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","⚙ No, No, No leads to leaf 0, which is binary 000.","⚙ Yes, No, Yes leads to leaf 5, which is binary 101.","★ Depth: the longest path from root to leaf. A tree of depth d can distinguish up to 2ᵈ values.","EASIER: Each extra level of the tree doubles how many values you can tell apart.","⚙ Depth 3 distinguishes $2^{3} = 8$ values. Depth 4 distinguishes $2^{4} = 16$ values."]}
+"hint": {"tip":"Depth tells you the most questions you might ever have to ask on the way down.","exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","⚙ Yes, No, Yes leads to leaf 5, which is binary 101.","★ Depth: the longest path from root to leaf. A tree of depth d can distinguish up to 2ᵈ values.","EASIER: Each extra level of the tree doubles how many values you can tell apart.","⚙ Depth 3 distinguishes $2^{3} = 8$ values. Depth 4 distinguishes $2^{4} = 16$ values."]}
 },
 {
 "q": "In a 3-question tree with Yes as 1 and No as 0, which answers lead to leaf 6?",
@@ -309,7 +309,7 @@
 "answer": 3,
 "explanation": "6 in binary is 110 (4 + 2 + 0), which corresponds to Yes, Yes, No.",
 "source": "notes",
-"hint": {"exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","Each leaf has exactly one path from the root.","Reading the answers as bits gives the number.","⚙ No, No, No leads to leaf 0, which is binary 000.","⚙ Yes, No, Yes leads to leaf 5, which is binary 101.","★ Depth: the longest path from root to leaf. A tree of depth d can distinguish up to 2ᵈ values."]}
+"hint": {"tip":"Write 6 as a 3-digit binary number, then turn each 1 into Yes and each 0 into No.","exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","⚙ Yes, No, Yes leads to leaf 5, which is binary 101.","★ Depth: the longest path from root to leaf. A tree of depth d can distinguish up to 2ᵈ values.","EASIER: Each extra level of the tree doubles how many values you can tell apart.","⚙ Depth 3 distinguishes $2^{3} = 8$ values. Depth 4 distinguishes $2^{4} = 16$ values."]}
 },
 {
 "q": "A student claims a binary tree of depth 3 can distinguish 9 values, because 3 × 3 is 9. What is wrong with this claim?",
@@ -322,7 +322,7 @@
 "answer": 1,
 "explanation": "Each added level doubles the capacity, so capacity is a power of 2, not a product of the depth with itself.",
 "source": "notes",
-"hint": {"exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","★ Depth: the longest path from root to leaf. A tree of depth d can distinguish up to 2ᵈ values.","EASIER: Each extra level of the tree doubles how many values you can tell apart.","⚙ Depth 3 distinguishes $2^{3} = 8$ values. Depth 4 distinguishes $2^{4} = 16$ values.","To handle 16 numbers instead of 8, add one more question at the top (\"Is it ≥ 8?\") and reuse the same tree for each half.","⚙ Added example: a text version of the tree for 8 values (0 to 7). Question 1: \"Is it at least 4?\" Question 2: \"Is it in the upper half of the group that is left?\" (for 0 to 3 that means at least 2, for 4 to 7 that means at least 6). Question 3: \"Is it odd?\" Writing No = 0 and Yes = 1, the three answers spell the number in binary."]}
+"hint": {"tip":"Start from 1 value and double once for each level of the tree.","exam":["BINARY TREES","★ Binary tree: a diagram of yes/no questions. Root at the top, leaves at the bottom.","★ Depth: the longest path from root to leaf. Depth d tells apart up to $2^{d}$ values.","⚙ Reading the answers as bits gives the number: Yes, No, Yes is 101, which is 5.","EASIER: Each extra level doubles how many values you can tell apart."],"notes":["BINARY TREES","⚙ Yes, No, Yes leads to leaf 5, which is binary 101.","★ Depth: the longest path from root to leaf. A tree of depth d can distinguish up to 2ᵈ values.","EASIER: Each extra level of the tree doubles how many values you can tell apart.","⚙ Depth 3 distinguishes $2^{3} = 8$ values. Depth 4 distinguishes $2^{4} = 16$ values."]}
 },
 {
 "q": "In traditional units, how many bytes are in 1 megabyte?",
@@ -335,7 +335,7 @@
 "answer": 2,
 "explanation": "Traditionally 1 megabyte = $2^{20}$ bytes = 1,048,576 bytes.",
 "source": "notes",
-"hint": {"exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes.","Traditionally: 1 terabyte (TB) = $2^{40}$ bytes = 1,099,511,627,776 bytes."]}
+"hint": {"tip":"Traditionally a megabyte is $2^{20}$ bytes, which is 1024 times 1024.","exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes."]}
 },
 {
 "q": "A file is 3 megabytes using traditional units. How many bytes is that?",
@@ -348,7 +348,7 @@
 "answer": 0,
 "explanation": "In traditional units, 1 megabyte is 1,048,576 bytes:\n$3 × 1{,}048{,}576 = 3{,}145{,}728$ bytes.",
 "source": "notes",
-"hint": {"exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes.","Traditionally: 1 terabyte (TB) = $2^{40}$ bytes = 1,099,511,627,776 bytes."]}
+"hint": {"tip":"Find the traditional byte count of 1 MB first, then multiply by 3.","exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes."]}
 },
 {
 "q": "Using traditional units, how many bits are in 2 kilobytes?",
@@ -361,7 +361,7 @@
 "answer": 1,
 "explanation": "$2 × 1024 = 2048$ bytes.\n$2048 × 8 = 16384$ bits.",
 "source": "notes",
-"hint": {"exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes.","Traditionally: 1 terabyte (TB) = $2^{40}$ bytes = 1,099,511,627,776 bytes."]}
+"hint": {"tip":"Turn kilobytes into bytes using 1024, then turn bytes into bits using 8.","exam":["UNITS","★ A byte is 8 bits and tells apart 256 values.","⚙ 1 KB is $2^{10}$ (1024) bytes. 1 MB is $2^{20}$ bytes. 1 GB is $2^{30}$ bytes. 1 TB is $2^{40}$ bytes.","⚙ Today's official standard says a kilobyte is 1000 bytes. The 1024 one is a kibibyte (KiB)."],"notes":["UNITS OF INFORMATION","★ 1 byte is 8 bits. It can tell apart $2^{8} = 256$ values.","Traditionally: 1 kilobyte (KB) = 1024 bytes = $2^{10}$ bytes.","Traditionally: 1 megabyte (MB) = $2^{20}$ bytes = 1,048,576 bytes, which is \"approximately one million\".","Traditionally: 1 gigabyte (GB) = $2^{30}$ bytes = 1,073,741,824 bytes."]}
 },
 {
 "q": "A fair 8-sided die is identified using questions that always split the remaining values in half. What is the average number of questions needed?",
@@ -374,7 +374,7 @@
 "answer": 0,
 "explanation": "Each of the 8 outcomes takes exactly 3 questions, so the average is 3.",
 "source": "notes",
-"hint": {"exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$","⚙ Bad strategy: $\\mathrm{E} = \\dfrac{20}{6} = 3\\tfrac{1}{3}$"],"notes":["THE SIX-SIDED DIE","If yes, the value is 4, 5, or 6. Ask \"Is it 4?\" and, if not, \"Is it 5?\".","If no, the value is 1, 2, or 3. Do the same thing: ask \"Is it 1?\" and, if not, \"Is it 2?\".","⚙ Questions needed for the outcomes 1, 2, 3, 4, 5, 6: 2, 3, 3, 2, 3, 3.","⚙ Average = (2+3+3+2+3+3) ÷ 6 = 16/6 = 2⅔ questions.","⚙ Worst case = 3 questions."]}
+"hint": {"tip":"Each halving question is a full bit; count the halvings it takes to go from 8 down to 1.","exam":["THE SIX-SIDED DIE","★ Bad strategy: \"Is it 6?\", \"Is it 5?\"... up to 5 questions.","★ Good strategy: ask 50/50 questions first (\"Is it at least 4?\"). Worst case 3 questions.","★ Expected value: the sum of each value times its probability.","⚙ Good strategy: $\\mathrm{E} = \\dfrac{16}{6} = 2\\tfrac{2}{3}$"],"notes":["EXPECTED VALUE (THE AVERAGE NUMBER OF QUESTIONS)","It has nothing to do with \"trials\" or \"success\".","EASIER: Expected value is a weighted average. Multiply each outcome's question count by its chance, then add everything up.","⚙ Each die outcome has probability 1/6.","⚙ Good strategy: $\\mathrm{E} = (2 + 3 + 3 + 2 + 3 + 3) × \\frac{1}{6} = \\frac{16}{6} = 2\\tfrac{2}{3}$."]}
 },
 {
 "q": "Which statement about bits is NOT true?",
@@ -387,6 +387,6 @@
 "answer": 0,
 "explanation": "A question gives a full bit only when both answers are equally likely; a lopsided question gives less.",
 "source": "notes",
-"hint": {"exam":["THE BIT","★ One bit: the information that cuts the possibilities in half. The answer to one fair yes/no question.","⚙ A coin toss is exactly 1 bit (0 for heads, 1 for tails)."],"notes":["WHAT A BIT IS","Computer scientists measure information by how much it reduces uncertainty.","★ One bit is the amount of information that cuts the possibilities in half.","It is the same as the answer to a yes/no question where both answers were equally likely beforehand.","EASIER: A bit is the answer to one fair yes/no question.","Coin toss example: before you look, there are 2 possibilities (heads or tails). After you learn the result, there is 1."]}
+"hint": {"tip":"The true lines all tie a bit to halving the options or to replies that were equally likely beforehand.","exam":["THE BIT","★ One bit: the information that cuts the possibilities in half. The answer to one fair yes/no question.","⚙ A coin toss is exactly 1 bit (0 for heads, 1 for tails)."],"notes":["WHAT A BIT IS","Computer scientists measure information by how much it reduces uncertainty.","★ One bit is the amount of information that cuts the possibilities in half.","It is the same as the answer to a yes/no question where both answers were equally likely beforehand.","EASIER: A bit is the answer to one fair yes/no question."]}
 }
 ]
