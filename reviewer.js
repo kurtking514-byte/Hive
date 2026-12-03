@@ -534,7 +534,7 @@ function renderQuiz(qs, lesson, fresh) {
     <div class="bar"><i style="width:${q.at / qs.length * 100}%"></i></div>
     <p class="q-text">${rich(item.q, 'own')}</p>
     ${item.code ? codeBlock(item.code) : ''}
-    ${item.hint && !answered ? hintButton(q.hint) + `<div id="qHint">${q.hint ? hintHtml(item.hint) : ''}</div>` : ''}
+    ${item.hint && !answered ? hintButton(q.hint) + `<div id="qHint">${q.hint ? hintHtml(item.hint, q.hint) : ''}</div>` : ''}
     <div class="opts">${q.perm.map((i, pos) => {
       const o = item.options[i], cls = !answered ? '' : i === item.answer ? ' right' : i === q.picked ? ' wrong' : ' dim';
       return `<button type="button" class="opt${cls}" data-opt="${i}" ${answered ? 'disabled' : ''}><span class="opt-l">${'ABCDEF'[pos]}</span><span>${rich(o, 'own')}</span></button>`;
@@ -545,13 +545,20 @@ function renderQuiz(qs, lesson, fresh) {
   renderMath(box);
   if (answered) box.querySelector('[data-q=next]').focus({ preventScroll: true });
 }
-/* Hint: the part of the For Exam notes and the full notes that covers this question, drawn like the
-   Notes tab (saved in the question as "hint" by tools/hints.js). It's free: opening it costs nothing. */
+/* Hint, in two steps (saved in the question as "hint" by tools/hints.js). It's free: opening it costs nothing.
+   1. Show hint: a short written tip that points at the idea without giving the answer.
+   2. See notes: the part of the For Exam notes and the full notes that covers it, drawn like the Notes tab.
+   A question with no tip yet shows the notes straight away. q.hint is false, 'tip' or 'notes'. */
 const hintButton = open => `<button type="button" class="q-hint-btn" data-q="hint" aria-expanded="${!!open}" aria-controls="qHint">${open ? 'Hide hint' : 'Show hint'}</button>`;
-function hintHtml(hint) {
+function hintNotes(hint) {
   const part = (label, lines) => lines && lines.length ? `<div class="q-hint-part"><p class="q-hint-l">${label}</p><div class="notes">${
     lines.map((l, i) => { const t = l.trim(); return lineHtml(t, i ? kind(t, 1) : 'h'); }).join('')}</div></div>` : '';
-  return `<div class="q-hint">${part('For Exam', hint.exam)}${part('Notes', hint.notes)}</div>`;
+  return `<div class="q-hint-notes">${part('For Exam', hint.exam)}${part('Notes', hint.notes)}</div>`;
+}
+function hintHtml(hint, level) {
+  if (!hint.tip) return `<div class="q-hint">${hintNotes(hint)}</div>`;
+  return `<div class="q-hint"><p class="q-tip">${rich(hint.tip, 'own')}</p>${
+    level === 'notes' ? hintNotes(hint) : (hint.exam || hint.notes) ? '<button type="button" class="q-notes-btn" data-q="notes">See notes</button>' : ''}</div>`;
 }
 $('#lessonBody').addEventListener('click', async e => {
   if (cur.tab !== 'quiz') return;
@@ -563,12 +570,19 @@ $('#lessonBody').addEventListener('click', async e => {
     if (q.picked === qs[q.order[q.at]].answer) q.score++;
   } else if (act === 'hint' && q && q.picked == null) {
     /* only the hint changes, so the question and options stay exactly where they are */
-    q.hint = !q.hint; save();
+    q.hint = q.hint ? false : 'tip'; save();
     const box = $('#qHint'), item = qs[q.order[q.at]];
-    box.innerHTML = q.hint ? hintHtml(item.hint) : '';
+    box.innerHTML = q.hint ? hintHtml(item.hint, q.hint) : '';
     e.target.closest('[data-q]').outerHTML = hintButton(q.hint);
     $('#lessonBody [data-q=hint]').focus({ preventScroll: true });
     if (q.hint) renderMath(box);
+    return;
+  } else if (act === 'notes' && q && q.picked == null) {
+    /* the notes open under the tip; the tip itself stays put */
+    q.hint = 'notes'; save();
+    const btn = e.target.closest('[data-q]'), box = btn.parentElement;
+    btn.outerHTML = hintNotes(qs[q.order[q.at]].hint);
+    renderMath(box);
     return;
   } else if (act === 'next') {
     q.at++; q.picked = null; q.perm = null; q.hint = false;

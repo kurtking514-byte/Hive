@@ -396,10 +396,13 @@ code.ic{font:600 .88em ui-monospace,"Cascadia Code",Menlo,Consolas,monospace;bac
 .explain.no{background:var(--bad-tint)} .explain.no b{color:var(--bad)}
 /* Next stays pinned to the bottom of the screen, so long explanations never push it out of reach */
 .quiz [data-q=next]{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom));z-index:3;margin-top:14px}
-/* hint: a little card of notes between the question and the options */
+/* hint: a little card between the question and the options, with a short tip and then the notes */
 .q-hint-btn{color:var(--honey);margin:0 0 12px}
 .q-hint{margin:0 0 14px;padding:2px 14px 4px;background:var(--card);border:2px solid var(--rule);border-radius:12px;animation:hint-in .2s ease-out}
-.q-hint-part+.q-hint-part{border-top:2px dashed var(--rule)}
+.q-hint-part+.q-hint-part,.q-tip+.q-hint-notes{border-top:2px dashed var(--rule)}
+.q-tip{margin:12px 0;font-size:16px;line-height:1.55;font-weight:600}
+.q-notes-btn{margin:0 0 12px;color:var(--honey);font-size:13px;padding:6px 12px;min-height:34px}
+.q-hint-notes{animation:hint-in .2s ease-out}
 .q-hint-l{margin:10px 0 2px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
 .q-hint .notes{font-size:15px;line-height:1.6}
 .q-hint .n-h{font-size:14px;margin:4px 0 8px}
@@ -409,7 +412,7 @@ code.ic{font:600 .88em ui-monospace,"Cascadia Code",Menlo,Consolas,monospace;bac
 .quiz-end .btn{margin-top:12px}
 @media (prefers-reduced-motion:reduce){
   /* the course float is part of Hive's character, so it plays even here; it's slow and doesn't spin */
-  *:not(.ch-pop button,.ch-trigger,.ch-pop svg path,.q-hint){transition:none!important;animation:none!important}}
+  *:not(.ch-pop button,.ch-trigger,.ch-pop svg path,.q-hint,.q-hint-notes){transition:none!important;animation:none!important}}
 
 /* math drawn by KaTeX: hidden for the moment before it is drawn, plain text if KaTeX can't load */
 .tex:not(.done){visibility:hidden}
