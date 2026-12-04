@@ -1,0 +1,417 @@
+Unit 7 Error Handling and Debugging
+CC2 Introduction to Computer Programming: types of errors, exception handling with try, except, else, finally and raise, debugging techniques, debugger commands, and pdb
+
+WHAT AN ERROR IS
+★ Error: a problem in a program that causes it to stop executing, behave unexpectedly, or produce incorrect results.
+★ Python errors are commonly grouped into three types: syntax errors, runtime errors, and logical errors.
+EASIER: Syntax error = Python cannot read your code. Runtime error = Python can read it but crashes while running. Logical error = it runs to the end but the answer is wrong.
+
+SYNTAX ERRORS
+★ Syntax error: happens when the programmer breaks Python's rules for writing code.
+★ Python cannot execute the program if it finds invalid syntax, so nothing runs, not even the lines before the mistake.
+EASIER: Syntax is the grammar of Python. Code with broken grammar cannot be read, so Python refuses to start.
+Common causes of syntax errors:
+⚙ Missing colons.
+⚙ Missing or mismatched parentheses.
+⚙ Missing quotation marks.
+⚙ Incorrect indentation.
+⚙ Misspelled Python keywords.
+⚙ Incorrect arrangement of statements.
+★ IndentationError: the error Python shows for wrong indentation. It is a kind of syntax error.
+The lecture's "Identify the errors" practice has three answers, shown in the three examples below: a missing colon, incorrect indentation, and an unclosed quotation mark.
+
+EXAMPLE: MISSING COLON
+⚙ if age >= 18
+⚙     print("You are an adult.")
+⚙ Output: SyntaxError: expected ':'
+⚙ Fix: the if statement needs a colon (:) at the end of the condition.
+⚙ if age >= 18:
+⚙     print("You are an adult.")
+
+EXAMPLE: INCORRECT INDENTATION
+⚙ if age >= 18:
+⚙ print("You are an adult.")
+⚙ Output: IndentationError: expected an indented block
+⚙ Fix: indent the print line under the if (4 spaces is the usual amount).
+
+EXAMPLE: UNCLOSED QUOTATION MARK
+⚙ print("Hello, world!)
+⚙ Output: SyntaxError: unterminated string literal
+⚙ Fix: end the string with a second quotation mark: print("Hello, world!")
+EASIER: "Unterminated" means "not ended". The string started with a quotation mark but never ended with one.
+
+RUNTIME ERRORS
+★ Runtime error: happens while the program is executing.
+★ Unlike a syntax error, the program may start running successfully and then meet a problem partway through.
+★ Exception: the way Python represents a runtime error, such as ZeroDivisionError or TypeError.
+EASIER: The lines before the bad line already ran. The program stops at the bad line.
+
+EXAMPLE: DIVISION BY ZERO
+⚙ num1 = 10
+⚙ num2 = 0
+⚙ result = num1 / num2
+⚙ print(result)
+⚙ Output: ZeroDivisionError: division by zero
+
+EXAMPLE: INVALID DATA TYPE
+⚙ age = "20"
+⚙ result = age + 5
+⚙ print(result)
+⚙ Output: TypeError: can only concatenate str (not "int") to str
+⚙ Why: age holds the text "20", not the number 20, and Python cannot add text and a number.
+⚙ Fix: the second line should be result = int(age) + 5, which makes result 25.
+
+EXAMPLE: ACCESSING AN INVALID INDEX
+⚙ students = ["John", "Maria", "Pedro"]
+⚙ print(students[5])
+⚙ Output: IndexError: list index out of range
+⚙ Why: the list has 3 items, so the valid indexes are 0, 1, and 2. Index 5 does not exist.
+
+COMMON RUNTIME ERRORS (EXCEPTION TYPES)
+★ ZeroDivisionError: dividing a number by zero. Example: 10 / 0
+★ TypeError: performing an operation on incompatible data types. Example: "Age: " + 20
+★ ValueError: using an inappropriate value for an operation. Example: int("hello")
+★ NameError: using a variable that has not been defined. Example: print(score) when score was never created.
+★ IndexError: accessing an invalid list or sequence index. Example: numbers[10] when index 10 does not exist.
+★ KeyError: accessing a dictionary key that does not exist. Example: student["address"] when that key is missing.
+★ FileNotFoundError: attempting to access a file that cannot be found. Example: opening a file that does not exist.
+★ AttributeError: accessing an attribute or method that an object does not have. Example: calling a method the object does not have.
+Difference: TypeError is the wrong kind of data ("Age: " + 20 mixes text and a number). ValueError is the right kind of data with a bad value (int("hello") gets a string, but not one that looks like a number).
+Difference: IndexError is a bad position in a list. KeyError is a missing key in a dictionary.
+
+LOGICAL ERRORS
+★ Logical error: the program runs without displaying an error message but produces an incorrect result.
+★ Logical errors are usually caused by incorrect formulas, conditions, or programming logic.
+EASIER: Python did exactly what you told it to do. You told it the wrong thing.
+
+EXAMPLE: INCORRECT FORMULA
+⚙ length = 10
+⚙ width = 5
+⚙ area = length + width
+⚙ print("Area:", area)
+⚙ Output: Area: 15
+⚙ The program runs successfully, but the result is incorrect. The area of a rectangle is length * width.
+⚙ Fix: area = length * width, which prints Area: 50
+
+EXAMPLE: INCORRECT CONDITION
+⚙ grade = 85
+⚙ if grade > 90:
+⚙     print("Passed")
+⚙ else:
+⚙     print("Failed")
+⚙ Output: Failed
+⚙ A grade of 85 should pass, but the condition is too strict, so the program prints Failed with no error message.
+Added example: if the passing grade is 75, the condition should be if grade >= 75:, and the program prints Passed.
+
+COMPARING THE THREE TYPES OF ERRORS
+⚙ Syntax error: happens before execution. Example: missing colon.
+⚙ Runtime error: happens during execution. Example: division by zero.
+⚙ Logical error: happens during execution, with incorrect results. Example: incorrect formula.
+EASIER: Caught before running = syntax. Crashes while running = runtime. Runs to the end but wrong = logical.
+
+EXCEPTION HANDLING
+★ Exception handling: a mechanism in Python that allows programmers to detect and manage errors during program execution.
+★ Instead of letting a program terminate unexpectedly, exception handling gives a chance to respond to errors properly.
+★ try: contains the code that might produce an error.
+★ except: contains the code that runs when a specified exception occurs.
+⚙ Basic syntax:
+⚙ try:
+⚙     # Code that might cause an error
+⚙ except ExceptionType:
+⚙     # Code that handles the error
+⚙ Replace ExceptionType with a real exception name, such as ValueError or ZeroDivisionError.
+⚙ When an error happens inside try, Python skips the rest of the try block and jumps to the matching except block.
+EASIER: try means "attempt this". except is the safety net that catches the fall.
+
+EXAMPLE: WITHOUT EXCEPTION HANDLING
+⚙ num1 = int(input("Enter first number: "))
+⚙ num2 = int(input("Enter second number: "))
+⚙ result = num1 / num2
+⚙ print("Result:", result)
+⚙ Input 10 and 0: the program terminates with ZeroDivisionError: division by zero, and "Result:" is never printed.
+Note: the slide shows "Error: Cannot divide by zero." as this version's output, but that message only appears in the version with exception handling below.
+
+EXAMPLE: WITH EXCEPTION HANDLING
+⚙ try:
+⚙     num1 = int(input("Enter first number: "))
+⚙     num2 = int(input("Enter second number: "))
+⚙     result = num1 / num2
+⚙     print("Result:", result)
+⚙ except ZeroDivisionError:
+⚙     print("Error: Cannot divide by zero.")
+⚙ Input 10 and 2: prints Result: 5.0 (dividing with / always gives a decimal number).
+⚙ Input 10 and 0: prints Error: Cannot divide by zero. and the program ends normally.
+
+EXAMPLE: CATCHING A VALUEERROR
+⚙ try:
+⚙     number = int(input("Enter a number: "))
+⚙     print("Your number is:", number)
+⚙ except ValueError:
+⚙     print("Invalid input! Please enter a valid integer.")
+⚙ Input hello: int("hello") fails, so it prints Invalid input! Please enter a valid integer.
+
+HANDLING MULTIPLE EXCEPTIONS
+★ A program may meet different types of errors. Python allows multiple except blocks to handle different exceptions separately.
+⚙ try:
+⚙     num1 = int(input("Enter first number: "))
+⚙     num2 = int(input("Enter second number: "))
+⚙     result = num1 / num2
+⚙     print("Result:", result)
+⚙ except ValueError:
+⚙     print("Error: Please enter numbers only.")
+⚙ except ZeroDivisionError:
+⚙     print("Error: Cannot divide by zero.")
+⚙ Input abc: the ValueError block runs. Input 10 and 0: the ZeroDivisionError block runs. Only one except block runs each time.
+★ Multiple exception types can also be handled by a single except block by putting them in parentheses.
+⚙ try:
+⚙     number = int(input("Enter a number: "))
+⚙     result = 100 / number
+⚙     print(result)
+⚙ except (ValueError, ZeroDivisionError):
+⚙     print("An error occurred. Check your input.")
+⚙ Input abc or 0: both print An error occurred. Check your input.
+⚙ Input 4: prints 25.0
+
+THE ELSE STATEMENT
+★ else (in exception handling): runs only when no exception occurs inside the try block.
+⚙ try:
+⚙     # Code that might cause an error
+⚙ except ExceptionType:
+⚙     # Runs if an exception occurs
+⚙ else:
+⚙     # Runs if no exception occurs
+⚙ Example:
+⚙ try:
+⚙     number = int(input("Enter a number: "))
+⚙ except ValueError:
+⚙     print("Invalid input!")
+⚙ else:
+⚙     print("You entered:", number)
+⚙     print("Input accepted successfully.")
+⚙ Input 7: prints You entered: 7 and then Input accepted successfully.
+⚙ Input abc: prints only Invalid input!
+
+THE FINALLY STATEMENT
+★ finally: contains code that runs whether an exception occurs or not, including when an exception is handled.
+★ finally is commonly used for cleanup operations, such as closing files or releasing resources.
+⚙ try:
+⚙     # Code that might cause an error
+⚙ except ExceptionType:
+⚙     # Handles the exception
+⚙ finally:
+⚙     # Runs whether an exception occurs or not
+⚙ Example:
+⚙ try:
+⚙     number = int(input("Enter a number: "))
+⚙     result = 100 / number
+⚙     print("Result:", result)
+⚙ except ValueError:
+⚙     print("Invalid input!")
+⚙ except ZeroDivisionError:
+⚙     print("Cannot divide by zero!")
+⚙ finally:
+⚙     print("Program execution completed.")
+⚙ Input 4: prints Result: 25.0, then Program execution completed.
+⚙ Input 0: prints Cannot divide by zero!, then Program execution completed.
+⚙ Input abc: prints Invalid input!, then Program execution completed.
+Difference: else runs only when there was NO error. finally runs EVERY time.
+
+COMBINING TRY, EXCEPT, ELSE, AND FINALLY
+★ All four can be combined in one exception-handling structure, in this order: try, except, else, finally.
+⚙ try:
+⚙     num1 = int(input("Enter first number: "))
+⚙     num2 = int(input("Enter second number: "))
+⚙     result = num1 / num2
+⚙ except ValueError:
+⚙     print("Please enter valid integers.")
+⚙ except ZeroDivisionError:
+⚙     print("Cannot divide by zero.")
+⚙ else:
+⚙     print("Result:", result)
+⚙ finally:
+⚙     print("Thank you for using the calculator!")
+⚙ Input 10 and 2: prints Result: 5.0, then Thank you for using the calculator!
+⚙ Input 10 and 0: prints Cannot divide by zero., then Thank you for using the calculator!
+⚙ Input ten: prints Please enter valid integers., then Thank you for using the calculator!
+EASIER: try = attempt it. except = if it failed. else = if it worked. finally = no matter what.
+
+USING RAISE TO GENERATE EXCEPTIONS
+★ raise: a keyword that lets programmers manually generate an exception when a specific condition is met.
+★ raise is useful when the program needs to enforce rules or restrictions, such as "age cannot be negative".
+⚙ Without try:
+⚙ age = int(input("Enter your age: "))
+⚙ if age < 0:
+⚙     raise ValueError("Age cannot be negative.")
+⚙ print("Your age is:", age)
+⚙ Input -5: the program stops with ValueError: Age cannot be negative.
+⚙ With try:
+⚙ try:
+⚙     age = int(input("Enter your age: "))
+⚙     if age < 0:
+⚙         raise ValueError("Age cannot be negative.")
+⚙     print("Your age is:", age)
+⚙ except ValueError as e:
+⚙     print("Invalid input:", e)
+⚙ Input -5: prints Invalid input: Age cannot be negative.
+⚙ Input 20: prints Your age is: 20
+★ except ValueError as e: stores the caught error in the variable e, so its message can be printed.
+EASIER: Python raises errors by itself when something breaks. raise lets you throw one yourself when your own rule is broken.
+
+DEBUGGING
+★ Debugging: the process of identifying, analyzing, and correcting errors in a computer program.
+★ The purpose of debugging is to make sure a program works as expected and produces accurate results.
+★ Debugging is not limited to fixing error messages. It also involves finding logical errors that may not cause the program to crash.
+
+READING ERROR MESSAGES
+★ Reading error messages: one of the simplest debugging techniques, carefully examining the error message Python gives.
+⚙ When reading an error message, pay attention to the exception type (what kind of error), the error location (which line caused it), and the error description (why it happened).
+⚙ numbers = [10, 20, 30]
+⚙ print(numbers[5])
+⚙ Error message: IndexError: list index out of range
+⚙ Exception type: IndexError. Problem: the program tried to access an invalid index. Solution: use a valid list index (0, 1, or 2).
+
+USING PRINT STATEMENTS
+★ Print debugging: using print() to check the values of variables while a program is executing.
+⚙ price = 150
+⚙ quantity = 3
+⚙ discount = 20
+⚙ print("Price:", price)
+⚙ print("Quantity:", quantity)
+⚙ print("Discount:", discount)
+⚙ total = price * quantity - discount
+⚙ print("Total:", total)
+⚙ Output: Price: 150, Quantity: 3, Discount: 20, then Total: 430
+⚙ Check: 150 * 3 = 450 first, then 450 - 20 = 430, because multiplication happens before subtraction.
+When to use print debugging:
+⚙ Checking the value of variables.
+⚙ Identifying where a program produces unexpected results.
+⚙ Monitoring the execution of conditions.
+⚙ Checking the results of calculations.
+
+CHECKING VARIABLES AND DATA TYPES
+★ Errors sometimes happen because variables contain unexpected values or incorrect data types.
+★ type(): a Python function that identifies the data type of a variable.
+⚙ age = input("Enter your age: ")
+⚙ print(age)
+⚙ print(type(age))
+⚙ Input 20: prints 20 and then <class 'str'>, because input() always returns a string.
+EASIER: If adding numbers gives a TypeError, check type() first. input() gives text until you convert it with int().
+
+TESTING DIFFERENT INPUTS
+★ A program should be tested with different input values to see whether it behaves correctly.
+⚙ Include invalid inputs, such as letters or negative values, depending on the program requirements.
+
+USING COMMENTS TO ISOLATE PROBLEMS
+★ Programmers can temporarily disable specific lines of code by turning them into comments.
+⚙ This helps identify which section of a program is causing the problem.
+Added example: writing # print(total) turns that line off without deleting it. Remove the # to turn it back on.
+
+BREAKING THE PROBLEM INTO SMALLER PROBLEMS
+★ Large programs can be difficult to debug, so divide the program into smaller sections and test each section independently.
+⚙ Example: a student grading system can be divided into input student information, calculate the average grade, determine the equivalent remark, and display the result.
+⚙ If the final output is incorrect, the programmer can investigate each section separately.
+
+DEBUGGING LOGICAL ERRORS
+★ Logical errors are more challenging because the program runs without displaying an error message.
+⚙ def calculate_average(grade1, grade2, grade3):
+⚙     average = grade1 + grade2 + grade3 / 3
+⚙     return average
+⚙ print(calculate_average(90, 85, 95))
+⚙ Output: 206.66666666666666
+⚙ Why: division happens before addition, so only grade3 is divided: 90 + 85 + 31.666... = 206.666...
+⚙ Fix: average = (grade1 + grade2 + grade3) / 3
+⚙ Now: (90 + 85 + 95) / 3 = 270 / 3, which prints 90.0
+Note: the slide shows the fixed output as 90, but Python prints 90.0 because / always gives a decimal number.
+
+BEST PRACTICES IN DEBUGGING
+⚙ Read the complete error message before changing the code.
+⚙ Identify the exact line where the error occurs.
+⚙ Check variable values and data types.
+⚙ Test the program using different inputs.
+⚙ Fix one problem at a time.
+⚙ Avoid changing multiple sections at the same time.
+⚙ Test the program again after fixing an error.
+⚙ Use meaningful variable names to make code easier to understand.
+
+DEBUGGING TOOLS
+★ Debugging tools: Python tools that help programmers examine how their programs execute.
+★ Unlike basic print debugging, debugging tools let programmers pause execution, inspect variables, and execute code one line at a time.
+★ Debugger: a software tool that helps programmers identify and investigate errors in their programs.
+A debugger lets programmers:
+⚙ Pause program execution.
+⚙ Execute code one line at a time.
+⚙ Examine variable values.
+⚙ Monitor program flow.
+⚙ Identify the exact location of an error.
+
+DEBUGGER COMMANDS
+★ Breakpoint: a marker that tells the debugger where to pause program execution, so the programmer can inspect the program before continuing.
+★ Step Over: executes the current line and moves to the next line, without entering the statements inside a function.
+★ Step Into: enters a function so the programmer can examine each statement inside it.
+★ Step Out: completes the remaining statements inside the current function and returns to the line where the function was called.
+★ Continue: resumes execution and runs until the next breakpoint or until the program ends. It is useful when the programmer has finished inspecting the current section.
+⚙ Summary: Breakpoint pauses execution. Step Over executes the current line. Step Into enters a function. Step Out exits the current function. Continue resumes execution.
+Added example: the slides mention Step Into on greet() without showing it. Here is a greet() function to picture it.
+⚙ def greet(name):
+⚙     message = "Hello, " + name
+⚙     print(message)
+⚙ greet("Ana")
+⚙ Paused on greet("Ana"): Step Over runs the whole call in one step and prints Hello, Ana. Step Into moves inside greet to the message line. From inside greet, Step Out finishes it and returns to the line that called it.
+Difference: Step Over treats a function call as one line. Step Into goes inside the function. Step Out comes back out of it.
+
+PYTHON'S BUILT-IN DEBUGGER: PDB
+★ pdb: Python's built-in debugging module. It lets programmers debug programs directly from the Python environment.
+⚙ import pdb
+⚙ def calculate_total(price, quantity):
+⚙     total = price * quantity
+⚙     return total
+⚙ price = 100
+⚙ quantity = 5
+⚙ pdb.set_trace()
+⚙ result = calculate_total(price, quantity)
+⚙ print("Total:", result)
+⚙ pdb.set_trace() pauses the program right before result = calculate_total(price, quantity) runs.
+⚙ After continuing, the program prints Total: 500, since 100 * 5 = 500.
+Common pdb commands:
+⚙ n: execute the next line.
+⚙ s: step into a function.
+⚙ c: continue execution.
+⚙ l: list the nearby source code.
+⚙ p variable: display a variable's value (p price shows 100).
+⚙ q: quit the debugger.
+EASIER: Each command is a first letter: next, step, continue, list, print, quit.
+
+ERROR HANDLING VS DEBUGGING
+⚙ Error handling manages errors. Debugging identifies errors.
+⚙ Error handling uses try and except. Debugging uses debugging tools.
+⚙ Error handling handles unexpected situations. Debugging investigates incorrect behavior.
+⚙ Error handling is part of program implementation. Debugging is part of development and testing.
+EASIER: Error handling stays in the finished program as a safety net. Debugging is what you do while building the program to find and fix mistakes.
+
+COMMON MISTAKES
+⚙ Expecting a logical error to show an error message. It does not; the program just gives a wrong answer.
+⚙ Mixing up TypeError and ValueError: int("hello") is a ValueError, while "Age: " + 20 is a TypeError.
+⚙ Thinking else runs every time. else runs only when try had no error; finally runs every time.
+⚙ Forgetting that input() returns a string, so "20" + 5 fails until the value is converted with int().
+⚙ Forgetting parentheses in an average: grade1 + grade2 + grade3 / 3 divides only grade3.
+⚙ Forgetting that list indexes start at 0, so a 3-item list has no index 3 or 5.
+
+EXAM TIPS
+⚙ Know the three error types and when each happens: before execution, during execution, and during execution with incorrect results.
+⚙ Match each exception to its example: ZeroDivisionError for 10 / 0, NameError for an undefined variable, KeyError for a missing dictionary key.
+⚙ Know the order try, except, else, finally and when each block runs.
+⚙ Know the five debugger commands and the six pdb commands.
+
+SELF-TEST
+Q: Which type of error stops the program from running at all?
+★ A syntax error.
+Q: What does int("hello") raise?
+★ ValueError.
+Q: When does the else block run?
+★ Only when no exception occurs in the try block.
+Q: Which block runs whether or not an exception occurs?
+★ finally.
+Q: Which keyword generates an exception on purpose?
+★ raise.
+Q: Which pdb command displays a variable's value?
+★ p variable.

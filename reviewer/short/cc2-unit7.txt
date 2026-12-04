@@ -1,0 +1,74 @@
+Unit 7 Error Handling and Debugging
+Short version for the exam
+
+THREE TYPES OF ERRORS
+★ Error: a problem that makes a program stop, behave unexpectedly, or give wrong results.
+★ Syntax error: breaks Python's writing rules. Happens before execution, so nothing runs.
+⚙ Causes: missing colons, missing or mismatched parentheses, missing quotation marks, incorrect indentation, misspelled keywords, wrong order of statements.
+⚙ if age >= 18 with no colon gives SyntaxError: expected ':'
+⚙ An unindented body gives IndentationError: expected an indented block
+⚙ print("Hello, world!) gives SyntaxError: unterminated string literal
+★ Runtime error: happens during execution. The program starts, then crashes at the bad line. Python shows it as an exception.
+★ Logical error: runs with no error message but gives a wrong result (wrong formula, condition, or logic).
+⚙ area = length + width prints Area: 15 for 10 and 5; it should be length * width.
+EASIER: Can't read it = syntax. Crashes = runtime. Wrong answer = logical.
+
+COMMON EXCEPTIONS
+⚙ ZeroDivisionError: 10 / 0
+⚙ TypeError: "Age: " + 20 (incompatible data types)
+⚙ ValueError: int("hello") (right type, bad value)
+⚙ NameError: print(score) when score is undefined
+⚙ IndexError: numbers[10] when that index does not exist
+⚙ KeyError: student["address"] when the key is missing
+⚙ FileNotFoundError: opening a file that does not exist
+⚙ AttributeError: calling a method the object does not have
+⚙ age = "20" then age + 5 gives TypeError. Fix: int(age) + 5
+
+EXCEPTION HANDLING
+★ Exception handling: detects and manages errors during execution, so the program can respond instead of crashing.
+★ try: the code that might fail. except: runs when that exception happens.
+⚙ try:
+⚙     result = num1 / num2
+⚙ except ZeroDivisionError:
+⚙     print("Error: Cannot divide by zero.")
+⚙ When a line in try fails, the rest of try is skipped and the matching except runs.
+★ Several except blocks handle different errors separately. One block can catch several: except (ValueError, ZeroDivisionError):
+★ else: runs only when try had NO error.
+★ finally: runs EVERY time, error or not. Used for cleanup like closing files.
+⚙ Order: try, except, else, finally.
+EASIER: try = attempt. except = if it failed. else = if it worked. finally = no matter what.
+
+RAISE
+★ raise: makes an exception on purpose when a rule is broken.
+⚙ if age < 0:
+⚙     raise ValueError("Age cannot be negative.")
+⚙ except ValueError as e: stores the error in e, so print("Invalid input:", e) shows Invalid input: Age cannot be negative.
+
+DEBUGGING TECHNIQUES
+★ Debugging: identifying, analyzing, and correcting errors, including logical errors that do not crash.
+⚙ Read the error message: exception type, error location (line), error description.
+⚙ Print debugging: print() variable values while the program runs.
+⚙ type() shows a variable's data type. input() always gives <class 'str'>.
+⚙ Test different inputs, including invalid ones like letters or negative values.
+⚙ Comment out lines with # to find the section causing the problem.
+⚙ Break a big program into smaller sections (input, calculate, decide, display) and test each.
+⚙ grade1 + grade2 + grade3 / 3 divides only grade3. Fix: (grade1 + grade2 + grade3) / 3
+⚙ Best practices: read the whole message, find the exact line, check values and types, test different inputs, fix one problem at a time, retest after each fix, use meaningful names.
+
+DEBUGGER AND PDB
+★ Debugger: a tool to pause execution, run one line at a time, examine variables, monitor flow, and find the exact error location.
+★ Breakpoint: marks where to pause.
+★ Step Over: runs the current line without going inside a function.
+★ Step Into: goes inside a function.
+★ Step Out: finishes the current function and returns to where it was called.
+★ Continue: resumes until the next breakpoint or the end.
+★ pdb: Python's built-in debugger. pdb.set_trace() pauses at that line.
+⚙ pdb commands: n next line, s step into, c continue, l list code, p variable show value, q quit.
+⚙ Error handling manages errors with try and except in the finished program. Debugging identifies errors with tools during development and testing.
+
+WATCH OUT
+⚙ A logical error never shows an error message.
+⚙ int("hello") is ValueError, not TypeError.
+⚙ else runs only with no error; finally always runs.
+⚙ Dividing with / gives a decimal: 270 / 3 prints 90.0, not 90.
+⚙ List indexes start at 0, so a 3-item list has no index 3.
